@@ -487,9 +487,9 @@ html,body{background-color:#FFF9EC !important;
     background-size:auto, auto, 20px 20px}
 }
 .abouttabs{display:flex;gap:8px;margin:6px 0 12px;flex-wrap:wrap}
-.abouttabs button{font:inherit;font-size:21px;font-weight:900;padding:9px 16px;border-radius:12px;line-height:1.2;
-border:3px solid var(--sun);background:#fff;color:var(--ink);cursor:pointer}
-.abouttabs button.on{background:var(--orange);color:#fff;border-color:var(--orange)}
+.abouttabs button{font:inherit;font-size:21px;font-weight:900;padding:10px 16px;border-radius:12px;line-height:1.2;
+border:3px solid #B71C1C;background:#C62828;color:#fff;cursor:pointer}
+.abouttabs button.on{background:#8E0000;color:#fff;border-color:#FFC531;box-shadow:0 0 0 3px rgba(255,197,49,.35)}
 .panel{display:none}
 .panel.on{display:block}
 .card{background:#fff;border:3px solid #FFE0B2;border-radius:14px;padding:12px 14px;margin-bottom:12px}
@@ -513,8 +513,8 @@ font-size:20px;line-height:1.55;margin-bottom:12px;color:var(--ink)}
 .summary-note{display:inline-block;margin-top:6px;font-size:19px;color:#7A4A00;font-weight:800}
 /* 深色模式也維持陽光亮色 */
 @media (prefers-color-scheme: dark){
-  .abouttabs button{background:#fff;color:var(--ink);border-color:var(--sun)}
-  .abouttabs button.on{background:var(--orange);color:#fff;border-color:var(--orange)}
+  .abouttabs button{background:#C62828 !important;color:#fff !important;border-color:#B71C1C !important}
+  .abouttabs button.on{background:#8E0000 !important;color:#fff !important;border-color:#FFC531 !important}
   .card{background:#fff;border-color:#FFE0B2}
   .card h2,.card .target,.card .item,.card .item .t,.card .none-t,.card .sub,.card ul,.card li{color:var(--ink)}
   .card h3{color:#C2410C}
@@ -1032,8 +1032,8 @@ text-shadow:0 0 26px rgba(232,255,138,.35)}
 .pfdesc{font-size:19px;color:#6b5b45;margin-top:6px;line-height:1.4}
 .pfstate{font-size:19px;font-weight:900;color:#3D3830;white-space:nowrap}
 .pfbar{display:flex;gap:10px;align-items:center;margin-top:6px}
-.pfbar button{font:inherit;font-size:20px;font-weight:900;padding:8px 16px;border-radius:12px;
-  border:3px solid var(--sun);background:#fff;color:var(--ink);cursor:pointer}
+.pfbar button{font:inherit;font-size:20px;font-weight:900;padding:9px 18px;border-radius:12px;
+  border:3px solid #B71C1C;background:#C62828;color:#fff;cursor:pointer}
 </style>
 <div class="card"><h2>🛠 我的作品集</h2><div class="pf"><div class="pfrow" data-url="https://pi4-hermes.taila0b437.ts.net/"><span class="dot wait"></span><div class="pfmain"><a class="pfbtn" href="https://pi4-hermes.taila0b437.ts.net/" target="_blank" rel="noopener">育橙學習樂園</a><div class="pfdesc">數學九關、英文單字／句子聽考、點讀教材</div></div><span class="pfstate">檢查中</span></div><div class="pfrow" data-url="https://pi4-hermes.taila0b437.ts.net:10000/pi4music/upload"><span class="dot wait"></span><div class="pfmain"><a class="pfbtn" href="https://pi4-hermes.taila0b437.ts.net:10000/pi4music/upload" target="_blank" rel="noopener">RV101 音樂串流</a><div class="pfdesc">上傳音樂給眼鏡播放（要金鑰）</div></div><span class="pfstate">檢查中</span></div><div class="pfrow" data-url="https://easyfit.taila0b437.ts.net/"><span class="dot wait"></span><div class="pfmain"><a class="pfbtn" href="https://easyfit.taila0b437.ts.net/" target="_blank" rel="noopener">EasyFit</a><div class="pfdesc">運動訓練播放器（要帳密）</div></div><span class="pfstate">檢查中</span></div></div><div class="pfbar"><button onclick="pfCheckAll()">重新檢查</button><span class="pfdesc">綠燈＝現在連得到；紅燈＝斷線或服務沒開。點按鈕直接開啟。</span></div></div>
 <script>
