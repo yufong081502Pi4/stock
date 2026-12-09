@@ -756,7 +756,7 @@ html[data-theme] .theme-bar button.on, .theme-bar button.on{
   font-weight:900 !important;
 }
 body{padding-bottom:86px !important}
-</style><div class="abouttabs"><button class="on" onclick="showTab(0)">比價</button><button onclick="showTab(1)">行事曆</button><button onclick="showTab(2)">程式庫</button><button onclick="showTab(3)">待辦</button></div><div class="panel on"><div class="summary"><b class="summary-h">今日結論</b><br>Even G2：一般通路與社群都沒有符合的報價<br>JNA-202 PRO：沒有符合 1,200～1,500 的報價<br><span class="summary-note">沒有符合的會在下面標「沒有」，並列出查過的網站。</span></div><div class="card">
+</style><div class="abouttabs"><button class="on" onclick="showTab(0)">比價</button><button onclick="showTab(1)">行事曆</button><button onclick="showTab(2)">程式庫</button><button onclick="showTab(3)">待辦</button><button onclick="showTab(4)">作品集</button></div><div class="panel on"><div class="summary"><b class="summary-h">今日結論</b><br>Even G2：一般通路與社群都沒有符合的報價<br>JNA-202 PRO：沒有符合 1,200～1,500 的報價<br><span class="summary-note">沒有符合的會在下面標「沒有」，並列出查過的網站。</span></div><div class="card">
 <h2>Even G2 智慧眼鏡</h2>
 <div class="target">目標 <b>12,000</b> 左右　｜　最多不超過 <b>15,000</b></div>
 <h3>一般通路比價</h3>
@@ -1028,16 +1028,62 @@ text-shadow:0 0 26px rgba(232,255,138,.35)}
 <li>加風扇前後各記 1 小時溫度做對照</li>
 <li>評估再買一台便宜 Pi（Zero 2 W／3B+）專職播音樂，不佔主機資源</li>
 </ul>
-</div></div>
+</div></div><div class="panel">
+<style>
+.pf{display:grid;gap:12px;margin:10px 0 4px}
+.pfrow{display:flex;align-items:center;gap:14px;background:#fff;border:3px solid #FFE0B2;
+  border-radius:16px;padding:12px 14px}
+.dot{width:24px;height:24px;border-radius:50%;flex:0 0 24px;background:#9ca3af;
+  box-shadow:0 0 0 4px rgba(0,0,0,.06)}
+.dot.ok{background:#16a34a;box-shadow:0 0 0 4px rgba(22,163,74,.18)}
+.dot.ng{background:#dc2626;box-shadow:0 0 0 4px rgba(220,38,38,.18)}
+.dot.wait{background:#f59e0b;box-shadow:0 0 0 4px rgba(245,158,11,.20);animation:pfpulse 1s infinite}
+@keyframes pfpulse{0%,100%{opacity:1}50%{opacity:.35}}
+.pfmain{flex:1;min-width:0}
+.pfbtn{display:inline-block;font-size:24px;font-weight:900;line-height:1.3;color:#fff;
+  background:#C2410C;border-radius:12px;padding:10px 18px;text-decoration:none}
+.pfbtn:active{transform:scale(.98)}
+.pfdesc{font-size:19px;color:#6b5b45;margin-top:6px;line-height:1.4}
+.pfstate{font-size:19px;font-weight:900;color:#3D3830;white-space:nowrap}
+.pfbar{display:flex;gap:10px;align-items:center;margin-top:6px}
+.pfbar button{font:inherit;font-size:20px;font-weight:900;padding:8px 16px;border-radius:12px;
+  border:3px solid var(--sun);background:#fff;color:var(--ink);cursor:pointer}
+</style>
+<div class="card"><h2>🛠 我的作品集</h2><div class="pf"><div class="pfrow" data-url="https://pi4-hermes.taila0b437.ts.net/"><span class="dot wait"></span><div class="pfmain"><a class="pfbtn" href="https://pi4-hermes.taila0b437.ts.net/" target="_blank" rel="noopener">育橙學習樂園</a><div class="pfdesc">數學九關、英文單字／句子聽考、點讀教材</div></div><span class="pfstate">檢查中</span></div><div class="pfrow" data-url="https://pi4-hermes.taila0b437.ts.net:10000/pi4music/upload"><span class="dot wait"></span><div class="pfmain"><a class="pfbtn" href="https://pi4-hermes.taila0b437.ts.net:10000/pi4music/upload" target="_blank" rel="noopener">RV101 音樂串流</a><div class="pfdesc">上傳音樂給眼鏡播放（要金鑰）</div></div><span class="pfstate">檢查中</span></div><div class="pfrow" data-url="https://easyfit.taila0b437.ts.net/"><span class="dot wait"></span><div class="pfmain"><a class="pfbtn" href="https://easyfit.taila0b437.ts.net/" target="_blank" rel="noopener">EasyFit</a><div class="pfdesc">運動訓練播放器（要帳密）</div></div><span class="pfstate">檢查中</span></div></div><div class="pfbar"><button onclick="pfCheckAll()">重新檢查</button><span class="pfdesc">綠燈＝現在連得到；紅燈＝斷線或服務沒開。點按鈕直接開啟。</span></div></div>
+<script>
+(function(){
+  var items = Array.prototype.slice.call(document.querySelectorAll('.pfrow[data-url]'));
+  function setLight(row, state){
+    var d = row.querySelector('.dot');
+    d.className = 'dot ' + state;
+    row.querySelector('.pfstate').textContent =
+      state === 'ok' ? '正常' : state === 'ng' ? '連不上' : '檢查中';
+  }
+  function check(row){
+    var url = row.getAttribute('data-url');
+    setLight(row, 'wait');
+    var ctl = new AbortController();
+    var timer = setTimeout(function(){ ctl.abort(); }, 9000);
+    fetch(url, {mode:'no-cors', cache:'no-store', signal: ctl.signal})
+      .then(function(){ clearTimeout(timer); setLight(row, 'ok'); })
+      .catch(function(){ clearTimeout(timer); setLight(row, 'ng'); });
+  }
+  function checkAll(){ items.forEach(check); }
+  window.pfCheckAll = checkAll;
+  if (document.readyState === 'complete') checkAll();
+  else window.addEventListener('load', checkAll);
+})();
+</script>
+</div>
 <script>
 function showTab(i){
-  try{ history.replaceState(null,"",["#bijia","#cal","#lib","#todo"][i]||""); }catch(e){}
+  try{ history.replaceState(null,"",["#bijia","#cal","#lib","#todo","#works"][i]||""); }catch(e){}
   document.querySelectorAll('.abouttabs button').forEach(function(b,k){b.classList.toggle('on',k===i)});
   document.querySelectorAll('.panel').forEach(function(p,k){p.classList.toggle('on',k===i)});
   window.scrollTo({top:0,behavior:'smooth'});
 }
 window.addEventListener('load',function(){
-  var map={'#bijia':0,'#cal':1,'#lib':2,'#todo':3};
+  var map={'#bijia':0,'#cal':1,'#lib':2,'#todo':3,'#works':4};
   var h=(location.hash||'').toLowerCase();
   if(map[h]!==undefined){ showTab(map[h]); }
 });
