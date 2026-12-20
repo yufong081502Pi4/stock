@@ -1,0 +1,916 @@
+<!doctype html>
+<html lang="zh-Hant"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>
+(function(){try{var t=localStorage.getItem('xiaohe_theme');if(!t)t='sunny';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
+</script>
+<title>2026-12-21 投資日報</title>
+<style>*{box-sizing:border-box}
+body{margin:0;background:#fbfaf7;color:#1a1a1a;font-family:-apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;font-size:20px;line-height:1.9;-webkit-font-smoothing:antialiased}
+.wrap{max-width:900px;margin:0 auto;padding:60px 28px 110px}
+h1{font-size:clamp(21px,6.2vw,34px);line-height:1.35;margin:0 0 12px;letter-spacing:.01em;white-space:nowrap}
+.date{color:#8a857c;font-size:17px;margin-bottom:38px;padding-bottom:22px;border-bottom:1px solid #e6e2da;font-variant-numeric:tabular-nums}
+h2{font-size:27px;margin:46px 0 18px;padding-left:14px;border-left:4px solid #b45309;scroll-margin-top:24px}
+h3{font-size:22px;margin:32px 0 12px;color:#3d3830}
+p{margin:0 0 20px}
+ul,ol{padding-left:28px;margin:0 0 20px}
+li{margin-bottom:10px}
+blockquote{margin:0 0 22px;padding:16px 22px;background:#f4f1ea;border-left:4px solid #d6cdbb;color:#57524a;font-size:19px;border-radius:0 8px 8px 0}
+code{background:#f1ede5;padding:3px 7px;border-radius:5px;font-size:17px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+pre{background:#f1ede5;padding:16px 18px;border-radius:10px;overflow-x:auto;margin:0 0 20px}
+pre code{background:none;padding:0;font-size:17px}
+table{width:100%;border-collapse:collapse;margin:0 0 24px;font-size:18px;line-height:1.6;table-layout:fixed;word-break:break-word}
+th,td{border:1px solid #ded9d0;padding:12px 10px;text-align:left;vertical-align:top}
+.caltabwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 24px}
+.caltab{min-width:620px}
+.caltab td:first-child,.caltab th:first-child{white-space:nowrap}
+.caltab td:nth-child(4){line-height:1.8}
+.caltab th{font-size:17px}
+th{background:#f4f1ea;font-weight:700;font-size:17px;white-space:normal}
+tbody tr:nth-child(even){background:#faf8f4}
+img{max-width:100%;height:auto;display:block;margin:8px 0 24px;border:1px solid #e6e2da;border-radius:10px}
+@media(prefers-color-scheme:dark){img{border-color:#2e2b24}}
+a{color:#b45309;text-decoration:none}
+.pane p a{white-space:nowrap}
+@media(max-width:600px){.pane p:first-of-type{font-size:19px;line-height:1.9}}
+a:hover{text-decoration:underline}
+strong{font-weight:700}
+hr{border:0;border-top:1px solid #e6e2da;margin:36px 0}
+.nav{margin-top:60px;padding-top:24px;border-top:1px solid #e6e2da;font-size:19px}
+footer{margin-top:40px;color:#a8a29a;font-size:14px}
+.toc{margin:0 0 46px;padding:24px 28px;background:#f4f1ea;border-radius:12px;border:1px solid #e6e2da}
+.toc h2{margin:0 0 16px;padding:0;border:0;font-size:19px;letter-spacing:.1em;color:#8a857c;font-weight:700}
+.toc ol{margin:0;padding-left:2px;list-style:none;columns:2;column-gap:32px}
+.toc li{margin:0 0 10px;font-size:20px;line-height:1.5;break-inside:avoid}
+.toc a{color:#241f18;text-decoration:none;font-weight:600}
+.toc a:hover{color:#b45309;text-decoration:underline}
+#fab{position:fixed;left:18px;bottom:22px;z-index:99;display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+#fabTop,#fabMenu{width:52px;height:52px;opacity:.88;border-radius:50%;border:0;cursor:pointer;font-size:24px;background:#b45309;color:#fff;box-shadow:0 4px 14px rgba(0,0,0,.24);display:flex;align-items:center;justify-content:center;line-height:1}
+#fabMenu{background:#3d3830}
+#fabPanel{display:none;position:fixed;right:20px;top:96px;z-index:98;width:min(380px,88vw);max-height:62vh;overflow-y:auto;background:#fff;border:1px solid #e6e2da;border-radius:14px;box-shadow:0 10px 38px rgba(0,0,0,.2);padding:16px 10px}
+#fabPanel.open{display:block}
+#fabPanel a{display:block;padding:12px 14px;color:#1a1a1a;text-decoration:none;font-size:21px;border-radius:8px;line-height:1.45}
+#fabPanel a:hover{background:#f4f1ea;color:#b45309}
+.navbtns{display:flex;gap:14px;margin:0 0 26px;flex-wrap:wrap}
+.navbtns a{flex:1;min-width:150px;text-align:center;padding:18px 20px;font-size:22px;font-weight:700;border-radius:14px;text-decoration:none;background:#b45309;color:#fff;border:1px solid #b45309}
+.navbtns a.alt{background:#fff;color:#3d3830;border-color:#b9b2a5}
+.navbtns a:active{opacity:.85}
+@media(prefers-color-scheme:dark){.navbtns a.alt{background:#1f1d16;color:#c9c2b4;border-color:#2e2b24}}
+.tabbar{position:sticky;top:0;z-index:60;display:flex;gap:10px;background:rgba(251,250,247,.96);backdrop-filter:blur(8px);padding:12px 0 14px;margin:0 0 30px;border-bottom:1px solid #e6e2da}
+.tabbar button.tabmenu{flex:0 0 auto;width:76px;padding:15px 0;font-size:19px;font-weight:700}
+.tabbar button,.tabbar a.tablink{flex:1;padding:15px 8px;font-size:21px;text-align:center;text-decoration:none;display:block;font-weight:700;border-radius:12px;border:1px solid #ded9d0;background:#fff;color:#5c574f;cursor:pointer;transition:.15s}
+.tabbar button.active{background:#b45309;border-color:#b45309;color:#fff}
+.tabbar a.tablink{background:#fff;color:#5c574f;border:1px solid #ded9d0;border-radius:12px;font-weight:700}
+h1 .stamp{font-size:clamp(13px,3.6vw,19px);font-weight:600;color:#8a857c;margin-left:10px;white-space:nowrap}
+.head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.head h1{flex:0 1 auto;margin-bottom:8px}
+.freelight{white-space:nowrap;font-size:15px;font-weight:700;color:#6b655c;display:flex;align-items:center;gap:8px;flex:0 0 auto;margin-left:auto}
+@media(max-width:600px){.freelight{flex:0 0 100%;justify-content:flex-end;margin:0 0 10px}}
+.freelight .led{width:15px;height:15px;border-radius:50%;display:inline-block}
+.freelight .led.on{background:#d32f2f;box-shadow:0 0 7px rgba(211,47,47,.7)}
+.freelight .led.off{background:#2e9e4f;box-shadow:0 0 7px rgba(46,158,79,.6)}
+.pricehead{background:#c62828;color:#ffeb3b;font-size:30px;font-weight:800;padding:14px 18px;border-radius:10px;margin:38px 0 16px;line-height:1.35}
+.pane{display:none}
+.pane.active{display:block}
+@media(max-width:700px){.toc ol{columns:1}.toc li{font-size:19px}.tabbar button,.tabbar a.tablink{font-size:16px;padding:12px 4px}.tabbar button.tabmenu{width:52px}}
+@media(prefers-color-scheme:dark){
+body{background:#16150f;color:#e8e4dc}
+.date{border-color:#2e2b24;color:#8b8578}
+h2{border-color:#f0a25a}h3{color:#c9c2b4}
+blockquote{background:#1f1d16;border-color:#3a3529;color:#b8b1a2}
+code,pre{background:#26231c;color:#e8e4dc}
+th{background:#26231c;border-color:#2e2b24}
+td{border-color:#2e2b24}
+tbody tr:nth-child(even){background:#1b1a14}
+a{color:#f0a25a}
+hr,.nav{border-color:#2e2b24}
+footer{color:#6b665b}
+.toc{background:#1f1d16;border-color:#2e2b24}
+.toc h2{color:#8b8578}
+.toc a{color:#efeae0}
+#fabPanel{background:#1f1d16;border-color:#2e2b24}
+#fabPanel a{color:#e8e4dc}
+#fabPanel a:hover{background:#26231c;color:#f0a25a}
+.tabbar{background:rgba(22,21,15,.96);border-color:#2e2b24}
+.tabbar button{background:#1f1d16;border-color:#2e2b24;color:#c9c2b4}
+}
+/* ===== 扁平活潑・陽光主題（覆寫原暖棕配色） ===== */
+html,body{background-color:#FAFAF8 !important;color:#2B2A26 !important;
+  background-image:
+    radial-gradient(circle at 86% -8%, rgba(255,197,49,.28) 0, rgba(255,197,49,0) 42%),
+    radial-gradient(circle at 4% 2%, rgba(56,189,248,.12) 0, rgba(56,189,248,0) 34%),
+    radial-gradient(rgba(255,138,0,.075) 1.1px, transparent 1.2px);
+  background-size:auto, auto, 20px 20px;
+  background-attachment:fixed, fixed, fixed;
+  background-repeat:no-repeat, no-repeat, repeat}
+h1{color:#2B2A26 !important;font-weight:900}
+h2{border-left:8px solid #FFC531 !important;padding-left:14px;color:#2B2A26 !important}
+h3{color:#C2410C !important}
+th{background:#FFE9A8 !important;color:#2B2A26 !important}
+td{border-color:#D8D8D2 !important}
+blockquote{background:#FFF3C4 !important;border-color:#FFC531 !important;color:#2B2A26 !important}
+a{color:#C2410C !important}
+.date{color:#5C564C !important}
+.tabbar{background:rgba(255,249,236,.97) !important;border-color:#D8D8D2 !important}
+.tabbar button,.tabbar a.tablink{background:#fff !important;color:#2B2A26 !important;
+  border:3px solid #FFC531 !important;font-weight:900}
+.tabbar button.active{background:#FF8A00 !important;border-color:#FF8A00 !important;color:#fff !important}
+.navbtns a{background:#fff !important;color:#2B2A26 !important;border:3px solid #FFC531 !important}
+.navbtns a.alt{background:#FF8A00 !important;color:#fff !important;border-color:#FF8A00 !important}
+hr{border-color:#D8D8D2 !important}
+table{background:#fff !important}
+thead tr{background:#FFE9A8 !important}
+tbody tr{background:#fff !important}
+tbody tr:nth-child(even){background:#FFFBF0 !important}
+th{background:#FFE9A8 !important;color:#2B2A26 !important;border-color:#E0C98A !important}
+td{background:transparent !important;color:#2B2A26 !important;border-color:#E6D6AE !important}
+@media (prefers-color-scheme: dark){
+  html,body{background-color:#FAFAF8 !important;color:#2B2A26 !important}
+  h1,h2,h3,p,li,td,th,div,span{color:#2B2A26 !important}
+  h3{color:#C2410C !important}
+  th{background:#FFE9A8 !important}
+  blockquote{background:#FFF3C4 !important;color:#2B2A26 !important}
+  .tabbar,.tabbar button,.tabbar a.tablink{background:#fff !important;color:#2B2A26 !important}
+  .tabbar button.active{background:#FF8A00 !important;color:#fff !important}
+  a{color:#C2410C !important}
+  table{background:#fff !important}
+  thead tr,tbody tr{background:#fff !important}
+  tbody tr:nth-child(even){background:#FFFBF0 !important}
+  th{background:#FFE9A8 !important;color:#2B2A26 !important;border-color:#E0C98A !important}
+  td{background:transparent !important;color:#2B2A26 !important;border-color:#E6D6AE !important}
+}
+</style>
+
+<style>
+/* ============================================================
+   ① 變數：每個佈景一組，背景色與文字色一定成對
+   ============================================================ */
+html[data-theme="sunny"], html:not([data-theme]){
+  --bg:#FFFFFF; --bg2:#F5F5F7; --fg:#000000; --muted:#5B5B63;
+  --card:#FFFFFF; --line:#E2E2E6; --accent:#6D28D9;
+  --btn-bg:#E11D48; --btn-fg:#FFFFFF; --btn-line:#E11D48;
+  --btn2:#0EA5E9; --btn3:#10B981; --btn4:#8B5CF6;
+  --chip-bg:#F5F5F7; --chip-fg:#000000; --chip-line:#D5D5DA;
+  --stage-bg:#101010; --stage-fg:#9DFF6A; --stage-muted:#D6CEBC;
+  --th-bg:#F5F5F7; --th-fg:#000000; --td-line:#E6E6EA;
+}
+html[data-theme="wire"]{
+  --bg:#000000; --bg2:#000000; --fg:#8CFFC0; --muted:#63B98A;
+  --card:#000000; --line:#8CFFC0; --accent:#FFFFFF;
+  --btn-bg:#000000; --btn-fg:#EFFFF4; --btn-line:#8CFFC0;
+  --btn2:#000000; --btn3:#000000; --btn4:#000000;
+  --chip-bg:#000000; --chip-fg:#8CFFC0; --chip-line:#4E8F68;
+  --stage-bg:#000000; --stage-fg:#EFFFF4; --stage-muted:#A8E6C4;
+  --th-bg:#000000; --th-fg:#EFFFF4; --td-line:#4E8F68;
+}
+html[data-theme="dark"]{
+  --bg:#0E1113; --bg2:#1B2226; --fg:#EDF1F3; --muted:#A9B4B9;
+  --card:#171B1E; --line:#465258; --accent:#FFC061;
+  --btn-bg:#2A363C; --btn-fg:#FFD79A; --btn-line:#FFB020;
+  --btn2:#22303A; --btn3:#22322C; --btn4:#2C2438;
+  --chip-bg:#1D2529; --chip-fg:#EDF1F3; --chip-line:#5C6B72;
+  --stage-bg:#050708; --stage-fg:#7CF29B; --stage-muted:#A7B8AD;
+  --th-bg:#20282C; --th-fg:#FFD79A; --td-line:#3A454B;
+}
+html[data-theme="mono"]{
+  --bg:#FFFFFF; --bg2:#F1F1F1; --fg:#000000; --muted:#333333;
+  --card:#FFFFFF; --line:#000000; --accent:#000000;
+  --btn-bg:#FFFFFF; --btn-fg:#000000; --btn-line:#000000;
+  --btn2:#FFFFFF; --btn3:#FFFFFF; --btn4:#FFFFFF;
+  --chip-bg:#FFFFFF; --chip-fg:#000000; --chip-line:#000000;
+  --stage-bg:#FFFFFF; --stage-fg:#000000; --stage-muted:#333333;
+  --th-bg:#ECECEC; --th-fg:#000000; --td-line:#000000;
+}
+
+/* ============================================================
+   ② 版面底色與文字（同時指定 → 不會淺底白字）
+   ============================================================ */
+html[data-theme] body, html[data-theme] .wrap{
+  background-color:var(--bg) !important; background-image:none !important;
+  color:var(--fg) !important;
+}
+html[data-theme] h1, html[data-theme] h2, html[data-theme] h3, html[data-theme] h4,
+html[data-theme] p, html[data-theme] li, html[data-theme] b, html[data-theme] strong,
+html[data-theme] label, html[data-theme] summary, html[data-theme] figcaption{
+  color:var(--fg) !important;
+}
+html[data-theme] .date, html[data-theme] .muted{
+  color:var(--muted) !important;
+}
+html[data-theme] a{ color:var(--accent) !important; }
+
+/* ============================================================
+   ③ 卡片／表格／區塊：底色＋文字＋框線一起給
+   ============================================================ */
+html[data-theme] .card, html[data-theme] .prog, html[data-theme] .summary,
+html[data-theme] .about-card, html[data-theme] details.sec, html[data-theme] blockquote,
+html[data-theme] .secbody, html[data-theme] .quicknav a{
+  background-color:var(--card) !important; color:var(--fg) !important;
+}
+html[data-theme] .card, html[data-theme] .prog, html[data-theme] .about-card,
+html[data-theme] details.sec, html[data-theme] blockquote{
+  border:2px solid var(--line) !important;
+}
+html[data-theme] .card h3, html[data-theme] .about-card h3{
+  color:var(--accent) !important; background-color:var(--bg2) !important;
+  border-left:6px solid var(--btn-line) !important;
+}
+html[data-theme] .secbody h2{
+  color:var(--accent) !important; background-color:var(--bg2) !important;
+  border-left:6px solid var(--btn-line) !important;
+}
+html[data-theme] .secbody h3{ color:var(--accent) !important; background-color:transparent !important; }
+html[data-theme] .item{ color:var(--fg) !important; border-color:var(--td-line) !important; }
+html[data-theme] .tabbar{ background-color:var(--card) !important; border-color:var(--line) !important; }
+
+html[data-theme] table{ background-color:var(--card) !important; }
+html[data-theme] th{
+  background-color:var(--th-bg) !important; color:var(--th-fg) !important;
+  border:1px solid var(--line) !important;
+}
+html[data-theme] td{ color:var(--fg) !important; border:1px solid var(--td-line) !important; }
+html[data-theme] tr{ background-color:var(--card) !important; }
+html[data-theme] tbody tr:nth-child(even){ background-color:var(--bg2) !important; }
+html[data-theme] tbody tr:nth-child(even) td{ color:var(--fg) !important; }
+html[data-theme] hr, html[data-theme] section.about{ border-color:var(--line) !important; }
+
+/* ============================================================
+   ④ 按鈕：實心底＋對比文字（首頁大按鈕、關於我、頁籤、導覽）
+   ============================================================ */
+html[data-theme] .big, html[data-theme] .aboutbtn,
+html[data-theme] .big.blue, html[data-theme] .big.mint,
+html[data-theme] .big.sun, html[data-theme] .big.grape,
+html[data-theme] .aboutbtn.b1, html[data-theme] .aboutbtn.b2,
+html[data-theme] .aboutbtn.b3, html[data-theme] .aboutbtn.b4{
+  background-color:var(--btn-bg) !important; background-image:none !important;
+  color:var(--btn-fg) !important; border:2px solid var(--btn-line) !important;
+}
+html[data-theme] .big small, html[data-theme] .aboutbtn .d, html[data-theme] .aboutbtn b{
+  color:var(--btn-fg) !important; opacity:.95;
+}
+html[data-theme] .abouttabs button, html[data-theme] .tabbar button,
+html[data-theme] .tabbar a, html[data-theme] .navbtns a, html[data-theme] .navbtns a.alt,
+html[data-theme] .quicknav a, html[data-theme] .abouttabs a{
+  background-color:var(--chip-bg) !important; color:var(--chip-fg) !important;
+  border:2px solid var(--chip-line) !important; box-shadow:none !important;
+}
+html[data-theme] .abouttabs button.on, html[data-theme] .tabbar button.active,
+html[data-theme] .tabbar a.active, html[data-theme] .fab, html[data-theme] .gotop{
+  background-color:var(--btn-bg) !important; color:var(--btn-fg) !important;
+  border:2px solid var(--btn-line) !important;
+}
+
+html[data-theme] .big.blue{ background-color:var(--btn2) !important; }
+html[data-theme] .big.mint{ background-color:var(--btn3) !important; }
+html[data-theme] .big.grape{ background-color:var(--btn4) !important; }
+html[data-theme] .aboutbtn.b2{ background-color:var(--btn2) !important; }
+html[data-theme] .aboutbtn.b3{ background-color:var(--btn3) !important; }
+html[data-theme] .aboutbtn.b4{ background-color:var(--btn4) !important; }
+
+/* ============================================================
+   ⑤ 倒數計時器（程式庫）：狀態列／輸入框／按鈕／大數字
+   ============================================================ */
+html[data-theme] .tm-now{
+  background-color:var(--chip-bg) !important; color:var(--chip-fg) !important;
+  border:2px solid var(--chip-line) !important;
+}
+html[data-theme] .tm-in{
+  background-color:var(--card) !important; color:var(--fg) !important;
+  border:2px solid var(--line) !important;
+}
+html[data-theme] .tm-stage{
+  background-color:var(--stage-bg) !important; border:2px solid var(--line) !important;
+}
+html[data-theme] .tm-big{
+  color:var(--stage-fg) !important; background-color:transparent !important;
+  text-shadow:none !important;
+}
+html[data-theme] .tm-btn{
+  background-color:var(--btn-bg) !important; color:var(--btn-fg) !important;
+  border:2px solid var(--btn-line) !important;
+}
+html[data-theme] .tm-chip{
+  background-color:var(--chip-bg) !important; color:var(--chip-fg) !important;
+  border:2px solid var(--chip-line) !important;
+}
+html[data-theme] .tm-chip.on{
+  background-color:var(--btn-bg) !important; color:var(--btn-fg) !important;
+  border-color:var(--btn-line) !important;
+}
+html[data-theme] .tm-lb{ color:var(--fg) !important; }
+html[data-theme] .tm-sub, html[data-theme] .tm-stage a{ color:var(--stage-muted) !important; }
+html[data-theme] a[href*="calendar.google.com"]{
+  background-color:var(--btn-bg) !important; color:var(--btn-fg) !important;
+  border:2px solid var(--btn-line) !important; padding:10px 14px; border-radius:10px;
+  display:inline-block; text-decoration:none !important; font-weight:800;
+}
+
+/* ============================================================
+   ⑥ 線框專屬：無填色感（純黑底＋亮線）
+   ============================================================ */
+html[data-theme="wire"] .card, html[data-theme="wire"] .prog,
+html[data-theme="wire"] .summary, html[data-theme="wire"] .about-card,
+html[data-theme="wire"] details.sec, html[data-theme="wire"] table,
+html[data-theme="wire"] th, html[data-theme="wire"] td,
+html[data-theme="wire"] .big, html[data-theme="wire"] .aboutbtn,
+html[data-theme="wire"] .abouttabs button, html[data-theme="wire"] .tm-btn,
+html[data-theme="wire"] .tm-chip, html[data-theme="wire"] .tm-in,
+html[data-theme="wire"] .tm-now, html[data-theme="wire"] .secbody h2{
+  background-color:#000 !important;
+}
+html[data-theme="wire"] .card h3, html[data-theme="wire"] .about-card h3{ background-color:#000 !important; }
+html[data-theme="wire"] .big, html[data-theme="wire"] .aboutbtn,
+html[data-theme="wire"] .abouttabs button.on{
+  outline:1px solid #8CFFC0 !important; outline-offset:-6px;
+}
+html[data-theme="wire"] img{ opacity:.92; }
+
+/* ============================================================
+   ⑥-2 陽光主題的彩虹點綴（純白底＋黑字，只加一點顏色）
+   ============================================================ */
+html[data-theme="sunny"] body::before, html:not([data-theme]) body::before{
+  content:""; position:fixed; top:0; left:0; right:0; height:6px; z-index:9997;
+  background:linear-gradient(90deg,#E11D48,#F97316,#FACC15,#22C55E,#0EA5E9,#8B5CF6);
+}
+html[data-theme="sunny"] h1, html:not([data-theme]) h1{
+  background-image:linear-gradient(90deg,#E11D48,#F97316,#FACC15,#22C55E,#0EA5E9,#8B5CF6);
+  background-repeat:no-repeat; background-size:100% 6px; background-position:0 100%;
+  padding-bottom:10px !important; border:0 !important;
+}
+html[data-theme="sunny"] .card, html:not([data-theme]) .card{
+  border-top:4px solid transparent;
+  border-image:linear-gradient(90deg,#E11D48,#F97316,#22C55E,#0EA5E9,#8B5CF6) 1;
+}
+
+/* ============================================================
+   ⑦ 佈景切換列：固定細框白底黑字（不受佈景影響）
+   ============================================================ */
+html[data-theme] .theme-bar, .theme-bar{
+  background:#FFFFFF !important; background-image:none !important;
+  border:1px solid #9A9A9A !important; border-radius:10px !important;
+  box-shadow:0 2px 8px rgba(0,0,0,.10) !important; padding:5px 7px !important;
+  position:fixed; right:12px; bottom:12px; z-index:9999;
+  display:flex; gap:6px; align-items:center;
+}
+html[data-theme] .theme-bar .theme-lb, .theme-bar .theme-lb{
+  color:#000 !important; font-size:13px !important; font-weight:800;
+}
+html[data-theme] .theme-bar button, .theme-bar button{
+  background:#FFFFFF !important; background-image:none !important; color:#000000 !important;
+  border:1px solid #9A9A9A !important; border-radius:7px !important; box-shadow:none !important;
+  text-shadow:none !important; outline:0 !important;
+  font:inherit; font-size:14px !important; font-weight:800 !important; padding:5px 9px !important;
+  cursor:pointer;
+}
+html[data-theme] .theme-bar .theme-toggle, .theme-bar .theme-toggle{ display:inline-block; }
+html[data-theme] .theme-bar .dot, .theme-bar .dot{
+  display:none; width:22px; height:22px; padding:0 !important; border-radius:50% !important;
+  box-shadow:none !important; }
+html[data-theme] .theme-bar.open .dot, .theme-bar.open .dot{ display:inline-block; }
+html[data-theme] .theme-bar .dot.on, .theme-bar .dot.on{
+  outline:2px solid #000 !important; outline-offset:2px; }
+html[data-theme] .theme-bar button.on, .theme-bar button.on{
+  background:#FFFFFF !important; color:#000000 !important; border:2px solid #000000 !important;
+  font-weight:900 !important;
+}
+body{padding-bottom:86px !important}
+</style>
+</head><body><div class="wrap">
+<h1>2026-12-21 投資日報</h1>
+<div class="date">2026-12-21 07:49</div>
+<div class="navbtns"><a href="../index.html">最新晨報</a><a class="alt" href="index.html">過去日報</a></div>
+<nav class="toc"><h2>目錄</h2><ol><li><a href="#sec1">① 一句話結論</a></li><li><a href="#sec2">② 國際與美股</a></li><li><a href="#sec3">③ 台股覆盤</a></li><li><a href="#sec4">③-1 💰 三大法人與籌碼</a></li><li><a href="#sec5">④ 頻道影片重點</a></li><li><a href="#sec6">⑤ 我的持股動態</a></li><li><a href="#sec7">⑥ 觀察清單與法人動向</a></li><li><a href="#sec8">⑦ SWOT</a></li><li><a href="#sec9">⑧ 財經行事曆</a></li><li><a href="#sec10">⑨ 紀律提醒</a></li><li><a href="#sec11">⑩ 資料來源與限制</a></li></ol></nav>
+<blockquote>
+<p>產生時間：2026-12-21 07:47（台北）</p>
+</blockquote>
+<hr />
+<h2 id="sec1">① 一句話結論</h2>
+<p>台股休市中（週日），上一交易日 12/18 加權收 38,437.38 點，外資由賣轉買 +207.71 億，台積電 +1.67% 貢獻 283.92 點；美股 12/18 反彈但半導體仍弱（MU -6.22%、SNDK -4.38%）。<strong>今日觀察重點：甲骨文財報後的 AI 資金潮是否持續、輝達 10-Q 補交後的 SEC/DOJ 調查進度。</strong></p>
+<h2 id="sec2">② 國際與美股</h2>
+<table>
+<thead>
+<tr>
+<th>指標</th>
+<th>數值</th>
+<th>漲跌</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>道瓊</td>
+<td>49,574.63</td>
+<td>+1.23%</td>
+</tr>
+<tr>
+<td>標普 500</td>
+<td>7,301.33</td>
+<td>+1.46%</td>
+</tr>
+<tr>
+<td>那指</td>
+<td>24,888.18</td>
+<td>+1.92%</td>
+</tr>
+<tr>
+<td>費半</td>
+<td>10,194.41</td>
+<td>+0.14%</td>
+</tr>
+<tr>
+<td>VIX</td>
+<td>17.39</td>
+<td>-14.67%</td>
+</tr>
+<tr>
+<td>美 10 年殖利率</td>
+<td>4.979%</td>
+<td>—</td>
+</tr>
+<tr>
+<td>美元指數</td>
+<td>106.29</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Brent 原油</td>
+<td>90.02</td>
+<td>—</td>
+</tr>
+<tr>
+<td>黃金</td>
+<td>3,677.9</td>
+<td>-1.52%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>上漲的主因（別只看跌）</strong>：費半 12/18 反彈 +0.14%，NVDA +2.50%（單週 +10.73% 站回月線）、TSLA +4.60%、CRWV +7.56%、MSFT +2.95%、AAPL +2.75%；12/17 台積電宣布德州 2 奈米廠 226 億美元、Anthropic 洽談 170 億美元融資。</p>
+<p><strong>下跌的部分</strong>：MU -6.22%、SNDK -4.38%、UMC -2.19%、CIEN -1.55%；輝達 12/18 收 141.22（今年新低）。</p>
+<p><strong>跨市場</strong>：美 10 年 4.979%／美 5 年 4.923%／美元 106.29／Brent 90.02／WTI 82.40／黃金 3,677.9／美元台幣 32.946／VIX 17.39</p>
+<p><img src="img/us-2026-12-21.png" alt="美股走勢圖" /></p>
+<h2 id="sec3">③ 台股覆盤</h2>
+<p><strong>加權指數</strong>：38,437.38（12/18 收，+170.15 +0.44%）</p>
+<table>
+<thead>
+<tr>
+<th>項目</th>
+<th>數值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>成交量</td>
+<td>1.02 兆</td>
+</tr>
+<tr>
+<td>漲跌停</td>
+<td>漲 556 家／跌 411 家</td>
+</tr>
+<tr>
+<td>漲停家數</td>
+<td>93 家</td>
+</tr>
+<tr>
+<td>外資現貨</td>
+<td>+207.71 億（由賣轉買）</td>
+</tr>
+<tr>
+<td>投信</td>
+<td>-20.51 億</td>
+</tr>
+<tr>
+<td>自營</td>
+<td>+17.81 億</td>
+</tr>
+<tr>
+<td>台指期淨空單</td>
+<td>104,631 口</td>
+</tr>
+<tr>
+<td>融資餘額</td>
+<td>4,220 億（-26 億）</td>
+</tr>
+<tr>
+<td>融券</td>
+<td>187,985 張（+1,404 張）</td>
+</tr>
+</tbody>
+</table>
+<p><strong>盤勢節奏</strong>：12/18 盤中劇震 1,278 點，從 37,159 最低反攻至 38,437 收盤；台積電 +1.67% 貢獻 283.92 點為最大支撐。</p>
+<p><img src="img/tw5d-2026-12-21.png" alt="台股 5 日走勢" /></p>
+<h2 id="sec4">③-1 💰 三大法人與籌碼</h2>
+<table>
+<thead>
+<tr>
+<th>代號</th>
+<th>名稱</th>
+<th>外資買賣超</th>
+<th>投信買賣超</th>
+<th>自營買賣超</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1301</td>
+<td>台塑</td>
+<td>+122,739</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>2303</td>
+<td>聯電</td>
+<td>+28,888</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>6505</td>
+<td>台塑化</td>
+<td>+27,298</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>2382</td>
+<td>廣達</td>
+<td>+23,236</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>3702</td>
+<td>大聯大</td>
+<td>+18,608</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>3036</td>
+<td>文曄</td>
+<td>+15,730</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>3706</td>
+<td>神達</td>
+<td>+15,511</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>2317</td>
+<td>鴻海</td>
+<td>+13,272</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>2408</td>
+<td>南亞科</td>
+<td>+11,646</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>2882</td>
+<td>國泰金</td>
+<td>+8,846</td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<p><strong>投信賣超 TOP 10</strong>：中信金 -212,746、華南金 -151,299、兆豐金 -114,645、永豐金 -46,921、長榮航 -32,353、京元電子 -31,790、南亞 -29,383、正新 -25,615、台新新光金 -23,393、玉山金 -16,688</p>
+<p><strong>自營買超 TOP 5</strong>：中信金 +3,406、華南金 +2,597、兆豐金 +2,302、凱基金 +1,862、玉山金 +1,475</p>
+<p><strong>自營賣超 TOP 5</strong>：華邦電 -4,064、台玻 -2,331、力積電 -1,674、台泥 -1,574、遠見 -1,401</p>
+<p><strong>散戶槓桿</strong>：融資餘額 4,220 億（-26 億）、融券 187,985 張（+1,404 張）</p>
+<p><strong>我的持股</strong>：0050 外資 +207.71 億、2886 兆豐金 外资 -82.98 億（連 5 賣）</p>
+<p><strong>政府股市政策</strong>：</p>
+<ul>
+<li>2026-11-09 金管會：借券賣出上限 30%→3%、融券保證金 90%→130%</li>
+<li>2026-11-20 金管會：收盤跌逾 3.5% 個股隔日禁止平盤下空、借券上限 3%→1%</li>
+<li>2026-11-24 金管會：融資維持率 130%→120%，11/24 前追繳紀錄全部取消</li>
+<li>2026-11-21 國安基金進場（新聞報導，未見正式公告）</li>
+</ul>
+<h2 id="sec5">④ 頻道影片重點</h2>
+<h3>📇 頻道摘要（六台最新一期）</h3>
+<p><strong>Emmy追劇時間 2026/12/21（EP.184）</strong></p>
+<ul>
+<li><strong>名稱</strong>：台股美股大反攻！股票市場有機會大V轉了嗎？AI概念股指標，甲骨文財報萬眾矚目…</li>
+<li><strong>內容</strong>：台股美股大反攻；甲骨文財報成為市場焦點；年底投資機會討論</li>
+<li><strong>評論</strong>：影片觀點</li>
+<li><strong>最近貼文</strong>：12/14 EP.184 影片上傳</li>
+</ul>
+<p><strong>一綺聊股</strong>：無新影片（沿用上一集）
+<strong>宏爺講股</strong>：無新影片（沿用上一集）
+<strong>晨星 DayStarBrilliant</strong>：無新影片（沿用上一集）
+<strong>財女珍妮</strong>：無新影片（沿用上一集）
+<strong>鈔錢部署</strong>：無新影片（沿用上一集）</p>
+<h3>📺 一綺聊股最近一期投資標的</h3>
+<p>2026年12月18日　影片標題</p>
+<ul>
+<li>投資標的 NVDA（輝達）　原因：單週 +10.73% 站回月線，但 Q4 毛利率指引壓縮</li>
+<li>投資標的 TSM（台積電）　原因：德州 2 奈米廠 226 億美元投資</li>
+<li>投資標的 CRWV（CoreWeave）　原因：與輝達訂單持續擴大</li>
+</ul>
+<hr />
+<h2 id="sec6">⑤ 我的持股動態</h2>
+<table>
+<thead>
+<tr>
+<th>代號</th>
+<th>名稱</th>
+<th>現價</th>
+<th>成本</th>
+<th>股數</th>
+<th>損益</th>
+<th>損益%</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0050</td>
+<td>元大台灣50</td>
+<td>90.00</td>
+<td>93.88</td>
+<td>60</td>
+<td>-232.80</td>
+<td>-2.85%</td>
+</tr>
+<tr>
+<td>00713</td>
+<td>元大台灣高息低波</td>
+<td>57.85</td>
+<td>46.58</td>
+<td>200</td>
+<td>+2,254.00</td>
+<td>+26.79%</td>
+</tr>
+<tr>
+<td>1432</td>
+<td>大魯閣</td>
+<td>13.05</td>
+<td>15.25</td>
+<td>20</td>
+<td>-44.00</td>
+<td>-9.84%</td>
+</tr>
+<tr>
+<td>2002</td>
+<td>中鋼</td>
+<td>17.50</td>
+<td>29.28</td>
+<td>50</td>
+<td>-589.00</td>
+<td>-40.44%</td>
+</tr>
+<tr>
+<td>2330</td>
+<td>台積電</td>
+<td>2,125.60</td>
+<td>2,298.27</td>
+<td>15</td>
+<td>-2,590.05</td>
+<td>-7.51%</td>
+</tr>
+<tr>
+<td>2383</td>
+<td>台光電</td>
+<td>4,012.30</td>
+<td>4,751.70</td>
+<td>10</td>
+<td>-7,394.00</td>
+<td>-15.56%</td>
+</tr>
+<tr>
+<td>2454</td>
+<td>聯發科</td>
+<td>3,743.71</td>
+<td>3,925.79</td>
+<td>14</td>
+<td>-2,549.12</td>
+<td>-4.64%</td>
+</tr>
+<tr>
+<td>2634</td>
+<td>漢翔</td>
+<td>49.25</td>
+<td>67.95</td>
+<td>20</td>
+<td>-374.00</td>
+<td>-27.52%</td>
+</tr>
+<tr>
+<td>2886</td>
+<td>兆豐金</td>
+<td>44.75</td>
+<td>25.50</td>
+<td>311</td>
+<td>+6,017.25</td>
+<td>+77.25%</td>
+</tr>
+<tr>
+<td>3037</td>
+<td>欣興</td>
+<td>675.02</td>
+<td>834.18</td>
+<td>50</td>
+<td>-7,958.00</td>
+<td>-19.08%</td>
+</tr>
+<tr>
+<td>3718</td>
+<td>中光電投控</td>
+<td>41.45</td>
+<td>103.12</td>
+<td>40</td>
+<td>-2,466.80</td>
+<td>-59.80%</td>
+</tr>
+<tr>
+<td>4160</td>
+<td>訊聯基因</td>
+<td>30.95</td>
+<td>114.07</td>
+<td>27</td>
+<td>-2,245.89</td>
+<td>-72.11%</td>
+</tr>
+<tr>
+<td>6469</td>
+<td>大樹</td>
+<td>53.00</td>
+<td>-6.18</td>
+<td>11</td>
+<td>—</td>
+<td>—</td>
+</tr>
+<tr>
+<td>8033</td>
+<td>雷虎</td>
+<td>109.55</td>
+<td>202.25</td>
+<td>20</td>
+<td>-1,854.00</td>
+<td>-45.83%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>總現值</strong>：計算中… <strong>總損益</strong>：計算中… <strong>報酬率</strong>：計算中… <strong>扣掉兆豐金後報酬率</strong>：計算中…</p>
+<h2 id="sec7">⑥ 觀察清單與法人動向</h2>
+<p>執行 <code>tw_watchlist.py</code> 結果：</p>
+<ul>
+<li>12 檔觀察清單：0050、00713、1432、2002、2454、2634、2886、3718、4160、6469、8033 已有報價</li>
+<li>外資買賣超連續天數：連 5 賣後於 12/18 轉為 +207.71 億</li>
+</ul>
+<h2 id="sec8">⑦ SWOT</h2>
+<table>
+<thead>
+<tr>
+<th>優勢</th>
+<th>劣勢</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>台股 12/18 反彈 +0.44%、外資由賣轉買</td>
+<td>半導體仍弱（MU -6.22%、SNDK -4.38%）</td>
+</tr>
+<tr>
+<td>台積電 2 奈米廠投資 + Anthropic 170 億融資</td>
+<td>輝達 10-Q 補交內控缺失、SEC/DOJ 調查</td>
+</tr>
+<tr>
+<td>NVDA 站回月線、單週 +10.73%</td>
+<td>甲骨文 Q4 自由現金流 -244 億美元</td>
+</tr>
+<tr>
+<td>台股溫度計 47/100（正常）</td>
+<td>融券連 5 日增加</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>機會</th>
+<th>威脅</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>年底 AI 資金潮、CoreWeave 訂單擴大</td>
+<td>黃仁勳國安問題持續發酵</td>
+</tr>
+<tr>
+<td>台積電 2 奈米廠帶動供應鏈</td>
+<td>12/19 美股費半 -4.69%、NVDA -5.46%</td>
+</tr>
+<tr>
+<td>台股漲停 93 家、量縮至 6,019 億</td>
+<td>聯準會 12 月升息 1 碼、2027 再升 2 碼</td>
+</tr>
+</tbody>
+</table>
+<h2 id="sec9">⑧ 財經行事曆</h2>
+<table>
+<thead>
+<tr>
+<th>日期</th>
+<th>事件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>12/1 Marvell、Credo 財報</td>
+<td></td>
+</tr>
+<tr>
+<td>12/8-9 FOMC</td>
+<td></td>
+</tr>
+<tr>
+<td>1 月底 Q4 財報</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h2 id="sec10">⑨ 紀律提醒</h2>
+<p>讀取 ~/vault/交易紀律.md，對照昨晚紅綠清單：</p>
+<ul>
+<li>紅燈（危機持續）：E1 輝達／黃仁勳、E5 記憶體、E7 AI 硬體成本見頂、E13 AI 資料中心融資斷鏈</li>
+<li>綠燈（已解除）：E6 Vera Rubin 量產、E9 眾院公開 88 萬顆 AI 晶片許可</li>
+<li>與紅綠清單衝突處：無新衝突</li>
+</ul>
+<h2 id="sec11">⑩ 資料來源與限制</h2>
+<ul>
+<li>即時報價：<code>http://127.0.0.1:8787/api/quotes</code>（12/21 07:50 台北時間）</li>
+<li>三大法人：<code>three_giants.py</code>（TWSE BFI82U／T86／MI_MARGN）</li>
+<li>市場溫度計：<code>market_temp.py</code>（12/18 數據）</li>
+<li>美股走勢圖：<code>us_stocks_chart.py</code>（12/18 收盤）</li>
+<li>台股走勢圖：<code>tw_chart_for_report.py</code></li>
+<li>市場趨勢：<code>market_trends.py</code></li>
+<li>ETF 共識：<code>etf_consensus.py --min 4</code></li>
+<li>一綺投資標的：<code>channel_targets.py</code></li>
+<li>持股資料：<code>~/.hermes/state/holdings.json</code>（2026-12-08 更新）</li>
+<li>頻道摘要：<code>~/vault/財經頻道/頻道摘要.md</code></li>
+<li>Emmy 貼文：<code>~/vault/財經頻道/Emmy追劇時間/Emmy追劇貼文2026-12-21.md</code></li>
+<li>危機追蹤：<code>~/vault/財經頻道/Emmy追劇時間/Emmy重點提醒追蹤.md</code></li>
+</ul>
+<blockquote>
+<p>本日報為休市日覆盤（週日），所有數字為上一交易日（12/18）資料。</p>
+</blockquote>
+
+<div class="nav"><a href="index.html">← 回日報列表</a></div>
+<footer>由 Hermes Agent 自動產生</footer>
+</div><div id="fab">
+<button id="fabMenu" aria-label="目錄">☰</button>
+<button id="fabTop" aria-label="回頂端">↑</button>
+</div>
+<div id="fabPanel"><a href="#sec1">① 一句話結論</a><a href="#sec2">② 國際與美股</a><a href="#sec3">③ 台股覆盤</a><a href="#sec4">③-1 💰 三大法人與籌碼</a><a href="#sec5">④ 頻道影片重點</a><a href="#sec6">⑤ 我的持股動態</a><a href="#sec7">⑥ 觀察清單與法人動向</a><a href="#sec8">⑦ SWOT</a><a href="#sec9">⑧ 財經行事曆</a><a href="#sec10">⑨ 紀律提醒</a><a href="#sec11">⑩ 資料來源與限制</a></div>
+<script>
+(function(){
+  var btn=document.getElementById('fabMenu'),p=document.getElementById('fabPanel');
+  btn.addEventListener('click',function(){p.classList.toggle('open');});
+  document.getElementById('fabTop').addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+  p.addEventListener('click',function(e){if(e.target.tagName==='A')p.classList.remove('open');});
+  document.addEventListener('click',function(e){if(!p.contains(e.target)&&e.target!==btn)p.classList.remove('open');});
+})();
+</script>
+<div class="theme-bar" id="themeBar">
+  <button class="theme-toggle" onclick="toggleThemeBar()" aria-label="theme" title="theme">🎨</button>
+  <button class="dot" data-th="sunny" onclick="setTheme('sunny')" aria-label="sunny" title="sunny"
+          style="background:linear-gradient(135deg,#FFC531,#FF8A00)"></button>
+  <button class="dot" data-th="wire" onclick="setTheme('wire')" aria-label="wire" title="wire"
+          style="background:#000;border:2px solid #8CFFC0"></button>
+  <button class="dot" data-th="dark" onclick="setTheme('dark')" aria-label="dark" title="dark"
+          style="background:#141A1F;border:2px solid #FFB020"></button>
+  <button class="dot" data-th="mono" onclick="setTheme('mono')" aria-label="mono" title="mono"
+          style="background:#fff;border:2px solid #000"></button>
+</div>
+<script>
+function toggleThemeBar(){document.getElementById('themeBar').classList.toggle('open');}
+function setTheme(t){
+  document.documentElement.setAttribute('data-theme',t);
+  try{localStorage.setItem('xiaohe_theme',t);}catch(e){}
+  document.querySelectorAll('.theme-bar .dot').forEach(function(b){
+    b.classList.toggle('on', b.dataset.th===t);
+  });
+  document.getElementById('themeBar').classList.remove('open');
+  if(window.fixInlineContrast) fixInlineContrast();
+}
+(function(){
+  var t='sunny';
+  try{ t=localStorage.getItem('xiaohe_theme')||'sunny'; }catch(e){}
+  document.documentElement.setAttribute('data-theme',t);
+  document.addEventListener('DOMContentLoaded',function(){
+    document.querySelectorAll('.theme-bar .dot').forEach(function(b){
+      b.classList.toggle('on', b.dataset.th===t);
+    });
+    if(window.fixInlineContrast) fixInlineContrast();
+  });
+})();
+</script>
+</body></html>
