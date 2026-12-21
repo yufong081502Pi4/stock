@@ -374,20 +374,29 @@ html[data-theme] .theme-bar button.on, .theme-bar button.on{
   background:#FFFFFF !important; color:#000000 !important; border:2px solid #000000 !important;
   font-weight:900 !important;
 }
+/* sunny / mono selectors: rounded outline like the timestamp box, no interior fill */
+html[data-theme] .theme-bar button.dot[data-th="sunny"], .theme-bar button.dot[data-th="sunny"]{
+  box-sizing:border-box !important; width:32px !important; height:24px !important; min-width:32px !important;
+  padding:0 !important; border:2px solid #FFB020 !important; border-radius:8px !important;
+  background:transparent !important; background-color:transparent !important; background-image:none !important;
+}
+html[data-theme] .theme-bar button.dot[data-th="mono"], .theme-bar button.dot[data-th="mono"]{
+  box-sizing:border-box !important; width:32px !important; height:24px !important; min-width:32px !important;
+  padding:0 !important; border:2px solid #000000 !important; border-radius:8px !important;
+  background:transparent !important; background-color:transparent !important; background-image:none !important;
+}
 body{padding-bottom:86px !important}
 </style>
 </head><body><div class="wrap">
-<h1>2026-12-21 投資日報</h1>
-<div class="date">2026-12-21 07:49</div>
-<div class="navbtns"><a href="../index.html">最新晨報</a><a class="alt" href="index.html">過去日報</a></div>
-<nav class="toc"><h2>目錄</h2><ol><li><a href="#sec1">① 一句話結論</a></li><li><a href="#sec2">② 國際與美股</a></li><li><a href="#sec3">③ 台股覆盤</a></li><li><a href="#sec4">③-1 💰 三大法人與籌碼</a></li><li><a href="#sec5">④ 頻道影片重點</a></li><li><a href="#sec6">⑤ 我的持股動態</a></li><li><a href="#sec7">⑥ 觀察清單與法人動向</a></li><li><a href="#sec8">⑦ SWOT</a></li><li><a href="#sec9">⑧ 財經行事曆</a></li><li><a href="#sec10">⑨ 紀律提醒</a></li><li><a href="#sec11">⑩ 資料來源與限制</a></li></ol></nav>
-<blockquote>
+<div class="head"><h1>2026-12-21 投資日報<span class="stamp">2026-12-21 08:59</span></h1><div class="freelight" title="檢查時間 2026-12-21 07:01">免費模型｜<i class="led on"></i>運作</div></div>
+<div class="tabbar"><button data-i="0" class="active">晨報</button><button data-i="1" class="">走勢圖</button><button data-i="2" class="">燈號</button><button data-i="3" class="">行事曆</button><button data-i="4" class="">消息面</button><a class="tablink" href="index.html">舊文</a></div>
+<section class="pane active" id="pane0"><blockquote>
 <p>產生時間：2026-12-21 07:47（台北）</p>
 </blockquote>
 <hr />
-<h2 id="sec1">① 一句話結論</h2>
+<h2 id="p0-sec1">① 一句話結論</h2>
 <p>台股休市中（週日），上一交易日 12/18 加權收 38,437.38 點，外資由賣轉買 +207.71 億，台積電 +1.67% 貢獻 283.92 點；美股 12/18 反彈但半導體仍弱（MU -6.22%、SNDK -4.38%）。<strong>今日觀察重點：甲骨文財報後的 AI 資金潮是否持續、輝達 10-Q 補交後的 SEC/DOJ 調查進度。</strong></p>
-<h2 id="sec2">② 國際與美股</h2>
+<h2 id="p0-sec2">② 國際與美股</h2>
 <table>
 <thead>
 <tr>
@@ -448,7 +457,7 @@ body{padding-bottom:86px !important}
 <p><strong>下跌的部分</strong>：MU -6.22%、SNDK -4.38%、UMC -2.19%、CIEN -1.55%；輝達 12/18 收 141.22（今年新低）。</p>
 <p><strong>跨市場</strong>：美 10 年 4.979%／美 5 年 4.923%／美元 106.29／Brent 90.02／WTI 82.40／黃金 3,677.9／美元台幣 32.946／VIX 17.39</p>
 <p><img src="img/us-2026-12-21.png" alt="美股走勢圖" /></p>
-<h2 id="sec3">③ 台股覆盤</h2>
+<h2 id="p0-sec3">③ 台股覆盤</h2>
 <p><strong>加權指數</strong>：38,437.38（12/18 收，+170.15 +0.44%）</p>
 <table>
 <thead>
@@ -498,7 +507,7 @@ body{padding-bottom:86px !important}
 </table>
 <p><strong>盤勢節奏</strong>：12/18 盤中劇震 1,278 點，從 37,159 最低反攻至 38,437 收盤；台積電 +1.67% 貢獻 283.92 點為最大支撐。</p>
 <p><img src="img/tw5d-2026-12-21.png" alt="台股 5 日走勢" /></p>
-<h2 id="sec4">③-1 💰 三大法人與籌碼</h2>
+<h2 id="p0-sec4">③-1 💰 三大法人與籌碼</h2>
 <table>
 <thead>
 <tr>
@@ -594,7 +603,7 @@ body{padding-bottom:86px !important}
 <li>2026-11-24 金管會：融資維持率 130%→120%，11/24 前追繳紀錄全部取消</li>
 <li>2026-11-21 國安基金進場（新聞報導，未見正式公告）</li>
 </ul>
-<h2 id="sec5">④ 頻道影片重點</h2>
+<h2 id="p0-sec5">④ 頻道影片重點</h2>
 <h3>📇 頻道摘要（六台最新一期）</h3>
 <p><strong>Emmy追劇時間 2026/12/21（EP.184）</strong></p>
 <ul>
@@ -616,7 +625,7 @@ body{padding-bottom:86px !important}
 <li>投資標的 CRWV（CoreWeave）　原因：與輝達訂單持續擴大</li>
 </ul>
 <hr />
-<h2 id="sec6">⑤ 我的持股動態</h2>
+<h2 id="p0-sec6">⑤ 我的持股動態</h2>
 <table>
 <thead>
 <tr>
@@ -759,13 +768,13 @@ body{padding-bottom:86px !important}
 </tbody>
 </table>
 <p><strong>總現值</strong>：計算中… <strong>總損益</strong>：計算中… <strong>報酬率</strong>：計算中… <strong>扣掉兆豐金後報酬率</strong>：計算中…</p>
-<h2 id="sec7">⑥ 觀察清單與法人動向</h2>
+<h2 id="p0-sec7">⑥ 觀察清單與法人動向</h2>
 <p>執行 <code>tw_watchlist.py</code> 結果：</p>
 <ul>
 <li>12 檔觀察清單：0050、00713、1432、2002、2454、2634、2886、3718、4160、6469、8033 已有報價</li>
 <li>外資買賣超連續天數：連 5 賣後於 12/18 轉為 +207.71 億</li>
 </ul>
-<h2 id="sec8">⑦ SWOT</h2>
+<h2 id="p0-sec8">⑦ SWOT</h2>
 <table>
 <thead>
 <tr>
@@ -814,7 +823,7 @@ body{padding-bottom:86px !important}
 </tr>
 </tbody>
 </table>
-<h2 id="sec9">⑧ 財經行事曆</h2>
+<h2 id="p0-sec9">⑧ 財經行事曆</h2>
 <table>
 <thead>
 <tr>
@@ -837,14 +846,14 @@ body{padding-bottom:86px !important}
 </tr>
 </tbody>
 </table>
-<h2 id="sec10">⑨ 紀律提醒</h2>
+<h2 id="p0-sec10">⑨ 紀律提醒</h2>
 <p>讀取 ~/vault/交易紀律.md，對照昨晚紅綠清單：</p>
 <ul>
 <li>紅燈（危機持續）：E1 輝達／黃仁勳、E5 記憶體、E7 AI 硬體成本見頂、E13 AI 資料中心融資斷鏈</li>
 <li>綠燈（已解除）：E6 Vera Rubin 量產、E9 眾院公開 88 萬顆 AI 晶片許可</li>
 <li>與紅綠清單衝突處：無新衝突</li>
 </ul>
-<h2 id="sec11">⑩ 資料來源與限制</h2>
+<h2 id="p0-sec11">⑩ 資料來源與限制</h2>
 <ul>
 <li>即時報價：<code>http://127.0.0.1:8787/api/quotes</code>（12/21 07:50 台北時間）</li>
 <li>三大法人：<code>three_giants.py</code>（TWSE BFI82U／T86／MI_MARGN）</li>
@@ -862,33 +871,370 @@ body{padding-bottom:86px !important}
 <blockquote>
 <p>本日報為休市日覆盤（週日），所有數字為上一交易日（12/18）資料。</p>
 </blockquote>
-
-<div class="nav"><a href="index.html">← 回日報列表</a></div>
+<div class="nav"><a href="index.html">← 回舊文列表</a>　｜　<a href="../home.html">首頁</a>　｜　<a href="../home.html#about">關於我</a></div></section><section class="pane" id="pane1"><p><a href="#p1-c1"><strong>紀律</strong></a>　｜　<a href="#p1-c2"><strong>走勢</strong></a>　｜　<a href="#p1-c3"><strong>重點</strong></a>　｜　<a href="#p1-c4"><strong>美股</strong></a>　｜　<a href="#p1-c5"><strong>台股</strong></a></p>
+<div id="p1-c1"></div>
+<h2 id="p1-sec1">紀律</h2>
+<ol>
+<li>上週台股是<strong>修復</strong>不是翻多——月線 38,970 站穩前不當加碼理由。</li>
+<li>外資台指期淨空單仍 <strong>104,631 口</strong>：現貨買超不等於外資看多。</li>
+<li>-7% 停損：3718（-56%）、4160（-73%）、2002（-40%）、8033（-36%）早就該處理。</li>
+<li>獲利集中兆豐金一檔（+75%），整體才 -2.46%；<strong>扣掉它變 -9.79%</strong>。</li>
+<li>12/24-25 台美股接連休市，<strong>不要滿倉過連假</strong>。</li>
+</ol>
+<div id="p1-c2"></div>
+<h2 id="p1-sec2">走勢</h2>
+<p><strong>市場溫度（警示燈）</strong></p>
+<p><img src="img/temp-2026-12-18.png" alt="台股溫度計" /></p>
+<p><strong>台股溫度計：47／100（正常）</strong>　2026/12/18</p>
+<ul>
+<li>量能：1.32 倍均量　→ 82 分</li>
+<li>乖離：-11.2%（距 60 日線）　→ 0 分</li>
+<li>融資：4,220 億（20 日 -3.0%）　→ 38 分</li>
+<li>廣度：上漲 600 / 下跌 411　→ 66 分</li>
+<li>VIX：17.39　→ 61 分</li>
+<li>外資：+271 億（5 日）　→ 59 分</li>
+</ul>
+<p><strong>台股加權近 5 日</strong></p>
+<p><img src="img/tw5d-2026-12-20.png" alt="台股加權指數近 5 日走勢" /></p>
+<div id="p1-c3"></div>
+<h2 id="p1-sec3">重點</h2>
+<ul>
+<li>台股 12/18 收 <strong>38,437.38（+0.44%）</strong>，週漲 <strong>4.41%</strong>；盤中高低差 1,278 點、量 1.02 兆（富時調整）。</li>
+<li>台積電 **2,125（+1.67%）**單檔貢獻 283.92 點；拖累的是記憶體與 PCB。</li>
+<li>美股連三紅：道瓊 +1.23%、標普 +1.46%、那指 +1.92%、費半僅 +0.14%；<strong>VIX 17.39（-14.67%）</strong>。</li>
+<li>領漲的不是半導體：軟體、資安、特斯拉接棒；記憶體逆勢重挫（美光 -6.22%）。</li>
+<li>隱憂：外資期貨淨空單 10.4 萬口未補、AI 融資鏈未解（甲骨文單季燒 244 億美元）。</li>
+</ul>
+<div id="p1-c4"></div>
+<h2 id="p1-sec4">美股</h2>
+<p><img src="img/usstk-2026-12-18.png" alt="美股個股漲跌（2026-12-18 收盤）" /></p>
+<p>上漲：CoreWeave +7.56%、特斯拉 +4.60%、微軟 +2.95%、蘋果 +2.75%、輝達 +2.50%、Coherent +2.08%、亞馬遜 +1.91%、ARM +1.38%、Meta +1.23%、AMD +1.12%、SpaceX +1.04%、Google +0.92%、Vertiv +0.78%、應用材料 +0.52%、博通 +0.51%、高通 +0.50%
+下跌：美光 -6.22%、SanDisk -4.38%、聯電ADR -2.19%、Ciena -1.55%、Lumentum -1.18%、日月光ADR -1.12%</p>
+<p><img src="img/trend-us-2026-12-20.png" alt="us" /></p>
+<p><img src="img/trend-tw-2026-12-20.png" alt="tw" /></p>
+<p><img src="img/trend-vix-2026-12-20.png" alt="vix" /></p>
+<div id="p1-c5"></div>
+<h2 id="p1-sec5">台股</h2>
+<p><img src="img/trend-tw-2026-12-20.png" alt="tw" /></p>
+<blockquote>
+<p>產生時間：2026-12-20 07:00（台北）· 最後交易日 2026-12-18</p>
+</blockquote>
+<div class="nav"><a href="index.html">← 回舊文列表</a>　｜　<a href="../home.html">首頁</a>　｜　<a href="../home.html#about">關於我</a></div></section><section class="pane" id="pane2"><h2 id="p2-sec1">⓿ AI 鏈健康分數（季等級，看財報不看新聞）</h2>
+<p><img src="img/aihealth-2026-11-30.png" alt="AI 鏈健康分數" /></p>
+<p><strong>AI 鏈健康分數：40／100（轉弱）</strong>　季等級，從「付錢的人」開始看。</p>
+<blockquote>
+<p><strong>積木邏輯</strong>：加權 54 分，但底座最弱環節只有 0 分，總分上限壓到 40 分。</p>
+</blockquote>
+<blockquote>
+<p><strong>錢的源頭</strong>：四大 CSP 近 4 季營運現金流 1.12 倍於資本支出，自由現金流 +707 億美元；<strong>最近一季 -264 億（已開始透支）</strong>；淨現金（現金−負債）-4,423 億美元。</p>
+</blockquote>
+<ul>
+<li><strong>記憶體雙雄</strong>　+372%（YoY）　→ <strong>很健康</strong>（100 分，權重 5%）
+<ul>
+<li>南亞科／華邦電月營收，記憶體循環的溫度計</li>
+</ul>
+</li>
+<li><strong>AI 晶片三雄</strong>　+79%（YoY）　→ <strong>很健康</strong>（100 分，權重 10%）
+<ul>
+<li>輝達／博通／AMD 營收，代表 AI 伺服器與加速器的實際出貨</li>
+</ul>
+</li>
+<li><strong>台積電月營收</strong>　+59.7%（YoY）　→ <strong>很健康</strong>（100 分，權重 10%）
+<ul>
+<li>AI 需求最直接的成績單，每月 10 日公布；由正轉負是第一個警訊</li>
+</ul>
+</li>
+<li><strong>CSP 資本支出</strong>　+114%（YoY）　→ <strong>很健康</strong>（90 分，權重 10%）
+<ul>
+<li>訂單的源頭。年增率高＝硬體需求旺；但要看上面三項，錢是自己出還是借的</li>
+</ul>
+</li>
+<li><strong>AI 服務商現金流</strong>　-129 億美元　→ <strong>警訊</strong>（0 分，權重 10%）
+<ul>
+<li>CoreWeave／Oracle 的自由現金流；負越大代表靠借錢擴張</li>
+</ul>
+</li>
+<li><strong>AI 服務商槓桿</strong>　淨負債 / TTM EBITDA 7.6 倍　→ <strong>警訊</strong>（15 分，權重 15%）
+<ul>
+<li>CoreWeave／Oracle／Nebius 的槓桿是 CSP 的十倍以上（CRWV 12.4x、ORCL 4.3x、NBIS 20.7x）。底座垮了，上面的訂單會一起消失</li>
+</ul>
+</li>
+<li><strong>CSP 債務增速</strong>　+110%（一年）　→ <strong>警訊</strong>（0 分，權重 15%）
+<ul>
+<li>總負債一年內從 279B 增加到 586B。借錢買機器最直接的證據，增速越快風險越高</li>
+</ul>
+</li>
+<li><strong>CSP 現金流支撐</strong>　4 季 OCF / capex 1.12 倍｜最近一季 -264 億　→ <strong>健康</strong>（65 分，權重 15%）
+<ul>
+<li>四大雲端業者自己賺的錢夠不夠付資本支出。近 4 季 OCF 6,670 億、資本支出 5,962 億 → 自由現金流 +707 億美元；低於 1 倍就要靠現金或舉債</li>
+</ul>
+</li>
+<li><strong>CSP 槓桿水位</strong>　淨負債 442B / EBITDA 691B = 0.64 倍　→ <strong>很健康</strong>（85 分，權重 10%）
+<ul>
+<li>資產負債表扛不扛得住。低於 1 倍＝獲利一年就能還清；3 倍以上＝景氣一反轉就吃緊</li>
+</ul>
+</li>
+</ul>
+<hr />
+<h2 id="p2-sec2">台股警示燈號（日等級）</h2>
+<p><img src="img/lights-2026-11-30.png" alt="台股警示燈號" />
+<img src="img/lights-explain-2026-11-30.png" alt="名詞解說" /></p>
+<blockquote>
+<p>每兩週更新一次，下次更新：2026-12-15。期間每日晨報都沿用本頁。</p>
+</blockquote>
+<h2 id="p2-sec3">一眼看完</h2>
+<ul>
+<li><strong>市場溫度 15／100（寒冬）</strong></li>
+<li><strong>注意以上 4 項、危險 1 項 → 橙燈　減碼</strong></li>
+<li><strong>動作：減碼到 3 成，只留核心持股</strong></li>
+</ul>
+<h2 id="p2-sec4">① 市場溫度（每個成分各自五燈）</h2>
+<ul>
+<li><strong>量能</strong>　0.71 倍均量　→ 21 分　<strong>安全</strong>　｜　成交量是最近 20 天平均的幾倍，錢多就熱</li>
+<li><strong>乖離</strong>　-11.3%（距 60 日線）　→ 0 分　<strong>很安全</strong>　｜　指數離 60 天平均線多遠，漲太遠就是過熱</li>
+<li><strong>融資</strong>　4,302 億（20 日 -31.0%）　→ 0 分　<strong>很安全</strong>　｜　散戶借錢買股的餘額，增加＝追高、減少＝籌碼變乾淨</li>
+<li><strong>廣度</strong>　上漲 438 / 下跌 551　→ 40 分　<strong>正常</strong>　｜　今天上漲家數對下跌家數，多數股票漲才是健康</li>
+<li><strong>VIX</strong>　23.81　→ 33 分　<strong>安全</strong>　｜　美國恐慌指數，越高越危險（反向計分）</li>
+<li><strong>外資</strong>　-2,818 億（5 日）　→ 0 分　<strong>很安全</strong>　｜　外資近 5 天買賣超，一直買＝偏熱、一直賣＝偏冷</li>
+</ul>
+<h2 id="p2-sec5">② 退場訊號（每項獨立五燈）</h2>
+<p>藍＝很安全、綠＝安全、黃＝正常、橙＝注意、紅＝危險。</p>
+<table>
+<thead>
+<tr>
+<th>指標</th>
+<th>什麼情況叫危險</th>
+<th>現在</th>
+<th>燈號</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>溫度計</td>
+<td>80 分以上＝過熱</td>
+<td>15 分</td>
+<td><strong>很安全</strong></td>
+</tr>
+<tr>
+<td>融資水位</td>
+<td>5,000 億以上＝危險</td>
+<td>4,302 億</td>
+<td><strong>正常</strong></td>
+</tr>
+<tr>
+<td>融資變化</td>
+<td>20 日 +15% 以上＝危險</td>
+<td>-31.0%</td>
+<td><strong>很安全</strong></td>
+</tr>
+<tr>
+<td>外資現貨</td>
+<td>5 日賣超 1,000 億以上＝危險</td>
+<td>5 日 -2,818 億</td>
+<td><strong>危險</strong></td>
+</tr>
+<tr>
+<td>外資期貨</td>
+<td>淨空單 10 萬口以上＝危險</td>
+<td>99,573 口</td>
+<td><strong>注意</strong></td>
+</tr>
+<tr>
+<td>台幣匯率</td>
+<td>一週貶逾 1 元＝危險</td>
+<td>32.98（5 日 +0.02）</td>
+<td><strong>正常</strong></td>
+</tr>
+<tr>
+<td>美 10 年殖利率</td>
+<td>5% 以上＝危險</td>
+<td>4.94%（5 日 -12bp）</td>
+<td><strong>正常</strong></td>
+</tr>
+<tr>
+<td>量價結構</td>
+<td>上漲量縮／下跌量增＝危險</td>
+<td>上漲＋量縮（沒人接棒）</td>
+<td><strong>注意</strong></td>
+</tr>
+<tr>
+<td>乖離</td>
+<td>距 60 日線 +10% 以上＝危險</td>
+<td>-11.3%（距 60 日線）</td>
+<td><strong>很安全</strong></td>
+</tr>
+<tr>
+<td>景氣燈號</td>
+<td>由紅燈轉黃紅燈以下＝危險</td>
+<td>紅燈（41 分）</td>
+<td><strong>注意</strong></td>
+</tr>
+<tr>
+<td>出口</td>
+<td>年增率轉負＝危險</td>
+<td>+61%（2026-09）</td>
+<td><strong>很安全</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 id="p2-sec6">③ 基本面燈</h2>
+<ul>
+<li><strong>出口</strong>：2026-10 出口 967.6 億美元（連 36 紅）。出口是<strong>領先指標</strong>，訂單旺→電子股營收後面會好。</li>
+<li><strong>景氣燈號</strong>：2026-09 41 分、紅燈（連 10 紅）。這是<strong>同時指標</strong>，確認現在很熱。</li>
+</ul>
+<blockquote>
+<p><strong>基本面是地板，不是天花板。</strong> 基本面最熱的時候，通常是股價最危險的時候。</p>
+</blockquote>
+<h2 id="p2-sec7">④ 名詞解說（文字版）</h2>
+<h3>市場溫度的六個成分</h3>
+<ul>
+<li><strong>市場溫度</strong>：六項指標各打 0～100 分再加權平均　→　越高＝市場越熱，追高危險；越低＝越冷，但可能是機會</li>
+<li><strong>量能</strong>：今天成交金額 / 最近 20 天平均　→　高（1.5 倍以上）＝資金瘋狂、易過熱；低（0.7 倍以下）＝人氣退潮</li>
+<li><strong>乖離</strong>：指數離 60 天平均線還有多遠（%）　→　高（+10% 以上）＝漲太遠易回檔；低（-10% 以下）＝跌太深易反彈</li>
+<li><strong>融資</strong>：散戶借錢買股票的餘額（億元）　→　高＝槓桿多、一跌就斷頭；低＝籌碼乾淨、但也代表散戶跑光</li>
+<li><strong>廣度</strong>：上漲家數 /（上漲＋下跌）家數　→　高（80% 以上）＝全面上漲、偏過熱；低（20% 以下）＝全面恐慌</li>
+<li><strong>VIX</strong>：美股恐慌指數（波動率）　→　低（15 以下）＝平靜；高（30 以上）＝恐慌，通常在崩盤中</li>
+<li><strong>外資</strong>：外資近 5 個交易日買賣超金額　→　高（買超 1,500 億以上）＝熱錢湧入；低（賣超）＝資金外逃</li>
+</ul>
+<h3>退場訊號的 11 項</h3>
+<ul>
+<li><strong>溫度計</strong>：市場溫度分數　→　80 分以上＝過熱，追高風險大</li>
+<li><strong>融資水位</strong>：全體融資餘額　→　5,000 億以上＝槓桿太高，一跌就斷頭</li>
+<li><strong>融資變化</strong>：融資餘額 20 日變化　→　20 日 +15% 以上＝散戶集體追高</li>
+<li><strong>外資現貨</strong>：外資在集中市場的買賣超　→　5 日賣超 1,000 億以上＝大錢在跑</li>
+<li><strong>外資期貨</strong>：外資台指期未平倉淨空單　→　10 萬口以上＝外資放空避險，看跌</li>
+<li><strong>台幣匯率</strong>：新台幣兌美元　→　一週貶逾 1 元＝資金外流（股匯雙殺）</li>
+<li><strong>美 10 年殖利率</strong>：美國 10 年期公債殖利率　→　5% 以上＝資金變貴，成長股受傷</li>
+<li><strong>量價結構</strong>：指數漲跌 與 成交量增減 的搭配　→　上漲量縮／下跌量增＝沒人接棒或有人在出貨</li>
+<li><strong>乖離</strong>：指數距離 60 日均線　→　距 60 日線 +10% 以上＝短線漲太急</li>
+<li><strong>景氣燈號</strong>：國發會景氣對策信號（9 項指標）　→　紅燈＝景氣最熱，通常是股價高點區（落後訊號）</li>
+<li><strong>出口</strong>：海關出口金額年增率　→　由正轉負＝訂單真的轉弱（領先訊號）</li>
+</ul>
+<h2 id="p2-sec8">更新規則</h2>
+<ul>
+<li>每兩週一次：<strong>每月 15 日與月底</strong>自動重算</li>
+<li>出口（每月 8～9 日公布）與景氣燈號（每月底公布）手動更新到 <code>~/.hermes/state/macro.json</code></li>
+<li>期間本頁固定不變，即時變化請看「走勢圖」頁籤</li>
+</ul>
+<div class="nav"><a href="index.html">← 回舊文列表</a>　｜　<a href="../home.html">首頁</a>　｜　<a href="../home.html#about">關於我</a></div></section><section class="pane" id="pane3"><div style="overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0 6px"><img src="img/cal-2026-12.png" alt="2026 年 12 月 財報與事件行事曆" style="width:1236px;max-width:none;border:1px solid #e6e2da;border-radius:10px"></div><div style="font-size:18px;color:#8a857c;margin:0 0 20px">↑ 圖可左右滑動看完整月份（手機用手指滑）</div>
+<h2 id="p3-sec1">個人行程（0 項）</h2>
+<h2 id="p3-sec2">台股（3 項）</h2>
+<div class="caltabwrap"><table class="caltab" style="width:100%;table-layout:fixed;border-collapse:collapse"><colgroup><col style="width:86px"><col style="width:100px"><col style="width:178px"><col></colgroup><thead><tr><th>日期</th><th>類型</th><th>事件</th><th>為什麼重要</th></tr></thead><tbody><tr><td>12/21</td><td>調整</td><td><strong>00713除息</strong></td><td>00713 每股配 1.25 元，12/18 最後買進日、2027/1/11 發放。你 200 股可領 250 元，季配年化約 8.3%；這是持股裡少數穩定現金流，別為價差亂動。</td></tr><tr><td>12/25</td><td>休市</td><td><strong>行憲紀念日休市</strong></td><td>台股 12/25 休市一天，連同週末是三天連假，美股同一天也休市。長假前 12/24 台股容易量縮，部位大的先想好風險，不要滿倉過連假。</td></tr><tr><td>12/31</td><td>觀察</td><td><strong>台股封關日</strong></td><td>2026 最後交易日（1/1 元旦休市）。年底作帳加上外資放假，量能縮小、漲跌常沒道理；這天看的不是價格，是持股有沒有超出你能承受的風險。</td></tr></tbody></table></div>
+<h2 id="p3-sec3">美股（2 項）</h2>
+<div class="caltabwrap"><table class="caltab" style="width:100%;table-layout:fixed;border-collapse:collapse"><colgroup><col style="width:86px"><col style="width:100px"><col style="width:178px"><col></colgroup><thead><tr><th>日期</th><th>類型</th><th>事件</th><th>為什麼重要</th></tr></thead><tbody><tr><td>12/24</td><td>休市</td><td><strong>平安夜半日</strong></td><td>美股提前在美東 13:00 收盤（台灣 12/25 凌晨 2:00）。流動性差、容易亂掃單，這天不做重大買賣決定，也不要掛市價單。</td></tr><tr><td>12/25</td><td>休市</td><td><strong>聖誕節休市</strong></td><td>美股全天休市，台股同一天也因行憲紀念日休市（見台股那筆）。兩邊都沒開，等 12/28 重新開盤再看方向，不要提前猜。</td></tr></tbody></table></div>
+<h2 id="p3-sec4">每月固定要記的日子</h2>
+<ul>
+<li>每月 10 日前：上市櫃公布上月營收（遇假日順延），台積電固定 10 日 13:30 公布月營收。這是檢查 2454、3718 與 0050 成分股基本面鬆不鬆的第一個數字。</li>
+<li>每月第三個週三：台指期與選擇權最後結算日（本月 12/16），結算價取當天 13:00-13:30 均價，結算前後三天不追價。</li>
+<li>每月第一個週五台灣時間 21:30：美國非農就業報告（本月 12/4）；CPI 多在 10-15 日、PPI 在其後，兩個都在 21:30。</li>
+<li>台股財報法定截止：Q1 5/15、Q2 8/14、Q3 11/14、年報 3/31。12 月沒有財報截止日，只有月營收，別把月營收當財報看。</li>
+<li>MSCI 季度調整只在 2、5、8、11 月底生效，12 月沒有；年底真正要小心的是 12 月下旬外資放假、量能萎縮。</li>
+</ul>
+<blockquote>
+<p>本頁每月月初更新一次，更新後沿用一整個月；資料核對於 2026-12-07。</p>
+</blockquote>
+<div class="nav"><a href="index.html">← 回舊文列表</a>　｜　<a href="../home.html">首頁</a>　｜　<a href="../home.html#about">關於我</a></div></section><section class="pane" id="pane4"><p><strong>這一頁是消息面，不是事實；粉專觀點正確性不保證，只當「別人在想什麼」的溫度計。</strong></p>
+<blockquote>
+<p>⚠️ <strong>今日粉專資料抓取失敗</strong>：<code>粉專貼文抓取 06:20</code>（ec20b80ab8bd）自 2026-12-12 起連續失敗，錯誤為「chromium 起不來」，最新一份資料停在 <code>fb_2026-12-11.json</code>。<strong>因此本頁沒有今天的粉專內容，不以舊資料冒充今天。</strong></p>
+</blockquote>
+<h2 id="p4-sec1">🟢 樂觀的一方怎麼說</h2>
+<table>
+<thead>
+<tr>
+<th>論點</th>
+<th>出處（粉專名）</th>
+<th>我的查核</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>今日無資料（抓取失敗）</td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="p4-sec2">🔴 危險的一方怎麼說</h2>
+<table>
+<thead>
+<tr>
+<th>警訊</th>
+<th>出處</th>
+<th>為什麼危險</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>今日無資料（抓取失敗）</td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="p4-sec3">❓ 我們可能還沒算到的（第二層）</h2>
+<blockquote>
+<p>以下不是粉專內容，是<strong>我從本週已發生的事件往下推的第二層影響</strong>，明確標示為推論。</p>
+</blockquote>
+<ol>
+<li><strong>AI 資料中心的融資模式改成「客戶預付＋客戶自備硬體＋供應商融資」</strong> → 若客戶（例如 OpenAI 這類尚未獲利的新創）財務轉弱，資料中心完工時程會直接受影響 → 傳導到台股的伺服器代工（廣達、鴻海、緯穎）與散熱／電源（VRT 對應台廠）。</li>
+<li><strong>輝達暫停對中國客戶出貨部分 AI 晶片</strong> → 若 12 月營收開始出現遞延，會先反映在封測與通路（日月光、大聯大、文曄）→ 這件事 2027/1/10 台積電公布 12 月營收時才會比較清楚。</li>
+<li><strong>記憶體「毛利率平台期」</strong> → 市場會開始逐一檢查「下一季成長斜率先鈍化的公司」→ 台股的南亞科、華邦電、群聯（8299）是第一批被檢驗的對象。</li>
+<li><strong>外資現貨買、期貨空同時存在</strong> → 這是典型的「買現貨、空期貨」對沖；若 12 月下旬台指期空單沒有明顯回補，月線附近的賣壓會反覆出現。</li>
+<li><strong>12/25 連假＋外資放假</strong> → 量能萎縮會放大個股波動，且容易出現「無理由的急殺或急拉」。</li>
+</ol>
+<h2 id="p4-sec4">📌 本週三個必盯</h2>
+<ol>
+<li><strong>12/21（一）</strong>：00713 除息（每股 1.25 元），留意填息表現。</li>
+<li><strong>12/21 開盤</strong>：台指期夜盤 12/18 大漲 842 點（收 39,571），但美股費半只 +0.14%、美光 -6.22% → 開高後要觀察<strong>台積電以外的權值股接不接手</strong>。</li>
+<li><strong>12/31（三）</strong>：台股封關日；12/24-25 台美股接連休市，看的是「持股有沒有超出你能承受的風險」，不是價格。</li>
+</ol>
+<h2 id="p4-sec5">來源</h2>
+<ul>
+<li>未登入 Facebook，只取各粉專最新一則貼文（腳本：<code>~/.hermes/scripts/fb_watch.py</code>）。</li>
+<li><strong>今日抓取失敗，故無引用來源</strong>。最後成功的一份為 2026-12-11。</li>
+<li>本頁第二層推論的依據為：Oracle FY27Q2 財報（2026-12-14）、鉅亨網（2026-12-15）、經濟日報（2026-12-18）。</li>
+</ul>
+<blockquote>
+<p>產生時間：2026-12-20 07:00（台北）</p>
+</blockquote>
+<div class="nav"><a href="index.html">← 回舊文列表</a>　｜　<a href="../home.html">首頁</a>　｜　<a href="../home.html#about">關於我</a></div></section>
 <footer>由 Hermes Agent 自動產生</footer>
-</div><div id="fab">
-<button id="fabMenu" aria-label="目錄">☰</button>
-<button id="fabTop" aria-label="回頂端">↑</button>
-</div>
-<div id="fabPanel"><a href="#sec1">① 一句話結論</a><a href="#sec2">② 國際與美股</a><a href="#sec3">③ 台股覆盤</a><a href="#sec4">③-1 💰 三大法人與籌碼</a><a href="#sec5">④ 頻道影片重點</a><a href="#sec6">⑤ 我的持股動態</a><a href="#sec7">⑥ 觀察清單與法人動向</a><a href="#sec8">⑦ SWOT</a><a href="#sec9">⑧ 財經行事曆</a><a href="#sec10">⑨ 紀律提醒</a><a href="#sec11">⑩ 資料來源與限制</a></div>
-<script>
-(function(){
-  var btn=document.getElementById('fabMenu'),p=document.getElementById('fabPanel');
-  btn.addEventListener('click',function(){p.classList.toggle('open');});
-  document.getElementById('fabTop').addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
-  p.addEventListener('click',function(e){if(e.target.tagName==='A')p.classList.remove('open');});
-  document.addEventListener('click',function(e){if(!p.contains(e.target)&&e.target!==btn)p.classList.remove('open');});
-})();
+</div><div id="fab"><button id="fabTop" aria-label="回頂端">↑</button></div><div id="fabPanel"></div><script>
+var TOCS = [[{"id": "p0-sec1", "t": "① 一句話結論"}, {"id": "p0-sec2", "t": "② 國際與美股"}, {"id": "p0-sec3", "t": "③ 台股覆盤"}, {"id": "p0-sec4", "t": "③-1 💰 三大法人與籌碼"}, {"id": "p0-sec5", "t": "④ 頻道影片重點"}, {"id": "p0-sec6", "t": "⑤ 我的持股動態"}, {"id": "p0-sec7", "t": "⑥ 觀察清單與法人動向"}, {"id": "p0-sec8", "t": "⑦ SWOT"}, {"id": "p0-sec9", "t": "⑧ 財經行事曆"}, {"id": "p0-sec10", "t": "⑨ 紀律提醒"}, {"id": "p0-sec11", "t": "⑩ 資料來源與限制"}], [{"id": "p1-sec1", "t": "紀律"}, {"id": "p1-sec2", "t": "走勢"}, {"id": "p1-sec3", "t": "重點"}, {"id": "p1-sec4", "t": "美股"}, {"id": "p1-sec5", "t": "台股"}], [{"id": "p2-sec1", "t": "⓿ AI 鏈健康分數（季等級，看財報不看新聞）"}, {"id": "p2-sec2", "t": "台股警示燈號（日等級）"}, {"id": "p2-sec3", "t": "一眼看完"}, {"id": "p2-sec4", "t": "① 市場溫度（每個成分各自五燈）"}, {"id": "p2-sec5", "t": "② 退場訊號（每項獨立五燈）"}, {"id": "p2-sec6", "t": "③ 基本面燈"}, {"id": "p2-sec7", "t": "④ 名詞解說（文字版）"}, {"id": "p2-sec8", "t": "更新規則"}], [{"id": "p3-sec1", "t": "個人行程（0 項）"}, {"id": "p3-sec2", "t": "台股（3 項）"}, {"id": "p3-sec3", "t": "美股（2 項）"}, {"id": "p3-sec4", "t": "每月固定要記的日子"}], [{"id": "p4-sec1", "t": "🟢 樂觀的一方怎麼說"}, {"id": "p4-sec2", "t": "🔴 危險的一方怎麼說"}, {"id": "p4-sec3", "t": "❓ 我們可能還沒算到的（第二層）"}, {"id": "p4-sec4", "t": "📌 本週三個必盯"}, {"id": "p4-sec5", "t": "來源"}]];
+var active = 0;
+function renderPanel(){
+  var el = document.getElementById('fabPanel');
+  if(!el) return;
+  el.innerHTML = TOCS[active].map(function(x){return '<a href="#'+x.id+'">'+x.t+'</a>';}).join('');
+  el.classList.remove('open');
+}
+document.querySelectorAll('.tabbar button[data-i]').forEach(function(b){
+  b.addEventListener('click', function(){
+    active = parseInt(b.dataset.i,10);
+    document.querySelectorAll('.tabbar button[data-i]').forEach(function(x){x.classList.toggle('active', x===b);});
+    document.querySelectorAll('.pane').forEach(function(x,i){x.classList.toggle('active', i===active);});
+    renderPanel();
+    window.scrollTo({top:0,behavior:'instant'});
+  });
+});
+renderPanel();
+var fm=document.getElementById('fabMenu'); if(fm){fm.addEventListener('click',function(){document.getElementById('fabPanel').classList.toggle('open');});}
+var ft=document.getElementById('fabTop'); if(ft){ft.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});}
+document.addEventListener('click',function(e){
+  var p=document.getElementById('fabPanel');
+  if(!p.contains(e.target) && e.target.id!=='fabMenu') p.classList.remove('open');
+});
 </script>
 <div class="theme-bar" id="themeBar">
   <button class="theme-toggle" onclick="toggleThemeBar()" aria-label="theme" title="theme">🎨</button>
   <button class="dot" data-th="sunny" onclick="setTheme('sunny')" aria-label="sunny" title="sunny"
-          style="background:linear-gradient(135deg,#FFC531,#FF8A00)"></button>
+          style="background:transparent;border:2px solid #FFB020"></button>
   <button class="dot" data-th="wire" onclick="setTheme('wire')" aria-label="wire" title="wire"
           style="background:#000;border:2px solid #8CFFC0"></button>
   <button class="dot" data-th="dark" onclick="setTheme('dark')" aria-label="dark" title="dark"
           style="background:#141A1F;border:2px solid #FFB020"></button>
   <button class="dot" data-th="mono" onclick="setTheme('mono')" aria-label="mono" title="mono"
-          style="background:#fff;border:2px solid #000"></button>
+          style="background:transparent;border:2px solid #000"></button>
 </div>
 <script>
 function toggleThemeBar(){document.getElementById('themeBar').classList.toggle('open');}
