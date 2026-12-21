@@ -477,70 +477,27 @@ html[data-theme] .theme-bar button.dot[data-th="mono"], .theme-bar button.dot[da
 body{padding-bottom:86px !important}
 </style>
 </head><body><div class="wrap">
-<h1>消息面</h1><div class="date">粉專觀點，不是事實</div><div class="secbody"><p><strong>這一頁是消息面，不是事實；粉專觀點正確性不保證，只當「別人在想什麼」的溫度計。</strong></p>
-<blockquote>
-<p>⚠️ <strong>今日粉專資料抓取失敗</strong>：<code>粉專貼文抓取 06:20</code>（ec20b80ab8bd）自 2026-12-12 起連續失敗，錯誤為「chromium 起不來」，最新一份資料停在 <code>fb_2026-12-11.json</code>。<strong>因此本頁沒有今天的粉專內容，不以舊資料冒充今天。</strong></p>
-</blockquote>
+<h1>消息面</h1><div class="date">粉專觀點，不是事實</div><div class="secbody"><p>這一頁是消息面，不是事實；粉專觀點正確性不保證，只當「別人在想什麼」的溫度計。</p>
 <h2>🟢 樂觀的一方怎麼說</h2>
-<table>
-<thead>
-<tr>
-<th>論點</th>
-<th>出處（粉專名）</th>
-<th>我的查核</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>今日無資料（抓取失敗）</td>
-<td>—</td>
-<td>—</td>
-</tr>
-</tbody>
-</table>
+<p>今日粉專資料未能取得：06:20 抓取腳本因缺少 websocket 模組失敗，沒有 <code>fb_2026-12-22.json</code>。因此不列粉專樂觀論點，以免把缺資料寫成「無貼文」。</p>
 <h2>🔴 危險的一方怎麼說</h2>
-<table>
-<thead>
-<tr>
-<th>警訊</th>
-<th>出處</th>
-<th>為什麼危險</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>今日無資料（抓取失敗）</td>
-<td>—</td>
-<td>—</td>
-</tr>
-</tbody>
-</table>
+<p>今日粉專資料未能取得；不補寫未讀到的內容。</p>
 <h2>❓ 我們可能還沒算到的（第二層）</h2>
-<blockquote>
-<p>以下不是粉專內容，是<strong>我從本週已發生的事件往下推的第二層影響</strong>，明確標示為推論。</p>
-</blockquote>
-<ol>
-<li><strong>AI 資料中心的融資模式改成「客戶預付＋客戶自備硬體＋供應商融資」</strong> → 若客戶（例如 OpenAI 這類尚未獲利的新創）財務轉弱，資料中心完工時程會直接受影響 → 傳導到台股的伺服器代工（廣達、鴻海、緯穎）與散熱／電源（VRT 對應台廠）。</li>
-<li><strong>輝達暫停對中國客戶出貨部分 AI 晶片</strong> → 若 12 月營收開始出現遞延，會先反映在封測與通路（日月光、大聯大、文曄）→ 這件事 2027/1/10 台積電公布 12 月營收時才會比較清楚。</li>
-<li><strong>記憶體「毛利率平台期」</strong> → 市場會開始逐一檢查「下一季成長斜率先鈍化的公司」→ 台股的南亞科、華邦電、群聯（8299）是第一批被檢驗的對象。</li>
-<li><strong>外資現貨買、期貨空同時存在</strong> → 這是典型的「買現貨、空期貨」對沖；若 12 月下旬台指期空單沒有明顯回補，月線附近的賣壓會反覆出現。</li>
-<li><strong>12/25 連假＋外資放假</strong> → 量能萎縮會放大個股波動，且容易出現「無理由的急殺或急拉」。</li>
-</ol>
+<ul>
+<li>未取得今日粉專貼文，無法由粉專訊息判讀情緒是否轉向。</li>
+<li>其他已核實的市場數據另見晨報；本頁不把影片觀點或媒體傳聞當成粉專事實。</li>
+</ul>
 <h2>📌 本週三個必盯</h2>
 <ol>
-<li><strong>12/21（一）</strong>：00713 除息（每股 1.25 元），留意填息表現。</li>
-<li><strong>12/21 開盤</strong>：台指期夜盤 12/18 大漲 842 點（收 39,571），但美股費半只 +0.14%、美光 -6.22% → 開高後要觀察<strong>台積電以外的權值股接不接手</strong>。</li>
-<li><strong>12/31（三）</strong>：台股封關日；12/24-25 台美股接連休市，看的是「持股有沒有超出你能承受的風險」，不是價格。</li>
+<li>12/24 美股平安夜半日盤：流動性降低，避免把短線波動當成趨勢。</li>
+<li>12/25 台股、美股休市：長假前核對個人持倉風險與停損規則。</li>
+<li>12/31 台股封關：年底量縮與作帳可能放大波動，留意持倉是否超出可承受風險。</li>
 </ol>
 <h2>來源</h2>
 <ul>
-<li>未登入 Facebook，只取各粉專最新一則貼文（腳本：<code>~/.hermes/scripts/fb_watch.py</code>）。</li>
-<li><strong>今日抓取失敗，故無引用來源</strong>。最後成功的一份為 2026-12-11。</li>
-<li>本頁第二層推論的依據為：Oracle FY27Q2 財報（2026-12-14）、鉅亨網（2026-12-15）、經濟日報（2026-12-18）。</li>
+<li>粉專來源：今日抓取未完成，無可引用連結。</li>
+<li>限制：未登入 Facebook；本日腳本失敗，不能確認最新貼文內容。</li>
 </ul>
-<blockquote>
-<p>產生時間：2026-12-20 07:00（台北）</p>
-</blockquote>
 </div><p style="margin-top:26px"><a href="home.html">← 回首頁</a></p>
 
 <div class="theme-bar" id="themeBar">
