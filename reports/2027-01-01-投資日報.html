@@ -1,0 +1,2235 @@
+<!doctype html>
+<html lang="zh-Hant"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>
+(function(){try{var t=localStorage.getItem('xiaohe_theme');if(!t)t='sunny';document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
+</script>
+<title>2027-01-01 投資日報</title>
+<style>*{box-sizing:border-box}
+body{margin:0;background:#fbfaf7;color:#1a1a1a;font-family:-apple-system,"PingFang TC","Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;font-size:20px;line-height:1.9;-webkit-font-smoothing:antialiased}
+.wrap{max-width:900px;margin:0 auto;padding:60px 28px 110px}
+h1{font-size:clamp(21px,6.2vw,34px);line-height:1.35;margin:0 0 12px;letter-spacing:.01em;white-space:nowrap}
+.date{color:#8a857c;font-size:17px;margin-bottom:38px;padding-bottom:22px;border-bottom:1px solid #e6e2da;font-variant-numeric:tabular-nums}
+h2{font-size:27px;margin:46px 0 18px;padding-left:14px;border-left:4px solid #b45309;scroll-margin-top:24px}
+h3{font-size:22px;margin:32px 0 12px;color:#3d3830}
+p{margin:0 0 20px}
+ul,ol{padding-left:28px;margin:0 0 20px}
+li{margin-bottom:10px}
+blockquote{margin:0 0 22px;padding:16px 22px;background:#f4f1ea;border-left:4px solid #d6cdbb;color:#57524a;font-size:19px;border-radius:0 8px 8px 0}
+code{background:#f1ede5;padding:3px 7px;border-radius:5px;font-size:17px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+pre{background:#f1ede5;padding:16px 18px;border-radius:10px;overflow-x:auto;margin:0 0 20px}
+pre code{background:none;padding:0;font-size:17px}
+table{width:100%;border-collapse:collapse;margin:0 0 24px;font-size:18px;line-height:1.6;table-layout:fixed;word-break:break-word}
+th,td{border:1px solid #ded9d0;padding:12px 10px;text-align:left;vertical-align:top}
+.caltabwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:0 0 24px}
+.caltab{min-width:620px}
+.caltab td:first-child,.caltab th:first-child{white-space:nowrap}
+.caltab td:nth-child(4){line-height:1.8}
+.caltab th{font-size:17px}
+th{background:#f4f1ea;font-weight:700;font-size:17px;white-space:normal}
+tbody tr:nth-child(even){background:#faf8f4}
+img{max-width:100%;height:auto;display:block;margin:8px 0 24px;border:1px solid #e6e2da;border-radius:10px}
+@media(prefers-color-scheme:dark){img{border-color:#2e2b24}}
+a{color:#b45309;text-decoration:none}
+.pane p a{white-space:nowrap}
+@media(max-width:600px){.pane p:first-of-type{font-size:19px;line-height:1.9}}
+a:hover{text-decoration:underline}
+strong{font-weight:700}
+hr{border:0;border-top:1px solid #e6e2da;margin:36px 0}
+.nav{margin-top:60px;padding-top:24px;border-top:1px solid #e6e2da;font-size:19px}
+footer{margin-top:40px;color:#a8a29a;font-size:14px}
+.toc{margin:0 0 46px;padding:24px 28px;background:#f4f1ea;border-radius:12px;border:1px solid #e6e2da}
+.toc h2{margin:0 0 16px;padding:0;border:0;font-size:19px;letter-spacing:.1em;color:#8a857c;font-weight:700}
+.toc ol{margin:0;padding-left:2px;list-style:none;columns:2;column-gap:32px}
+.toc li{margin:0 0 10px;font-size:20px;line-height:1.5;break-inside:avoid}
+.toc a{color:#241f18;text-decoration:none;font-weight:600}
+.toc a:hover{color:#b45309;text-decoration:underline}
+#fab{position:fixed;left:18px;bottom:22px;z-index:99;display:flex;flex-direction:column;gap:12px;align-items:flex-start}
+#fabTop,#fabMenu{width:52px;height:52px;opacity:.88;border-radius:50%;border:0;cursor:pointer;font-size:24px;background:#b45309;color:#fff;box-shadow:0 4px 14px rgba(0,0,0,.24);display:flex;align-items:center;justify-content:center;line-height:1}
+#fabMenu{background:#3d3830}
+#fabPanel{display:none;position:fixed;right:20px;top:96px;z-index:98;width:min(380px,88vw);max-height:62vh;overflow-y:auto;background:#fff;border:1px solid #e6e2da;border-radius:14px;box-shadow:0 10px 38px rgba(0,0,0,.2);padding:16px 10px}
+#fabPanel.open{display:block}
+#fabPanel a{display:block;padding:12px 14px;color:#1a1a1a;text-decoration:none;font-size:21px;border-radius:8px;line-height:1.45}
+#fabPanel a:hover{background:#f4f1ea;color:#b45309}
+.navbtns{display:flex;gap:14px;margin:0 0 26px;flex-wrap:wrap}
+.navbtns a{flex:1;min-width:150px;text-align:center;padding:18px 20px;font-size:22px;font-weight:700;border-radius:14px;text-decoration:none;background:#b45309;color:#fff;border:1px solid #b45309}
+.navbtns a.alt{background:#fff;color:#3d3830;border-color:#b9b2a5}
+.navbtns a:active{opacity:.85}
+@media(prefers-color-scheme:dark){.navbtns a.alt{background:#1f1d16;color:#c9c2b4;border-color:#2e2b24}}
+.tabbar{position:sticky;top:0;z-index:60;display:flex;gap:10px;background:rgba(251,250,247,.96);backdrop-filter:blur(8px);padding:12px 0 14px;margin:0 0 30px;border-bottom:1px solid #e6e2da}
+.tabbar button.tabmenu{flex:0 0 auto;width:76px;padding:15px 0;font-size:19px;font-weight:700}
+.tabbar button,.tabbar a.tablink{flex:1;padding:15px 8px;font-size:21px;text-align:center;text-decoration:none;display:block;font-weight:700;border-radius:12px;border:1px solid #ded9d0;background:#fff;color:#5c574f;cursor:pointer;transition:.15s}
+.tabbar button.active{background:#b45309;border-color:#b45309;color:#fff}
+.tabbar a.tablink{background:#fff;color:#5c574f;border:1px solid #ded9d0;border-radius:12px;font-weight:700}
+h1 .stamp{font-size:clamp(13px,3.6vw,19px);font-weight:600;color:#8a857c;margin-left:10px;white-space:nowrap}
+.head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.head h1{flex:0 1 auto;margin-bottom:8px}
+.freelight{white-space:nowrap;font-size:15px;font-weight:700;color:#6b655c;display:flex;align-items:center;gap:8px;flex:0 0 auto;margin-left:auto}
+@media(max-width:600px){.freelight{flex:0 0 100%;justify-content:flex-end;margin:0 0 10px}}
+.freelight .led{width:15px;height:15px;border-radius:50%;display:inline-block}
+.freelight .led.on{background:#d32f2f;box-shadow:0 0 7px rgba(211,47,47,.7)}
+.freelight .led.off{background:#2e9e4f;box-shadow:0 0 7px rgba(46,158,79,.6)}
+.pricehead{background:#c62828;color:#ffeb3b;font-size:30px;font-weight:800;padding:14px 18px;border-radius:10px;margin:38px 0 16px;line-height:1.35}
+.pane{display:none}
+.pane.active{display:block}
+@media(max-width:700px){.toc ol{columns:1}.toc li{font-size:19px}.tabbar button,.tabbar a.tablink{font-size:16px;padding:12px 4px}.tabbar button.tabmenu{width:52px}}
+@media(prefers-color-scheme:dark){
+body{background:#16150f;color:#e8e4dc}
+.date{border-color:#2e2b24;color:#8b8578}
+h2{border-color:#f0a25a}h3{color:#c9c2b4}
+blockquote{background:#1f1d16;border-color:#3a3529;color:#b8b1a2}
+code,pre{background:#26231c;color:#e8e4dc}
+th{background:#26231c;border-color:#2e2b24}
+td{border-color:#2e2b24}
+tbody tr:nth-child(even){background:#1b1a14}
+a{color:#f0a25a}
+hr,.nav{border-color:#2e2b24}
+footer{color:#6b665b}
+.toc{background:#1f1d16;border-color:#2e2b24}
+.toc h2{color:#8b8578}
+.toc a{color:#efeae0}
+#fabPanel{background:#1f1d16;border-color:#2e2b24}
+#fabPanel a{color:#e8e4dc}
+#fabPanel a:hover{background:#26231c;color:#f0a25a}
+.tabbar{background:rgba(22,21,15,.96);border-color:#2e2b24}
+.tabbar button{background:#1f1d16;border-color:#2e2b24;color:#c9c2b4}
+}
+/* ===== 扁平活潑・陽光主題（覆寫原暖棕配色） ===== */
+html,body{background-color:#FAFAF8 !important;color:#2B2A26 !important;
+  background-image:
+    radial-gradient(circle at 86% -8%, rgba(255,197,49,.28) 0, rgba(255,197,49,0) 42%),
+    radial-gradient(circle at 4% 2%, rgba(56,189,248,.12) 0, rgba(56,189,248,0) 34%),
+    radial-gradient(rgba(255,138,0,.075) 1.1px, transparent 1.2px);
+  background-size:auto, auto, 20px 20px;
+  background-attachment:fixed, fixed, fixed;
+  background-repeat:no-repeat, no-repeat, repeat}
+h1{color:#2B2A26 !important;font-weight:900}
+h2{border-left:8px solid #FFC531 !important;padding-left:14px;color:#2B2A26 !important}
+h3{color:#C2410C !important}
+th{background:#FFE9A8 !important;color:#2B2A26 !important}
+td{border-color:#D8D8D2 !important}
+blockquote{background:#FFF3C4 !important;border-color:#FFC531 !important;color:#2B2A26 !important}
+a{color:#C2410C !important}
+.date{color:#5C564C !important}
+.tabbar{background:rgba(255,249,236,.97) !important;border-color:#D8D8D2 !important}
+.tabbar button,.tabbar a.tablink{background:#fff !important;color:#2B2A26 !important;
+  border:3px solid #FFC531 !important;font-weight:900}
+.tabbar button.active{background:#FF8A00 !important;border-color:#FF8A00 !important;color:#fff !important}
+.navbtns a{background:#fff !important;color:#2B2A26 !important;border:3px solid #FFC531 !important}
+.navbtns a.alt{background:#FF8A00 !important;color:#fff !important;border-color:#FF8A00 !important}
+hr{border-color:#D8D8D2 !important}
+table{background:#fff !important}
+thead tr{background:#FFE9A8 !important}
+tbody tr{background:#fff !important}
+tbody tr:nth-child(even){background:#FFFBF0 !important}
+th{background:#FFE9A8 !important;color:#2B2A26 !important;border-color:#E0C98A !important}
+td{background:transparent !important;color:#2B2A26 !important;border-color:#E6D6AE !important}
+@media (prefers-color-scheme: dark){
+  html,body{background-color:#FAFAF8 !important;color:#2B2A26 !important}
+  h1,h2,h3,p,li,td,th,div,span{color:#2B2A26 !important}
+  h3{color:#C2410C !important}
+  th{background:#FFE9A8 !important}
+  blockquote{background:#FFF3C4 !important;color:#2B2A26 !important}
+  .tabbar,.tabbar button,.tabbar a.tablink{background:#fff !important;color:#2B2A26 !important}
+  .tabbar button.active{background:#FF8A00 !important;color:#fff !important}
+  a{color:#C2410C !important}
+  table{background:#fff !important}
+  thead tr,tbody tr{background:#fff !important}
+  tbody tr:nth-child(even){background:#FFFBF0 !important}
+  th{background:#FFE9A8 !important;color:#2B2A26 !important;border-color:#E0C98A !important}
+  td{background:transparent !important;color:#2B2A26 !important;border-color:#E6D6AE !important}
+}
+</style>
+
+<style>
+/* ============================================================
+   ① 變數：每個佈景一組，背景色與文字色一定成對
+   ============================================================ */
+html[data-theme="sunny"], html:not([data-theme]){
+  --bg:#FFFFFF; --bg2:#F5F5F7; --fg:#000000; --muted:#5B5B63;
+  --card:#FFFFFF; --line:#E2E2E6; --accent:#6D28D9;
+  --btn-bg:#E11D48; --btn-fg:#FFFFFF; --btn-line:#E11D48;
+  --btn2:#0EA5E9; --btn3:#10B981; --btn4:#8B5CF6;
+  --chip-bg:#F5F5F7; --chip-fg:#000000; --chip-line:#D5D5DA;
+  --stage-bg:#101010; --stage-fg:#9DFF6A; --stage-muted:#D6CEBC;
+  --th-bg:#F5F5F7; --th-fg:#000000; --td-line:#E6E6EA;
+}
+html[data-theme="wire"]{
+  --bg:#000000; --bg2:#000000; --fg:#8CFFC0; --muted:#63B98A;
+  --card:#000000; --line:#8CFFC0; --accent:#FFFFFF;
+  --btn-bg:#000000; --btn-fg:#EFFFF4; --btn-line:#8CFFC0;
+  --btn2:#000000; --btn3:#000000; --btn4:#000000;
+  --chip-bg:#000000; --chip-fg:#8CFFC0; --chip-line:#4E8F68;
+  --stage-bg:#000000; --stage-fg:#EFFFF4; --stage-muted:#A8E6C4;
+  --th-bg:#000000; --th-fg:#EFFFF4; --td-line:#4E8F68;
+}
+html[data-theme="dark"]{
+  --bg:#0E1113; --bg2:#1B2226; --fg:#EDF1F3; --muted:#A9B4B9;
+  --card:#171B1E; --line:#465258; --accent:#FFC061;
+  --btn-bg:#2A363C; --btn-fg:#FFD79A; --btn-line:#FFB020;
+  --btn2:#22303A; --btn3:#22322C; --btn4:#2C2438;
+  --chip-bg:#1D2529; --chip-fg:#EDF1F3; --chip-line:#5C6B72;
+  --stage-bg:#050708; --stage-fg:#7CF29B; --stage-muted:#A7B8AD;
+  --th-bg:#20282C; --th-fg:#FFD79A; --td-line:#3A454B;
+}
+html[data-theme="mono"]{
+  --bg:#FFFFFF; --bg2:#F1F1F1; --fg:#000000; --muted:#333333;
+  --card:#FFFFFF; --line:#000000; --accent:#000000;
+  --btn-bg:#FFFFFF; --btn-fg:#000000; --btn-line:#000000;
+  --btn2:#FFFFFF; --btn3:#FFFFFF; --btn4:#FFFFFF;
+  --chip-bg:#FFFFFF; --chip-fg:#000000; --chip-line:#000000;
+  --stage-bg:#FFFFFF; --stage-fg:#000000; --stage-muted:#333333;
+  --th-bg:#ECECEC; --th-fg:#000000; --td-line:#000000;
+}
+
+/* ============================================================
+   ② 版面底色與文字（同時指定 → 不會淺底白字）
+   ============================================================ */
+html[data-theme] body, html[data-theme] .wrap{
+  background-color:var(--bg) !important; background-image:none !important;
+  color:var(--fg) !important;
+}
+html[data-theme] h1, html[data-theme] h2, html[data-theme] h3, html[data-theme] h4,
+html[data-theme] p, html[data-theme] li, html[data-theme] b, html[data-theme] strong,
+html[data-theme] label, html[data-theme] summary, html[data-theme] figcaption{
+  color:var(--fg) !important;
+}
+html[data-theme] .date, html[data-theme] .muted{
+  color:var(--muted) !important;
+}
+html[data-theme] a{ color:var(--accent) !important; }
+
+/* ============================================================
+   ③ 卡片／表格／區塊：底色＋文字＋框線一起給
+   ============================================================ */
+html[data-theme] .card, html[data-theme] .prog, html[data-theme] .summary,
+html[data-theme] .about-card, html[data-theme] details.sec, html[data-theme] blockquote,
+html[data-theme] .secbody, html[data-theme] .quicknav a{
+  background-color:var(--card) !important; color:var(--fg) !important;
+}
+html[data-theme] .card, html[data-theme] .prog, html[data-theme] .about-card,
+html[data-theme] details.sec, html[data-theme] blockquote{
+  border:2px solid var(--line) !important;
+}
+html[data-theme] .card h3, html[data-theme] .about-card h3{
+  color:var(--accent) !important; background-color:var(--bg2) !important;
+  border-left:6px solid var(--btn-line) !important;
+}
+html[data-theme] .secbody h2{
+  color:var(--accent) !important; background-color:var(--bg2) !important;
+  border-left:6px solid var(--btn-line) !important;
+}
+html[data-theme] .secbody h3{ color:var(--accent) !important; background-color:transparent !important; }
+html[data-theme] .item{ color:var(--fg) !important; border-color:var(--td-line) !important; }
+html[data-theme] .tabbar{ background-color:var(--card) !important; border-color:var(--line) !important; }
+
+html[data-theme] table{ background-color:var(--card) !important; }
+html[data-theme] th{
+  background-color:var(--th-bg) !important; color:var(--th-fg) !important;
+  border:1px solid var(--line) !important;
+}
+html[data-theme] td{ color:var(--fg) !important; border:1px solid var(--td-line) !important; }
+html[data-theme] tr{ background-color:var(--card) !important; }
+html[data-theme] tbody tr:nth-child(even){ background-color:var(--bg2) !important; }
+html[data-theme] tbody tr:nth-child(even) td{ color:var(--fg) !important; }
+html[data-theme] hr, html[data-theme] section.about{ border-color:var(--line) !important; }
+
+/* ============================================================
+   ④ 按鈕：實心底＋對比文字（首頁大按鈕、關於我、頁籤、導覽）
+   ============================================================ */
+html[data-theme] .big, html[data-theme] .aboutbtn,
+html[data-theme] .big.blue, html[data-theme] .big.mint,
+html[data-theme] .big.sun, html[data-theme] .big.grape,
+html[data-theme] .aboutbtn.b1, html[data-theme] .aboutbtn.b2,
+html[data-theme] .aboutbtn.b3, html[data-theme] .aboutbtn.b4{
+  background-color:var(--btn-bg) !important; background-image:none !important;
+  color:var(--btn-fg) !important; border:2px solid var(--btn-line) !important;
+}
+html[data-theme] .big small, html[data-theme] .aboutbtn .d, html[data-theme] .aboutbtn b{
+  color:var(--btn-fg) !important; opacity:.95;
+}
+html[data-theme] .abouttabs button, html[data-theme] .tabbar button,
+html[data-theme] .tabbar a, html[data-theme] .navbtns a, html[data-theme] .navbtns a.alt,
+html[data-theme] .quicknav a, html[data-theme] .abouttabs a{
+  background-color:var(--chip-bg) !important; color:var(--chip-fg) !important;
+  border:2px solid var(--chip-line) !important; box-shadow:none !important;
+}
+html[data-theme] .abouttabs button.on, html[data-theme] .tabbar button.active,
+html[data-theme] .tabbar a.active, html[data-theme] .fab, html[data-theme] .gotop{
+  background-color:var(--btn-bg) !important; color:var(--btn-fg) !important;
+  border:2px solid var(--btn-line) !important;
+}
+
+html[data-theme] .big.blue{ background-color:var(--btn2) !important; }
+html[data-theme] .big.mint{ background-color:var(--btn3) !important; }
+html[data-theme] .big.grape{ background-color:var(--btn4) !important; }
+html[data-theme] .aboutbtn.b2{ background-color:var(--btn2) !important; }
+html[data-theme] .aboutbtn.b3{ background-color:var(--btn3) !important; }
+html[data-theme] .aboutbtn.b4{ background-color:var(--btn4) !important; }
+
+/* ============================================================
+   ⑤ 倒數計時器（程式庫）：狀態列／輸入框／按鈕／大數字
+   ============================================================ */
+html[data-theme] .tm-now{
+  background-color:var(--chip-bg) !important; color:var(--chip-fg) !important;
+  border:2px solid var(--chip-line) !important;
+}
+html[data-theme] .tm-in{
+  background-color:var(--card) !important; color:var(--fg) !important;
+  border:2px solid var(--line) !important;
+}
+html[data-theme] .tm-stage{
+  background-color:var(--stage-bg) !important; border:2px solid var(--line) !important;
+}
+html[data-theme] .tm-big{
+  color:var(--stage-fg) !important; background-color:transparent !important;
+  text-shadow:none !important;
+}
+html[data-theme] .tm-btn{
+  background-color:var(--btn-bg) !important; color:var(--btn-fg) !important;
+  border:2px solid var(--btn-line) !important;
+}
+html[data-theme] .tm-chip{
+  background-color:var(--chip-bg) !important; color:var(--chip-fg) !important;
+  border:2px solid var(--chip-line) !important;
+}
+html[data-theme] .tm-chip.on{
+  background-color:var(--btn-bg) !important; color:var(--btn-fg) !important;
+  border-color:var(--btn-line) !important;
+}
+html[data-theme] .tm-lb{ color:var(--fg) !important; }
+html[data-theme] .tm-sub, html[data-theme] .tm-stage a{ color:var(--stage-muted) !important; }
+html[data-theme] a[href*="calendar.google.com"]{
+  background-color:var(--btn-bg) !important; color:var(--btn-fg) !important;
+  border:2px solid var(--btn-line) !important; padding:10px 14px; border-radius:10px;
+  display:inline-block; text-decoration:none !important; font-weight:800;
+}
+
+/* ============================================================
+   ⑥ 線框專屬：無填色感（純黑底＋亮線）
+   ============================================================ */
+html[data-theme="wire"] .card, html[data-theme="wire"] .prog,
+html[data-theme="wire"] .summary, html[data-theme="wire"] .about-card,
+html[data-theme="wire"] details.sec, html[data-theme="wire"] table,
+html[data-theme="wire"] th, html[data-theme="wire"] td,
+html[data-theme="wire"] .big, html[data-theme="wire"] .aboutbtn,
+html[data-theme="wire"] .abouttabs button, html[data-theme="wire"] .tm-btn,
+html[data-theme="wire"] .tm-chip, html[data-theme="wire"] .tm-in,
+html[data-theme="wire"] .tm-now, html[data-theme="wire"] .secbody h2{
+  background-color:#000 !important;
+}
+html[data-theme="wire"] .card h3, html[data-theme="wire"] .about-card h3{ background-color:#000 !important; }
+html[data-theme="wire"] .big, html[data-theme="wire"] .aboutbtn,
+html[data-theme="wire"] .abouttabs button.on{
+  outline:1px solid #8CFFC0 !important; outline-offset:-6px;
+}
+html[data-theme="wire"] img{ opacity:.92; }
+
+/* ============================================================
+   ⑥-2 陽光主題的彩虹點綴（純白底＋黑字，只加一點顏色）
+   ============================================================ */
+html[data-theme="sunny"] body::before, html:not([data-theme]) body::before{
+  content:""; position:fixed; top:0; left:0; right:0; height:6px; z-index:9997;
+  background:linear-gradient(90deg,#E11D48,#F97316,#FACC15,#22C55E,#0EA5E9,#8B5CF6);
+}
+html[data-theme="sunny"] h1, html:not([data-theme]) h1{
+  background-image:linear-gradient(90deg,#E11D48,#F97316,#FACC15,#22C55E,#0EA5E9,#8B5CF6);
+  background-repeat:no-repeat; background-size:100% 6px; background-position:0 100%;
+  padding-bottom:10px !important; border:0 !important;
+}
+html[data-theme="sunny"] .card, html:not([data-theme]) .card{
+  border-top:4px solid transparent;
+  border-image:linear-gradient(90deg,#E11D48,#F97316,#22C55E,#0EA5E9,#8B5CF6) 1;
+}
+
+/* ============================================================
+   ⑦ 佈景切換列：固定細框白底黑字（不受佈景影響）
+   ============================================================ */
+html[data-theme] .theme-bar, .theme-bar{
+  background:#FFFFFF !important; background-image:none !important;
+  border:1px solid #9A9A9A !important; border-radius:10px !important;
+  box-shadow:0 2px 8px rgba(0,0,0,.10) !important; padding:5px 7px !important;
+  position:fixed; right:12px; bottom:12px; z-index:9999;
+  display:flex; gap:6px; align-items:center;
+}
+html[data-theme] .theme-bar .theme-lb, .theme-bar .theme-lb{
+  color:#000 !important; font-size:13px !important; font-weight:800;
+}
+html[data-theme] .theme-bar button, .theme-bar button{
+  background:#FFFFFF !important; background-image:none !important; color:#000000 !important;
+  border:1px solid #9A9A9A !important; border-radius:7px !important; box-shadow:none !important;
+  text-shadow:none !important; outline:0 !important;
+  font:inherit; font-size:14px !important; font-weight:800 !important; padding:5px 9px !important;
+  cursor:pointer;
+}
+html[data-theme] .theme-bar .theme-toggle, .theme-bar .theme-toggle{ display:inline-block; }
+html[data-theme] .theme-bar .dot, .theme-bar .dot{
+  display:none; width:22px; height:22px; padding:0 !important; border-radius:50% !important;
+  box-shadow:none !important; }
+html[data-theme] .theme-bar.open .dot, .theme-bar.open .dot{ display:inline-block; }
+html[data-theme] .theme-bar .dot.on, .theme-bar .dot.on{
+  outline:2px solid #000 !important; outline-offset:2px; }
+html[data-theme] .theme-bar button.on, .theme-bar button.on{
+  background:#FFFFFF !important; color:#000000 !important; border:2px solid #000000 !important;
+  font-weight:900 !important;
+}
+/* sunny / mono selectors: rounded outline like the timestamp box, no interior fill */
+html[data-theme] .theme-bar button.dot[data-th="sunny"], .theme-bar button.dot[data-th="sunny"]{
+  box-sizing:border-box !important; width:32px !important; height:24px !important; min-width:32px !important;
+  padding:0 !important; border:2px solid #FFB020 !important; border-radius:8px !important;
+  background:transparent !important; background-color:transparent !important; background-image:none !important;
+}
+html[data-theme] .theme-bar button.dot[data-th="mono"], .theme-bar button.dot[data-th="mono"]{
+  box-sizing:border-box !important; width:32px !important; height:24px !important; min-width:32px !important;
+  padding:0 !important; border:2px solid #000000 !important; border-radius:8px !important;
+  background:transparent !important; background-color:transparent !important; background-image:none !important;
+}
+body{padding-bottom:86px !important}
+</style>
+</head><body><div class="wrap">
+<div class="head"><h1>2027-01-01 投資日報<span class="stamp">2027-01-01 07:08</span></h1><div class="freelight" title="檢查時間 2027-01-01 07:01">免費模型｜<i class="led on"></i>運作</div></div>
+<div class="tabbar"><button data-i="0" class="active">晨報</button><button data-i="1" class="">走勢圖</button><button data-i="2" class="">燈號</button><button data-i="3" class="">行事曆</button><button data-i="4" class="">消息面</button><a class="tablink" href="index.html">舊文</a></div>
+<section class="pane active" id="pane0"><blockquote>
+<p>產生時間：2027-01-01 07:00（台北）｜免費模型燈號：紅燈（運作中）｜**今日台股、美股休市（元旦）**｜資料日：台股 2026-12-31（四）封關收盤、美股 2026-12-31（美東）收盤</p>
+</blockquote>
+<h2 id="p0-sec1">重點提醒｜Emmy（持續中）</h2>
+<blockquote>
+<p>來源：<code>財經頻道/Emmy追劇時間/Emmy重點提醒追蹤.md</code>。<strong>未解除就會每天出現</strong>；判定解除當天標「過期」，隔天起不再列出。</p>
+</blockquote>
+<ul>
+<li><span style="background:#d32f2f;color:#fff;padding:2px 6px;border-radius:3px">E1 輝達 NVDA／黃仁勳</span>　真正風險不是技術洩密，是「走私晶片＋長期遊說晶片禁令」的國安問題。<strong>已持續 50 天</strong>。<strong>⬆️ 惡化</strong>：輝達 12/31 <strong>-1.33% 收 134.85</strong>（連 5 個交易日收低、自 10 月高點累跌約 28%）；AMD -1.41%、ARM -2.19%、MRVL -1.53%；ECMA 晶片法案美東 1/2 凌晨自動生效，標普 AA- 降評與內控缺失未補正。解除條件：調查結案且無罰款／起訴，且財報內控缺失完成補正。</li>
+<li><span style="background:#d32f2f;color:#fff;padding:2px 6px;border-radius:3px">E2 台股／美股大盤</span>　民主黨期中選舉大勝 → AI 資料中心與科技業監管收緊的恐慌，是 11/05-11/06 崩盤主因。<strong>已持續 54 天</strong>。<strong>⬆️ 惡化</strong>：12/31 道瓊 -0.88%、標普 -0.90% 收 7,265.61（連 4 個交易日收黑、9～12 月連 4 個月收黑＝2011 年以來最長）、那指 -0.96%、費半 <strong>-1.60%</strong>、羅素 2000 -0.90%、VIX <strong>17.69（+5.17%）</strong>；三大指數 2026 全年漲幅為 2022 年以來最小。解除條件：具體監管法案送進國會並過關，或政策明確轉向寬鬆。</li>
+<li><span style="background:#d32f2f;color:#fff;padding:2px 6px;border-radius:3px">E3 台股／美股大盤</span>　「熊市要來了嗎、該獲利了結嗎」——她事前提示了這一波下殺。<strong>已持續 61 天</strong>。<strong>⬆️ 惡化</strong>：加權 12/31 <strong>-240.64（-0.62%）收 38,835.27</strong>，失守 39,000（盤中最低 38,490.02）；成交 5,356.59 億；外資現貨 <strong>-214.7 億（連 2 賣）</strong>、三大法人 -199.4 億；外資台指期淨空單約 10.2 萬口（-2,642 口）；距 60 日線 <strong>-7.6%</strong>、溫度計 38 分；櫃買 +0.75%。解除條件：指數站回季線且外資轉為連續買超。</li>
+<li><span style="background:#d32f2f;color:#fff;padding:2px 6px;border-radius:3px">E4 油價／布蘭特原油</span>　中東戰火推升油價 → 通膨壓力 → 股市下跌。<strong>已持續 64 天</strong>。<strong>⬆️ 惡化</strong>：Brent 12/31 <strong>90.33（+7.13%）站回 90 上方</strong>、WTI 80.87（+5.90%）；《紐時》報導川普政府 12/30 在佛州開會討論對伊朗大規模軍事打擊（荷姆茲海峽船隻遭襲）；布蘭特全年漲約 48%（2021 以來最大）。解除條件：布蘭特回落至 90 美元以下且中東衝突降溫。</li>
+<li><span style="background:#d32f2f;color:#fff;padding:2px 6px;border-radius:3px">E5 記憶體族群／8299 群聯</span>　大摩一次降 6 檔記憶體、目標價腰斬，群聯 2,588→1,357 降為「劣於大盤」。<strong>已持續 51 天</strong>。<strong>⬆️ 惡化</strong>：美光 12/31 <strong>-2.61% 收 680.03、連 9 個交易日下跌</strong>；SanDisk -2.08%；台股南亞科 -3.88%、華邦電 -3.45%；00929 換股刪除廣達／鴻海／緯創，1/8 前仍有賣壓（晨星 12/31）；大摩評等未回補、NAND 報價未轉強。解除條件：NAND 現貨報價重新轉強且外資對群聯轉為買超，或大摩回補評等。</li>
+<li><span style="background:#d32f2f;color:#fff;padding:2px 6px;border-radius:3px">E7 AI 硬體成本／毛利率見頂</span>　輝達 Q4 毛利率指引 71~72%，低於本季 74.8%；採購承諾大幅增加，成本往上游擠。<strong>已持續 44 天</strong>。<strong>➡️ 未變</strong>：12/31 無新的輝達毛利率／採購承諾數字；宏爺 12/31 引台積電「先進製程漲價 5~10%、毛利率上看 67%」屬 2330 而非輝達；鈔錢部署引 FactSet 台光電 2027 EPS 281 元（預估，非輝達）。解除條件：輝達毛利率回升至 74% 以上且採購承諾增速放緩，或記憶體現貨報價連續 2 個月回落。</li>
+<li><span style="background:#d32f2f;color:#fff;padding:2px 6px;border-radius:3px">E8 跨資產同步下跌／流動性緊縮</span>　股、油、金同一天一起跌，代表「保證金追繳、到處變現」，不是資金輪動。<strong>已持續 41 天</strong>。<strong>⬇️ 緩解</strong>：12/31 黃金 **+1.56%（3,588.90）**與股市反向、VIX 17.69 仍低於 25（未同步下跌）；但美 10 年殖利率跳升約 15bp 至 <strong>5.20%</strong>（1999 年來最高年終收盤）、2 年期 4.99%、美元指數 107.45，債市壓力未解，無解除。解除條件：VIX 回落至 25 以下、黃金與股市不再同步下跌、美 10 年殖利率止穩。</li>
+<li><span style="background:#d32f2f;color:#fff;padding:2px 6px;border-radius:3px">E9 AI 晶片出口許可調查擴散（輝達＋超微）</span>　調查戰線從「走私」擴大到「許可審查」與「會計揭露」；超微遭 Hunterbrook 做空報告狙擊。<strong>已持續 40 天</strong>。<strong>⬆️ 惡化</strong>：輝達 12/31 -1.33%（134.85）、ARM -2.19%、MRVL -1.53%、AMD -1.41%；ECMA 1/2 自動生效（限制銷中 AI 晶片總量、海外租算力納管、走私罰則加重）；超微做空報告與調查未結案。解除條件：國會聽證結束且無新一輪管制、超微與輝達不再創低，或做空報告被監管駁回。</li>
+<li><span style="background:#d32f2f;color:#fff;padding:2px 6px;border-radius:3px">E10 政策／政治市：暴漲暴跌</span>　這一波下跌與反彈都由「政治決定」驅動——川普 11/23 發文要求輝達回聘；台股靠國安基金＋限空令 3.0＋維持率降至 120% 拉抬。<strong>漲跌理由不在基本面，代表政策一轉彎就會反向</strong>。<strong>已持續 38 天</strong>。<strong>⬆️ 惡化</strong>：川普考慮對伊朗動武 → 油價 +7%、美債殖利率 5.20%（漲跌由政治事件決定）；台股 12/31 靠軍工（漢翔國防部 395.8 億大單、總統府 1/1 國防產業特展）與資安題材撐指數，台積電單檔拖累約 196 點，指數仍 -240.64。解除條件：政策工具退場後指數仍站穩季線 3 日，且外資連續買超 3 日。</li>
+<li><span style="background:#d32f2f;color:#fff;padding:2px 6px;border-radius:3px">E11 301 關稅／台灣稅率</span>　USTR 11/25 公布「工業產能過剩」301 調查結果：<strong>台灣協議稅率最高 15% 不疊加、中國最高 20%、共 14 國</strong>；川普另稱兩年後對進口晶片課 200%。<strong>已持續 36 天</strong>。<strong>➡️ 未變</strong>：截至 12/31 未取得台美 301 協議簽署或稅率定案資料。解除條件：台美協議簽署且稅率定案不再加碼，或正式生效後 3 個月台廠接單與毛利未受影響。</li>
+<li><span style="background:#d32f2f;color:#fff;padding:2px 6px;border-radius:3px">E12 AI 伺服器出貨／出口許可制（含中國客戶暫停出貨）</span>　輝達要求戴爾、美超微<strong>暫停對馬來西亞、新加坡、泰國、印尼出貨搭載其晶片的 AI 伺服器</strong>；美方 11/19 生效的新規要求這五國（含巴西）先進晶片出口須先取得許可。<strong>已持續 36 天</strong>。<strong>➡️ 未變</strong>：截至 12/31 未見輝達公告恢復對馬來西亞、新加坡、泰國、印尼四國出貨；ECMA 1/2 生效後執行細則與 60 天算力門檻未公布。解除條件：輝達與代工夥伴恢復對四國出貨，或取得許可且台廠營收未見遞延。</li>
+<li><span style="background:#d32f2f;color:#fff;padding:2px 6px;border-radius:3px">E13 AI 資料中心融資斷鏈（Nscale 停工）</span>　Nscale 因「必須先取得融資」暫停西維吉尼亞州園區施工，該園區是它與 Anthropic <strong>450 億美元</strong>合約核心；CoreWeave 信用利差近高收益債平均 3 倍、Oracle CDS 破 400bp。<strong>已持續 21 天</strong>。<strong>⬆️ 惡化</strong>：CoreWeave 12/31 <strong>-4.18% 收 51.57</strong>；鈔錢部署 12/31 許博傑：CoreWeave 5 年期 CDS 約 <strong>1,314bp</strong>（雷曼破產前最高約 1,450bp）、甲骨文 356bp，大型 CSP 僅 100bp 上下；Nscale 未見復工或融資完成公告。解除條件：Nscale 復工並完成融資，且 neocloud 無新增違約、信用利差回落。</li>
+</ul>
+<h2 id="p0-sec2">🚨 警報狀態</h2>
+<ul>
+<li><strong>今天 06:40 盤前跨市場預警沒有產生 <code>素材/2027-01-01_盤前預警.md</code></strong>：費半 -1.60%（門檻 -2.0%）、道瓊 -0.88%、標普 -0.90%、那指 -0.96%、VIX 17.69（+5.17%，絕對值未站上 30）全未觸發，屬正常靜默。<strong>但今晚的變數不在美股收盤，在油價（Brent +7.13%）與美債 10 年 5.20%。</strong></li>
+<li>兩支危機警報排程都 active：<code>危機警報 盤中每5分</code>（下一次今天 09:00 起，但 1/1 休市不會有盤中報價）、<code>危機警報 影片檢查22:20</code>（今日 22:20）。今日尚無 ack 紀錄。</li>
+<li><strong>風險清單 12 項（E1–E5、E7–E13）全部「持續」，沒有解除</strong>：昨晚 8 項惡化（E1／E2／E3／E4／E5／E9／E10／E13）、1 項緩解（E8）、3 項未變（E7／E11／E12）。</li>
+<li>昨晚新的惡化證據有四條：<strong>① 油價單日 +7.13%（Brent 90.33 站回 90 上方）</strong>——《紐時》報導川普政府 12/30 在佛州開會討論對伊朗大規模軍事打擊（起因是荷姆茲海峽船隻遭襲）；<strong>② 美 10 年期殖利率跳升約 15bp 到 5.20%</strong>（1999 年以來最高的年終收盤）、2 年期 4.99%；<strong>③ 美光 -2.61% 連 9 個交易日下跌</strong>；<strong>④ CoreWeave -4.18%</strong>、外資現貨 <strong>-214.7 億（連 2 賣）</strong>。</li>
+</ul>
+<h2 id="p0-sec3">⓿ 先回答三個問題：消息面 vs 已發生</h2>
+<table>
+<thead>
+<tr>
+<th>項目</th>
+<th>狀態</th>
+<th>說明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>川普要打伊朗？</td>
+<td><span style="background:#e65100;color:#fff;padding:1px 5px;border-radius:3px">消息面</span> 報導；<span style="background:#d32f2f;color:#fff;padding:1px 5px;border-radius:3px">已發生</span> 油價與殖利率</td>
+<td><span style="background:#e65100;color:#fff;padding:1px 5px;border-radius:3px">消息面傳聞</span>《紐約時報》12/30 報導：川普政府官員在佛州開會討論對伊朗的軍事選項，白宮<strong>尚未宣布任何決定</strong>。<span style="background:#d32f2f;color:#fff;padding:1px 5px;border-radius:3px">已發生</span> 市場已先反應：Brent <strong>+7.13% 收 90.33</strong>、WTI +5.90% 收 80.87、美 10 年殖利率 <strong>5.20%（+約 15bp）</strong>、2 年期 4.99%。<span style="background:#e65100;color:#fff;padding:1px 5px;border-radius:3px">⏳ 還沒發生</span> 是否真的動手、以及對荷姆茲海峽航運的實際影響。</td>
+</tr>
+<tr>
+<td>晶片法案（ECMA）生效了沒？</td>
+<td><span style="background:#d32f2f;color:#fff;padding:1px 5px;border-radius:3px">已發生</span> 拒簽不否決；<span style="background:#e65100;color:#fff;padding:1px 5px;border-radius:3px">⏳</span> 1/2 自動生效</td>
+<td><span style="background:#d32f2f;color:#fff;padding:1px 5px;border-radius:3px">已發生</span> 川普 12/27 表明不簽署也不否決，依美國憲法 10 天後自動成為法律 → <strong>美東時間 2027/1/2 凌晨 00:00 生效</strong>（中央社 12/28、UDN 12/29）。<span style="background:#e65100;color:#fff;padding:1px 5px;border-radius:3px">⏳ 還沒發生</span> 商務部 60 天內公布海外租算力的累計算力門檻、設備清單 90 天審查／150 天公布細則；「純代工、未參與設計」的晶圓代工被排除在晶片安全機制外（對 2330 相對有利的條文）。</td>
+</tr>
+<tr>
+<td>台股封關 -240 點是「錢跑了」還是「換手」？</td>
+<td><span style="background:#d32f2f;color:#fff;padding:1px 5px;border-radius:3px">已發生</span> 數字</td>
+<td><span style="background:#d32f2f;color:#fff;padding:1px 5px;border-radius:3px">已發生</span> 12/31 加權 <strong>-240.64（-0.62%）收 38,835.27</strong>、成交 5,356.59 億、櫃買 <strong>+0.75%</strong>；<strong>台積電 -25 元收 2,150，單檔拖累約 196 點</strong>（晨星 12/31）；上市 <strong>567 檔上漲／425 檔下跌</strong>、漲停 53 檔、跌停 1 檔；但外資 <strong>-214.7 億（連 2 賣）</strong>、三大法人 -199.4 億、期貨淨空單約 10.2 萬口、融資連 3 天增加；晨星估計其中約<strong>三成成交量是金融股換手</strong>（00929 換股到 1/8）。</td>
+</tr>
+</tbody>
+</table>
+<p><strong>怎麼用</strong>：三題裡只有「油價與殖利率」是<strong>已發生的價格</strong>，「打不打伊朗」還是<strong>消息面</strong>——所以今天（休市日）不需要對新聞做決定，只要準備好 1/4 開盤的情境：① 油價若留在 90 以上、10 年殖利率不回落，折現率壓力會先打在 2330／2454／2383／3037；② 台股 12/31 的漲是「指數跌、上漲家數多」，那是資金換手到軍工、資安、機器人，不是全面回溫，外資連 2 賣 + 空單 10.2 萬口沒有轉多；③ 今天不能下單，<strong>能做的是把 7 檔 -7% 以下持股的決定寫下來</strong>（見 ★ 紀律提醒）。</p>
+<h2 id="p0-sec4">★ 紀律提醒（先看這個）</h2>
+<ul>
+<li>市場溫度 <strong>38／100（偏冷）</strong>（2026-12-31）：量能 0.78 倍均量 → 28 分、乖離 -7.6%（距 60 日線）→ 12 分、融資 4,219 億（20 日 -2.8%）→ 39 分、廣度 上漲 554／下跌 412 → 62 分、VIX 17.69 → 60 分、外資 5 日 +115 億 → 54 分。比 12/30 的 36 分小升 2 分，<strong>量能與乖離還是最弱的兩格</strong>。</li>
+<li><strong>聯發科（2454）占持倉市值 27.7%</strong>，仍高於《交易紀律.md》單一個股 20% 上限（連四天不變）；台光電 17.8%、台積電 17.1%、欣興 16.6%、兆豐金 7.1%。</li>
+<li>已低於成本 <strong>-7% 停損線</strong>的持股（依 holdings.json）：<strong>中鋼 -41.3%、訊聯基因 -64.8%、中光電投控 -53.6%、雷虎 -32.0%、台光電 -29.1%、欣興 -24.8%、漢翔 -10.4%</strong>——共 7 檔。漢翔從 -17.4% 收斂到 -10.4%（12/31 +8.56%），雷虎從 -34.5% 到 -32.0%，是反彈不是回本。</li>
+<li><strong>今天（1/1）台股、美股都休市，下一個交易日是 1/4（一）</strong>：連假期間油價、伊朗消息、ECMA 1/2 生效全部只能用「開盤跳空」一次反應；晨星 12/31 的兩個觀察點是<strong>台積電守不守 2,150、外資期貨空單是否續減</strong>（12/31 已減 2,642 口，剩 10.2 萬口）。</li>
+<li>12/31 急漲的是<strong>軍工三檔</strong>（漢翔 +8.56%、雷虎 +3.77%、中光電投控 +3.35%）與大樹 +4.33%——起因是總統府 1/1 國防產業特展＋321.9 億無人機採購 1/15 開標＋漢翔國防部 395.8 億大單。這是「日期已知」的題材，《交易紀律.md》第四節「不追漲停、不聽明牌第一天就重壓」直接適用。</li>
+<li>警報在跑（盤中每 5 分、影片檢查 22:20 都 active）；你回「已處理／不處理」我就 ack 並寫進當天交易日誌。</li>
+</ul>
+<h2 id="p0-sec5">① 一句話結論</h2>
+<p>昨晚美股封關送的是黑棒不是紅包：道瓊 -0.88%、標普 -0.90%（<strong>連 4 跌、9～12 月連 4 個月收黑、2011 年以來最長</strong>）、那指 -0.96%、費半 -1.60%、VIX 17.69（+5.17%），導火線是《紐時》報導川普政府考慮對伊朗大規模軍事打擊 → <strong>Brent +7.13% 收 90.33 站回 90 上方、美 10 年殖利率跳 15bp 到 5.20%（1999 年來最高年終收盤）</strong>；台股 12/31 封關 <strong>-240.64 收 38,835.27</strong>，台積電一檔拖累約 196 點，漲的是軍工（漢翔 +8.56%）與資安、機器人，外資 -214.7 億連 2 賣。今天是元旦休市，<strong>1/4 開盤要一次補反應「油價、殖利率、外資連 2 賣」三件事</strong>——今天該做的不是看盤，是把 7 檔 -7% 以下持股與 27.7% 的聯發科寫下「賣／不賣」的理由。</p>
+<h2 id="p0-sec6">② 國際與美股</h2>
+<p><strong>最近收盤：2026-12-31（美東）封關日</strong>　指數與個股以 Yahoo Finance chart 逐檔抓取，並與優分析／美聯社／中央社 1/1 05:03 報導交叉核對。</p>
+<h3>市場溫度（警示燈）</h3>
+<p><img src="img/temp-2026-12-31.png" alt="台股溫度計" /></p>
+<p><strong>台股溫度計 38／100（偏冷）</strong>——成分：量能 0.78 倍均量（28 分）、乖離 -7.6%（12 分）、融資 4,219 億／20 日 -2.8%（39 分）、廣度 上漲 554／下跌 412（62 分）、VIX 17.69（60 分）、外資 5 日 +115 億（54 分）。</p>
+<table>
+<thead>
+<tr>
+<th>指標</th>
+<th style="text-align:right">收盤</th>
+<th style="text-align:right">漲跌</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>道瓊</td>
+<td style="text-align:right">49,520.78</td>
+<td style="text-align:right">-0.88%（-441.73 點，連 4 跌）</td>
+</tr>
+<tr>
+<td>標普 500</td>
+<td style="text-align:right">7,265.61</td>
+<td style="text-align:right">-0.90%（-65.83 點，連 4 跌、連 4 個月收黑）</td>
+</tr>
+<tr>
+<td>那斯達克綜合</td>
+<td style="text-align:right">24,493.17</td>
+<td style="text-align:right">-0.96%（-236.65 點）</td>
+</tr>
+<tr>
+<td>費城半導體</td>
+<td style="text-align:right">9,339.92</td>
+<td style="text-align:right">-1.60%</td>
+</tr>
+<tr>
+<td>羅素 2000</td>
+<td style="text-align:right">2,621.44</td>
+<td style="text-align:right">-0.90%</td>
+</tr>
+<tr>
+<td>VIX</td>
+<td style="text-align:right">17.69</td>
+<td style="text-align:right">+5.17%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>上漲的部分（別只看跌）</strong>：清單 24 檔裡只有兩檔收紅——<strong>SpaceX SPCX +0.89%（152.34）與特斯拉 TSLA +0.63%（389.99）</strong>；清單外有兩條線逆勢：<strong>銅</strong>（美國對進口精煉銅加關稅 → 自由港麥克莫蘭 FCX、南方銅業 SCCO 走揚，優分析 1/1）；以及<strong>能源股</strong>（油價大漲的直接受益者）。這是「事件輪動」不是全面回溫——標普 500 當天約 95% 成分股走低（彭博／風傳媒 12/31 盤中）。</p>
+<p><strong>關鍵個股（12/31 收盤；一句判讀）</strong></p>
+<table>
+<thead>
+<tr>
+<th>股票</th>
+<th style="text-align:right">收盤</th>
+<th style="text-align:right">漲跌</th>
+<th>判讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>輝達 NVDA</td>
+<td style="text-align:right">134.85</td>
+<td style="text-align:right">-1.33%</td>
+<td><strong>連 5 個交易日收低、自 10 月高點累跌約 28%</strong>（風傳媒 12/31）；ECMA 1/2 生效（E1／E9）。</td>
+</tr>
+<tr>
+<td>台積電 ADR TSM</td>
+<td style="text-align:right">339.09</td>
+<td style="text-align:right">-0.67%</td>
+<td>跌幅小於費半；法案明文把「純代工」排除在晶片安全機制外。</td>
+</tr>
+<tr>
+<td>AMD</td>
+<td style="text-align:right">466.37</td>
+<td style="text-align:right">-1.41%</td>
+<td>替代題材仍沒有變成買盤。</td>
+</tr>
+<tr>
+<td>博通 AVGO</td>
+<td style="text-align:right">386.85</td>
+<td style="text-align:right">-1.74%</td>
+<td>客製化晶片線同步走弱。</td>
+</tr>
+<tr>
+<td>高通 QCOM</td>
+<td style="text-align:right">158.28</td>
+<td style="text-align:right">-1.31%</td>
+<td>手機端、AI 純度低，跟著費半。</td>
+</tr>
+<tr>
+<td>應用材料 AMAT</td>
+<td style="text-align:right">286.24</td>
+<td style="text-align:right">-1.68%</td>
+<td>設備股在 ECMA 射程內（90 天審查清單）。</td>
+</tr>
+<tr>
+<td>美光 MU</td>
+<td style="text-align:right">680.03</td>
+<td style="text-align:right">-2.61%</td>
+<td><strong>連 9 個交易日下跌</strong>（E5）；《鏡週刊》稱「美光慘吞 9 連跌」。</td>
+</tr>
+<tr>
+<td>SanDisk SNDK</td>
+<td style="text-align:right">83.77</td>
+<td style="text-align:right">-2.08%</td>
+<td>NAND 同步走弱。</td>
+</tr>
+<tr>
+<td>聯電 ADR UMC</td>
+<td style="text-align:right">12.31</td>
+<td style="text-align:right">-0.57%</td>
+<td>成熟製程小跌。</td>
+</tr>
+<tr>
+<td>日月光 ADR ASX</td>
+<td style="text-align:right">30.53</td>
+<td style="text-align:right">-0.33%</td>
+<td>封測最抗跌之一。</td>
+</tr>
+<tr>
+<td>CoreWeave CRWV</td>
+<td style="text-align:right">51.57</td>
+<td style="text-align:right">-4.18%</td>
+<td><strong>當日 24 檔最弱</strong>；鈔錢部署 12/31 引 CoreWeave 5 年期 CDS 約 1,314bp（雷曼破產前最高 1,450bp）＝E13。</td>
+</tr>
+<tr>
+<td>蘋果 AAPL</td>
+<td style="text-align:right">337.33</td>
+<td style="text-align:right">-0.78%</td>
+<td>防禦股也收黑。</td>
+</tr>
+<tr>
+<td>微軟 MSFT</td>
+<td style="text-align:right">457.31</td>
+<td style="text-align:right">-1.05%</td>
+<td>昨天唯一收紅，今天也轉跌。</td>
+</tr>
+<tr>
+<td>Google GOOGL</td>
+<td style="text-align:right">281.25</td>
+<td style="text-align:right">-0.28%</td>
+<td>24 檔中相對抗跌。</td>
+</tr>
+<tr>
+<td>亞馬遜 AMZN</td>
+<td style="text-align:right">270.02</td>
+<td style="text-align:right">-0.67%</td>
+<td>小跌。</td>
+</tr>
+<tr>
+<td>Meta META</td>
+<td style="text-align:right">703.13</td>
+<td style="text-align:right">-0.29%</td>
+<td>小跌。</td>
+</tr>
+<tr>
+<td>特斯拉 TSLA</td>
+<td style="text-align:right">389.99</td>
+<td style="text-align:right">+0.63%</td>
+<td><strong>連續兩天收紅</strong>，SPCX 之外唯一紅。</td>
+</tr>
+<tr>
+<td>SpaceX SPCX</td>
+<td style="text-align:right">152.34</td>
+<td style="text-align:right">+0.89%</td>
+<td><strong>為什麼動</strong>：財女珍妮 12/31 拿 SpaceX 與 Anthropic 對比（「兩家都在燒錢，要選我投老馬一票」），加上 NYT 12/30 報導 SpaceX 曾以蒸餾方式用 Anthropic 模型訓練 Grok 的爭議已協商解決；資金把 SpaceX 當「AI 算力以外的夢想題材」。</td>
+</tr>
+<tr>
+<td>ARM</td>
+<td style="text-align:right">171.56</td>
+<td style="text-align:right">-2.19%</td>
+<td>ASIC 線跌得比輝達深（-2.19% vs -1.33%）＝資金沒有轉進 ASIC。</td>
+</tr>
+<tr>
+<td>Marvell MRVL</td>
+<td style="text-align:right">155.54</td>
+<td style="text-align:right">-1.53%</td>
+<td>與 ARM 同步，ASIC 兩檔沒有一檔相對強。</td>
+</tr>
+<tr>
+<td>Coherent COHR</td>
+<td style="text-align:right">239.46</td>
+<td style="text-align:right">-2.07%</td>
+<td>光通訊三雄全黑。</td>
+</tr>
+<tr>
+<td>Ciena CIEN</td>
+<td style="text-align:right">254.40</td>
+<td style="text-align:right">-2.57%</td>
+<td>24 檔中第二弱。</td>
+</tr>
+<tr>
+<td>Lumentum LITE</td>
+<td style="text-align:right">605.44</td>
+<td style="text-align:right">-2.41%</td>
+<td>同步走弱。</td>
+</tr>
+<tr>
+<td>Vertiv VRT</td>
+<td style="text-align:right">176.13</td>
+<td style="text-align:right">-2.46%</td>
+<td>機房散熱／電源：AI 資本支出的溫度計，跌幅大於費半。</td>
+</tr>
+</tbody>
+</table>
+<p><strong>跨市場（12/31 收盤）</strong></p>
+<table>
+<thead>
+<tr>
+<th>指標</th>
+<th style="text-align:right">最新值</th>
+<th style="text-align:right">日變動</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>美 10 年期殖利率</td>
+<td style="text-align:right"><strong>5.20%</strong></td>
+<td style="text-align:right">+約 15bp（1999 年以來最高年終收盤；美聯社 5.21%）</td>
+</tr>
+<tr>
+<td>美 5 年期殖利率</td>
+<td style="text-align:right">5.031%</td>
+<td style="text-align:right">+16bp</td>
+</tr>
+<tr>
+<td>美 2 年期殖利率</td>
+<td style="text-align:right">4.99%</td>
+<td style="text-align:right">+約 10bp（鏡週刊）</td>
+</tr>
+<tr>
+<td>美 30 年期殖利率</td>
+<td style="text-align:right">5.581%</td>
+<td style="text-align:right">+11bp</td>
+</tr>
+<tr>
+<td>美元指數</td>
+<td style="text-align:right">107.449</td>
+<td style="text-align:right">+0.42%</td>
+</tr>
+<tr>
+<td>Brent 原油</td>
+<td style="text-align:right"><strong>90.33 美元／桶</strong></td>
+<td style="text-align:right"><strong>+7.13%</strong>（全年漲約 48%，2021 以來最大）</td>
+</tr>
+<tr>
+<td>WTI 原油</td>
+<td style="text-align:right">80.87 美元／桶</td>
+<td style="text-align:right">+5.90%</td>
+</tr>
+<tr>
+<td>黃金</td>
+<td style="text-align:right">3,588.90 美元／盎司</td>
+<td style="text-align:right">+1.56%</td>
+</tr>
+<tr>
+<td>美元／台幣</td>
+<td style="text-align:right">33.114</td>
+<td style="text-align:right">台幣貶 0.33%</td>
+</tr>
+<tr>
+<td>VIX</td>
+<td style="text-align:right">17.69</td>
+<td style="text-align:right">+5.17%</td>
+</tr>
+</tbody>
+</table>
+<p><img src="img/us-2026-12-31.png" alt="美股收盤走勢（2026-12-31）" /></p>
+<p><strong>下跌主因</strong>：① <strong>油價</strong>——《紐時》報導川普政府 12/30 在佛州開會討論對伊朗大規模軍事打擊（荷姆茲海峽船隻遭襲），Brent 一天 +7.13% 收 90.33、WTI +5.90% 收 80.87。② <strong>通膨與殖利率</strong>——油價一跳通膨預期就回來，美 10 年殖利率從 12/30 的 5.06% 跳到 5.20~5.21%（2001 年以來第一次在年底站在 5% 上面）；12/30 公布的 Fed 會議紀錄本來就偏鷹，市場目前押 2027 上半年再升 3 次（優分析 1/1）。③ <strong>AI 投資回報疑慮</strong>——輝達自 10 月高點累跌約 28%、美光連 9 跌、CoreWeave -4.18%。④ <strong>全年結算</strong>——標普 2026 全年 +5.8~6.1%、那指 +5.4%、道瓊 +3%，三大指數全年漲幅都是 2022 年以來最小；標普 9～12 月連 4 個月收黑，2011 年以來最長（美聯社稱 1941 年以來首見）。⑤ 台指期夜盤 <strong>-509 點</strong>。<strong>支撐</strong>：銅關稅受益股（FCX、SCCO）、能源股、SpaceX 與特斯拉。</p>
+<h2 id="p0-sec7">③ 台股覆盤</h2>
+<p><strong>加權指數 38,835.27（12/31 封關日收盤，-240.64 點、-0.62%），失守 39,000（盤中最低 38,490.02、一度 -585.89 點）；成交 5,356.59 億（比 12/30 的 4,584 億放大 772 億）；櫃買指數 +0.75% 收 302.22；上市 567 檔上漲／425 檔下跌、漲停 53 檔、跌停 1 檔（晨星 12/31）。</strong> 全年 <strong>+9,871.67 點（+34.08%）＝史上最大年度漲點</strong>，差 128 點就漲滿一萬點；但 12 月單月 <strong>-2,284.28 點</strong>、月線連 3 個月收黑。</p>
+<p><img src="img/tw5d-2027-01-01.png" alt="台股加權指數近 5 日走勢" /></p>
+<p><strong>盤勢節奏</strong>：<strong>這天是「台積電被賣、錢換到題材股」</strong>——台積電 <strong>-25 元收 2,150（-1.15%），單檔拖累約 196 點</strong>（晨星 12/31 ⏱00:36）。真正強的是三條線：<strong>① 軍工／無人機</strong>——漢翔 <strong>+8.56% 收 60.9</strong>（國防部 395.8 億大單、外資買 6,557 張、三大法人合計連 3 天買），亞航 2630、晟田 4541 漲停，雷虎 +3.77%、中光電投控 +3.35%，起因是總統府 1/1 國防產業特展＋321.9 億無人機採購 1/15 開標＋2027 廣義國防支出 1.12 兆（+18.2%）；<strong>② 機器人</strong>——中國 12/29 對部分腿式機器人實施出口管制，加上 CES 1/6~1/9 展前題材，和大 1536、直得 1597、全球傳動 4540、慶騰 4534 漲停；<strong>③ 資安／數位雲端</strong>——上市資訊服務指數 <strong>+6.17%</strong>，但晨星說族群已開始分歧（三檔爆量收黑、中華資安處置到 1/6）；網通智邦誤列華運別名解除、<strong>漲停收 1,875 元成交 107 億</strong>，智易、中磊漲逾 6%，環球晶 +5.7%。弱勢的是<strong>塑膠（南亞 -6.44%、台塑 -5.49%）與記憶體（南亞科 -3.88%、華邦電 -3.45%）</strong>。</p>
+<p><strong>籌碼</strong>：三大法人合計 <strong>-199.4 億</strong>（TWSE BFI82U 口徑：外資 <strong>-214.7 億</strong>連 2 賣、投信 -3.9 億、自營 +19.3 億；UDN 報三大法人 -214.15 億為另一口徑）。融資 <strong>4,219 億（+16 億、連 3 天增）</strong>、融券 211,291 張（-70）。台幣 33.114、貶 0.33%。<strong>外資台指期淨空單約 10.2 萬口（12/31 減少 2,642 口）</strong>（晨星 12/31 ⏱01:24；本檔未直接查期交所）——晨星：「今天比較像是先把部位降下來，不能當作外資已經轉多」。</p>
+<p><strong>指數位置</strong>：加權 38,835.27，距 60 日線仍 <strong>-7.6%</strong>（market_temp）；溫度計 38 分。晨星的轉樂觀條件是「<strong>外資連續買超＋成交量回到 7,000 億</strong>」，月線還在往下彎（38,4xx），<strong>跌破 38,000 反彈結束、持股先降</strong>（⏱08:40／12:19／12:22）。</p>
+<h2 id="p0-sec8">💰 三大法人與籌碼（2026-12-31）</h2>
+<table>
+<thead>
+<tr>
+<th>法人</th>
+<th style="text-align:right">買賣超（億元）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>外資</td>
+<td style="text-align:right"><strong>-214.7</strong></td>
+</tr>
+<tr>
+<td>投信</td>
+<td style="text-align:right"><strong>-3.9</strong></td>
+</tr>
+<tr>
+<td>自營</td>
+<td style="text-align:right"><strong>+19.3</strong></td>
+</tr>
+<tr>
+<td>合計</td>
+<td style="text-align:right"><strong>-199.4</strong></td>
+</tr>
+</tbody>
+</table>
+<p><strong>外資買超 TOP 10</strong></p>
+<table>
+<thead>
+<tr>
+<th>代號</th>
+<th>名稱</th>
+<th style="text-align:right">張數</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2887</td>
+<td>台新新光金</td>
+<td style="text-align:right">+53,389</td>
+</tr>
+<tr>
+<td>2801</td>
+<td>彰銀</td>
+<td style="text-align:right">+40,818</td>
+</tr>
+<tr>
+<td>2890</td>
+<td>永豐金</td>
+<td style="text-align:right">+40,758</td>
+</tr>
+<tr>
+<td>2892</td>
+<td>第一金</td>
+<td style="text-align:right">+40,370</td>
+</tr>
+<tr>
+<td>2886</td>
+<td>兆豐金</td>
+<td style="text-align:right">+37,931</td>
+</tr>
+<tr>
+<td>2610</td>
+<td>華航</td>
+<td style="text-align:right">+21,604</td>
+</tr>
+<tr>
+<td>2618</td>
+<td>長榮航</td>
+<td style="text-align:right">+12,952</td>
+</tr>
+<tr>
+<td>2603</td>
+<td>長榮</td>
+<td style="text-align:right">+10,901</td>
+</tr>
+<tr>
+<td>2353</td>
+<td>宏碁</td>
+<td style="text-align:right">+9,915</td>
+</tr>
+<tr>
+<td>2634</td>
+<td>漢翔</td>
+<td style="text-align:right">+6,557</td>
+</tr>
+</tbody>
+</table>
+<p><strong>外資賣超 TOP 10</strong></p>
+<table>
+<thead>
+<tr>
+<th>代號</th>
+<th>名稱</th>
+<th style="text-align:right">張數</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2883</td>
+<td>凱基金</td>
+<td style="text-align:right">-30,089</td>
+</tr>
+<tr>
+<td>2885</td>
+<td>元大金</td>
+<td style="text-align:right">-29,522</td>
+</tr>
+<tr>
+<td>2303</td>
+<td>聯電</td>
+<td style="text-align:right">-26,264</td>
+</tr>
+<tr>
+<td>2881</td>
+<td>富邦金</td>
+<td style="text-align:right">-23,741</td>
+</tr>
+<tr>
+<td>9945</td>
+<td>潤泰新</td>
+<td style="text-align:right">-19,674</td>
+</tr>
+<tr>
+<td>2891</td>
+<td>中信金</td>
+<td style="text-align:right">-17,096</td>
+</tr>
+<tr>
+<td>3481</td>
+<td>群創</td>
+<td style="text-align:right">-13,310</td>
+</tr>
+<tr>
+<td>6505</td>
+<td>台塑化</td>
+<td style="text-align:right">-11,538</td>
+</tr>
+<tr>
+<td>1303</td>
+<td>南亞</td>
+<td style="text-align:right">-11,266</td>
+</tr>
+<tr>
+<td>2882</td>
+<td>國泰金</td>
+<td style="text-align:right">-10,633</td>
+</tr>
+</tbody>
+</table>
+<p><strong>投信買超 TOP 10</strong></p>
+<table>
+<thead>
+<tr>
+<th>代號</th>
+<th>名稱</th>
+<th style="text-align:right">張數</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2885</td>
+<td>元大金</td>
+<td style="text-align:right">+30,478</td>
+</tr>
+<tr>
+<td>2303</td>
+<td>聯電</td>
+<td style="text-align:right">+25,430</td>
+</tr>
+<tr>
+<td>2881</td>
+<td>富邦金</td>
+<td style="text-align:right">+21,414</td>
+</tr>
+<tr>
+<td>9945</td>
+<td>潤泰新</td>
+<td style="text-align:right">+21,000</td>
+</tr>
+<tr>
+<td>2883</td>
+<td>凱基金</td>
+<td style="text-align:right">+12,158</td>
+</tr>
+<tr>
+<td>2882</td>
+<td>國泰金</td>
+<td style="text-align:right">+8,115</td>
+</tr>
+<tr>
+<td>2451</td>
+<td>創見</td>
+<td style="text-align:right">+7,640</td>
+</tr>
+<tr>
+<td>4938</td>
+<td>和碩</td>
+<td style="text-align:right">+5,920</td>
+</tr>
+<tr>
+<td>3702</td>
+<td>大聯大</td>
+<td style="text-align:right">+5,207</td>
+</tr>
+<tr>
+<td>2301</td>
+<td>光寶科</td>
+<td style="text-align:right">+5,111</td>
+</tr>
+</tbody>
+</table>
+<p><strong>投信賣超 TOP 10</strong></p>
+<table>
+<thead>
+<tr>
+<th>代號</th>
+<th>名稱</th>
+<th style="text-align:right">張數</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2887</td>
+<td>台新新光金</td>
+<td style="text-align:right">-77,894</td>
+</tr>
+<tr>
+<td>2801</td>
+<td>彰銀</td>
+<td style="text-align:right">-68,703</td>
+</tr>
+<tr>
+<td>2886</td>
+<td>兆豐金</td>
+<td style="text-align:right">-66,549</td>
+</tr>
+<tr>
+<td>2892</td>
+<td>第一金</td>
+<td style="text-align:right">-59,075</td>
+</tr>
+<tr>
+<td>2890</td>
+<td>永豐金</td>
+<td style="text-align:right">-57,131</td>
+</tr>
+<tr>
+<td>2880</td>
+<td>華南金</td>
+<td style="text-align:right">-12,266</td>
+</tr>
+<tr>
+<td>2603</td>
+<td>長榮</td>
+<td style="text-align:right">-10,743</td>
+</tr>
+<tr>
+<td>2891</td>
+<td>中信金</td>
+<td style="text-align:right">-9,837</td>
+</tr>
+<tr>
+<td>2353</td>
+<td>宏碁</td>
+<td style="text-align:right">-9,156</td>
+</tr>
+<tr>
+<td>2542</td>
+<td>興富發</td>
+<td style="text-align:right">-8,467</td>
+</tr>
+</tbody>
+</table>
+<p><strong>自營買超 TOP 5</strong></p>
+<table>
+<thead>
+<tr>
+<th>代號</th>
+<th>名稱</th>
+<th style="text-align:right">張數</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2887</td>
+<td>台新新光金</td>
+<td style="text-align:right">+2,017</td>
+</tr>
+<tr>
+<td>1802</td>
+<td>台玻</td>
+<td style="text-align:right">+1,308</td>
+</tr>
+<tr>
+<td>1605</td>
+<td>華新</td>
+<td style="text-align:right">+958</td>
+</tr>
+<tr>
+<td>2634</td>
+<td>漢翔</td>
+<td style="text-align:right">+873</td>
+</tr>
+<tr>
+<td>2890</td>
+<td>永豐金</td>
+<td style="text-align:right">+872</td>
+</tr>
+</tbody>
+</table>
+<p><strong>自營賣超 TOP 5</strong></p>
+<table>
+<thead>
+<tr>
+<th>代號</th>
+<th>名稱</th>
+<th style="text-align:right">張數</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2303</td>
+<td>聯電</td>
+<td style="text-align:right">-841</td>
+</tr>
+<tr>
+<td>2382</td>
+<td>廣達</td>
+<td style="text-align:right">-692</td>
+</tr>
+<tr>
+<td>2618</td>
+<td>長榮航</td>
+<td style="text-align:right">-615</td>
+</tr>
+<tr>
+<td>4938</td>
+<td>和碩</td>
+<td style="text-align:right">-577</td>
+</tr>
+<tr>
+<td>3005</td>
+<td>神基</td>
+<td style="text-align:right">-483</td>
+</tr>
+</tbody>
+</table>
+<p><strong>散戶槓桿（融資融券）</strong></p>
+<ul>
+<li>融資餘額 <strong>4,219 億</strong>（+16 億）</li>
+<li>融券 <strong>211,291 張</strong>（-70 張）</li>
+</ul>
+<p><strong>政府股市政策（持續中）</strong></p>
+<ul>
+<li><strong>2026-11-09</strong>　金管會　借券賣出上限 30% → 3%、融券保證金 90% → 130%　每日盤中借券賣出量由「前 30 日均量 30%」降至 3%；融券保證金成數由 90% 提高至 130%；並放寬補繳擔保品（零股、基金、海外股票可抵繳）。</li>
+<li><strong>2026-11-20</strong>　金管會　收盤跌逾 3.5% 個股，隔日禁止平盤下放空；借券上限 3% → 1%　針對當日跌幅超過 3.5% 的股票，次一交易日禁止平盤以下放空；借券賣出上限再降至 1%。</li>
+<li><strong>2026-11-24</strong>　金管會　融資維持率 130% → 120%，11/24 前追繳紀錄全部取消　11/24 起整戶擔保維持率門檻降至 120%；11/24 前因低於 130% 被追繳者，追繳通知取消、擔保品不處分。上次降至 120% 為 1998 年。</li>
+<li><strong>2026-11-21</strong>　國安基金　國安基金進場（新聞報導，未見正式公告逐字）　授權執行秘書視情況動用資金護盤。此項為媒體報導，官方公開資訊尚待確認，日報標示為「消息面」。</li>
+</ul>
+<blockquote>
+<p>資料來源：TWSE（三大法人 BFI82U／個股 T86／融資融券 MI_MARGN）　抓取 2027-01-01 07:07</p>
+</blockquote>
+<ul>
+<li>我的持股：<strong>2886 兆豐金 外資 +37,931 張（買超第 5）、投信 -66,549 張（賣超第 3）</strong>；<strong>2634 漢翔 外資 +6,557 張（買超第 10）、自營 +873 張（買超第 4）</strong>；3037 欣興 外資 -3,342 張（未上榜）、已連 2 賣；2454 聯發科 外資 -308 張。</li>
+</ul>
+<h2 id="p0-sec9">④ 頻道影片重點</h2>
+<blockquote>
+<p>資料來源：<code>財經頻道/</code> 各台 <strong>12/31</strong> 最新一期 <code>筆記.md</code>（宏爺、晨星、財女珍妮、鈔錢部署四台更新；一綺沿用 12/30）＋ Emmy EP.184 與 01/01 貼文整理版。<strong>所有影片內容均為影片觀點，不是事實陳述</strong>；時間碼為 YouTube 秒數。</p>
+</blockquote>
+<h3>🔴 看多／加碼訊號</h3>
+<ul>
+<li><strong>宏爺 12/31</strong>：台積電明年先進製程<strong>漲價 5~10%</strong>、2 奈米月需求由 6 萬片衝近 <strong>16 萬片</strong>、明年資本支出 <strong>800~850 億美元</strong>、「毛利率上看 67%」⏱17:56；美光 <strong>2027 HBM 已賣光</strong>、載板設備交期 30 個月 ⏱18:15；11 月外銷訂單 <strong>1,309.8 億美元（+79.4%、連 22 紅）</strong>、前 11 月破 1 兆美元 ⏱22:31；今年 GDP 上修至 <strong>13.62%</strong>、明年 7.16% ⏱23:39。</li>
+<li><strong>晨星 12/31</strong>：智邦 <strong>漲停收 1,875 元、成交 107 億</strong>（BIS 誤列別名解除）⏱03:24；網通智易、中磊漲逾 6% ⏱04:06；環球晶 <strong>+5.7%</strong>、「明年產能快賣完、價格上調」⏱05:45；機器人 CES 1/6~1/9 展前題材 ⏱05:06。</li>
+<li><strong>財女珍妮 12/31</strong>：<strong>她自己估 2027 最多升 1 碼、甚至不到 2 碼</strong>（油價回落、AI 支出放慢）⏱25:45；「現階段科技巨頭股價沒有非常貴」、明年 <strong>QQQ 強過半導體</strong> ⏱29:03；2027 上半年盤整「死魚」、下半年才明朗，現在是「收割好公司」的時間 ⏱27:24；年初反彈還未完 ⏱06:41。</li>
+<li><strong>鈔錢部署 12/31</strong>：台光電三情境估值 <strong>3,000／5,000／8,400 元</strong>（150×20、200×25、281×30）⏱06:01；許博傑看<strong>聯發科（2027 EPS 150 元 vs 今年 70 元、23 倍）</strong>、大立光 ⏱18:18–19:35。</li>
+</ul>
+<h3>🟢 危機／減碼訊號</h3>
+<ul>
+<li><strong>宏爺 12/31</strong>：<strong>道瓊與標普 500 同日死亡交叉、那斯達克跌破年線、費半跌破月線</strong> ⏱12:12（但他也說前 20 次一年後 17 次收紅，離高點不到 10% 時半年勝率剩 45%）；6 家雲端「營運現金扣掉資本支出」缺口今年 <strong>739 億→明年 1,770 億美元</strong>、台廠 8+4 家自由現金流 <strong>-1,607 億→-9,869 億</strong>、10 月銀行對 AI 製造業放款 <strong>+53.5%</strong> ⏱17:02；外資期貨空單 10.4 萬口、選擇權多單 8.1 億＝多空都押 ⏱10:54；台股年 K 收長上影線＝「激情快牛轉穩健慢牛」⏱07:53。</li>
+<li><strong>晨星 12/31</strong>：<strong>外資連 2 賣 214 億</strong>（投信賣 18.7 億）⏱01:24；<strong>融資一天增 37.5 億（前日 9.5 億＝4 倍）、已連 3 天增</strong>，「外資在退、散戶在借錢買，放在連假前不是很健康」⏱08:10；<strong>00929 換股刪廣達、鴻海、緯創，1/8 前有賣壓</strong>、廣達連 4 跌 ⏱06:32／07:05；塑膠 -5.28%（南亞 -6.44%）、記憶體南亞科 -3.8%、華邦 -3.45% ⏱06:32；<strong>資安開始分歧</strong>（三檔爆量收黑、中華資安處置到 1/6）⏱04:26；成交量三成是金融換手，扣掉後「真正追價買盤沒有量看起來那麼多」⏱01:45。</li>
+<li><strong>財女珍妮 12/31</strong>：<strong>資安股「漲太多」，現在追高風險高，等回檔再買</strong> ⏱03:37；標普死亡交叉統計（6 個月內下跌機率 40%、12 個月最差低 8.5%，但年底低量難確認、實現機率不到 50%）⏱05:57；2027 上半年「死魚盤」⏱27:24。</li>
+<li><strong>鈔錢部署 12/31</strong>：台光電 2027 三風險＝<strong>AI capex 下降、估值修正、地緣政治</strong>，「明年 1、2 月就可能看到第一槍」⏱07:47；林正峰：<strong>主升段基本結束</strong>、末升段前還有約 6 個月盤整、區間 <strong>35,000~42,000</strong>（41,000 多賣、42,000 有效突破再想）⏱12:24；許博傑：<strong>CoreWeave 5 年期 CDS 約 1,314bp</strong>（雷曼破產前最高 1,450bp）、甲骨文 356bp，<strong>費半要穩得先看 CDS 掉下來</strong> ⏱21:34；國安基金 F5＝台積電、鴻海、台達電、聯發科、大立光，「沒有買氣沒有人會救你」⏱16:57。</li>
+</ul>
+<h3>💼 我的持股在影片裡被怎麼說</h3>
+<table>
+<thead>
+<tr>
+<th>持股</th>
+<th>被提到什麼</th>
+<th>出處</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2330 台積電</td>
+<td>12/31 收 <strong>2,150（-25 元、-1.15%）單檔拖累約 196 點</strong>；宏爺引明年先進製程漲價 5~10%、2 奈米需求 6 萬→16 萬片、capex 800~850 億、毛利率上看 67%；1/8 公布 12 月營收、1/14 法說</td>
+<td>晨星 12/31 ⏱00:36／宏爺 12/31 ⏱17:56／行事曆</td>
+</tr>
+<tr>
+<td>2454 聯發科</td>
+<td>12/31 收 <strong>3,740（+0.54%）</strong>；鈔錢部署許博傑點名為國安基金 F5 中最能期待的兩檔之一（2027 EPS 150 元、23 倍本益比）；占你持倉 <strong>27.7%</strong>（上限 20%）</td>
+<td>鈔錢部署 12/31 ⏱18:18</td>
+</tr>
+<tr>
+<td>2383 台光電</td>
+<td><strong>鈔錢部署 12/31 整集主題「台光電套牢怎解」</strong>：三情境 3,000／5,000／8,400 元，「現階段被錯殺與估值再下修的機率並存」，加碼要等雲端大廠砍 capex 第一槍（估 1、2 月明朗）；12/31 收 <strong>3,370（-1.32%）</strong>、你的成本 4,751.7（-29.1%）</td>
+<td>鈔錢部署 12/31 ⏱06:01／07:47</td>
+</tr>
+<tr>
+<td>3037 欣興</td>
+<td>晨星 12/31：670→<strong>627</strong>，外資賣 3 千多張、投信買 1,500 多張，「要先站回月線 637 再談轉強」</td>
+<td>晨星 12/31 ⏱07:27</td>
+</tr>
+<tr>
+<td>2634 漢翔</td>
+<td>12/31 <strong>+8.56% 收 60.9</strong>：國防部 395.8 億大單、外資買 6,557 張、三大法人連 3 天買、總統府 1/1 國防產業特展、321.9 億無人機 1/15 開標</td>
+<td>經濟日報 12/31／FTNN</td>
+</tr>
+<tr>
+<td>3718 中光電投控／8033 雷虎</td>
+<td>12/31 <strong>+3.35%／+3.77%</strong>，同列國防產業特展 11 家展示單位，無人機／無人艇題材</td>
+<td>經濟日報 12/31</td>
+</tr>
+<tr>
+<td>4318? 其他</td>
+<td>0050 -0.66% 收 90.9、00713 +0.09% 收 58.35；2002 中鋼 -1.15%、1432 大魯閣 0.00%、2886 兆豐金 0.00%（外資買 37,931 張、投信賣 66,549 張、成交 10.2 萬張）、6469 大樹 +4.33%、4160 訊聯基因 -6.07%</td>
+<td>看板 API／tw_watchlist</td>
+</tr>
+</tbody>
+</table>
+<h3>🚨 她提出的現象與危機（Emmy 貼文 2027-01-01 整理版，貼文非影片）</h3>
+<ul>
+<li>今日 05:30 抓取的近 14 天貼文<strong>沒有新貼文</strong>（最新仍是 12/27），<strong>沒有命中新的風險詞</strong>。</li>
+<li>12/27 貼文：「<strong>美國國會全票通過史上最嚴晶片法案，川普已表態願簽署</strong>」——現已確定是「<strong>拒簽但不否決、美東 1/2 凌晨自動生效</strong>」，對應追蹤檔 E1／E2／E9／E10／E12，屬<strong>已發生的立法</strong>。</li>
+<li>同則貼文「全球駭客大舉入侵網路銀行，竟藏投資機會？」——資安是她的<strong>看多題材</strong>、不是危機；12/31 台股資訊服務指數仍漲 6.17%，但晨星說族群開始分歧、財女珍妮說漲多了別追。</li>
+<li>12/19 鴻佰科技近百顆輝達晶片遭竊仍屬 E1（晶片外流／內控）那條線。</li>
+</ul>
+<p><strong>📌 三句話摘要（貼文）</strong>：① 今日無新貼文，最新 12/27：晶片法案國會通過（現確定 1/2 自動生效）＋資安私房清單；② 12/20：EP.184 預告（甲骨文財報、大 V 轉、1 月升息、AI 泡沫）；③ 12/19：鴻海子公司鴻佰近百片輝達晶片遭竊（約 6,000~9,000 萬元、疑有主管涉案）。</p>
+<h3>📊 情緒溫度計</h3>
+<p>以固定詞表對逐字稿實算（危機詞：危機／風險／崩／空頭／泡沫／違約／下修／停損／減碼／賣出／裁員／衰退／爆／逃／恐慌／跳水；看多詞：漲停／大漲／反攻／買點／加碼／上看／成長／突破／創高／利多／轉強／反彈／多頭／機會／買超／樂觀）。</p>
+<table>
+<thead>
+<tr>
+<th>影片</th>
+<th style="text-align:right">危機詞</th>
+<th style="text-align:right">看多詞</th>
+<th>語氣判讀</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>宏爺講股 12/31</td>
+<td style="text-align:right">11</td>
+<td style="text-align:right">23</td>
+<td>危機詞集中在「空頭」5 次（講均線轉空），看多詞多是引用台積電與出口數據；整體是「快牛轉慢牛」的中性偏多。</td>
+</tr>
+<tr>
+<td>財女珍妮 12/31</td>
+<td style="text-align:right">14</td>
+<td style="text-align:right">18</td>
+<td>她是四台裡最樂觀的（猜 2027 最多升 1 碼），但自己也說資安漲多、上半年死魚盤——危機詞「爆 6、逃 3」在講市場情緒。</td>
+</tr>
+<tr>
+<td>鈔錢部署 12/31</td>
+<td style="text-align:right">24</td>
+<td style="text-align:right">39</td>
+<td><strong>危機詞最多（風險 11、違約 8）</strong>，全在講台光電三風險與 CoreWeave CDS；看多詞 39 次是因為「成長 11 次」在算 EPS 情境，屬估值討論不是喊多。</td>
+</tr>
+<tr>
+<td>晨星 12/31</td>
+<td style="text-align:right">2</td>
+<td style="text-align:right">18</td>
+<td>幾乎不谈情緒，全在講籌碼與條件；「機會 6、買超 6」是形容前日外資與換手。</td>
+</tr>
+<tr>
+<td>一綺聊股 12/30（沿用）</td>
+<td style="text-align:right">9</td>
+<td style="text-align:right">5</td>
+<td>「賣出 6 次」是她在講自己今年怎麼執行停損；整集年度檢討，看多詞只有 5 次。</td>
+</tr>
+</tbody>
+</table>
+<p><strong>語氣判讀</strong>：四台共同點是「<strong>沒有人說現在要買</strong>」——宏爺講均線死亡交叉與慢牛、晨星講外資連 2 賣與融資連 3 增、財女珍妮講上半年死魚盤、林正峰講主升段結束、許博傑講「沒有買氣沒有人會救你」。唯一明確的方向是<strong>台積電基本面（宏爺）、軍工與機器人（晨星，屬展前題材）、聯發科與大立光（鈔錢部署）</strong>；財女珍妮與晨星都對<strong>資安說「漲多了」</strong>，昨天 Emmy 與市場最熱的那條線，今天被兩台同時降溫。</p>
+<h3>🔵 中長期展望（產業趨勢）</h3>
+<ul>
+<li><strong>利率是這一輪的主軸而不是配角</strong>：美 10 年 5.20%、30 年 5.581%、美元指數 107.45，油價又因伊朗風險跳 7%。只要利率沒有回落，高本益比 AI 硬體（2330、2383、3037、2454）的評價就會一直被折現率壓著，這是 E2／E8 的長期版本。</li>
+<li><strong>AI 基建的資金從「股權」轉「債」已經進到信用市場</strong>：CoreWeave 5 年期 CDS 約 1,314bp、甲骨文 356bp、大型 CSP 100bp 上下（鈔錢部署 12/31）；宏爺引 6 家雲端現金缺口今年 739 億→明年 1,770 億美元。費半要回穩，先看這些 CDS 有沒有回落（E13）。</li>
+<li><strong>晶片法案（ECMA）1/2 生效＝規則從「行政裁量」變成「法律」</strong>：銷中 AI 晶片總量不得超過出貨美國客戶 50%、陸企海外租算力也要許可、盟國設備管制同步；但<strong>純代工被排除在晶片安全機制外</strong>，對 2330 相對有利，代價是 paperwork 與 60／90／150 天的細則時鐘（E9／E11／E12）。蘋果財經頻道 12-31 的報導方向一致。</li>
+<li><strong>台積電的「規格升級」正在變成「漲價權」</strong>：宏爺引明年先進製程漲價 5~10%、2 奈米月需求 6 萬→16 萬片、capex 800~850 億、毛利率上看 67%；這條若成立，代表 AI 供應鏈的利潤正從「缺貨漲價」轉向「製程定價權」——受益的是上游 2330，承受成本的是下游 AI 硬體組裝。</li>
+<li><strong>台廠賺錢但現金流轉負是真實的結構問題</strong>：宏爺引台廠 8 家組裝＋4 家設計前三季營業利益年增 54.7%，但自由現金流從 -1,607 億掉到 -9,869 億、營業現金由淨流入 330 億翻成淨流出 6,760 億；10 月銀行對 AI 製造業放款年增 53.5%。這解釋了為什麼「訂單很好但股價不涨」——《鈔錢部署》李鎮宇 12/30 的「本益比修完換修 EPS」是同一件事的另一面。</li>
+<li><strong>記憶體分岔還在擴大</strong>：美光連 9 跌、南亞科 -3.88%、華邦電 -3.45%，但宏爺引「美光 2027 HBM 已賣光」的正向訊息——「現貨價格會議價」和「合約與 HBM 已鎖量」是兩件事，E5 要看的是 NAND 現貨報價而不是 HBM（E5）。</li>
+</ul>
+<h2 id="p0-sec10">📇 頻道摘要（六台最新一期）</h2>
+<h2 id="p0-sec11">Emmy追劇時間　EP.184（發布日期未取得）</h2>
+<p><strong>名稱</strong>：台股美股大反攻！股票市場有機會大V轉嗎？AI概念股指標，甲骨文財報萬眾矚目……</p>
+<p><strong>內容</strong>：Oracle FY2027 Q2 營收 220.89 億美元、年增 38%；雲端 143.28 億、年增 80%；IaaS 年增 146%（已發生）｜自由現金流 -244.18 億、資本支出 308.25 億｜RPO 6,380 億（前季 6,640 億），年增但季減｜記憶體族群「不要再買、要慢慢退出」⏱25:28（影片觀點）｜預估 2027 年 7 月、10 月財報期風險較高 ⏱24:40</p>
+<p><strong>評論</strong>：營收／現金流與公司 IR 一致（已發生）；「現金流未來轉正」屬預估；記憶體是影片觀點、未附原始報告，不直接當賣出指令｜RPO 年增季減要留意客戶集中</p>
+<p><strong>最近貼文</strong>：01/01 整理版（今日 05:30 無新貼文；最新仍是 12/27：國會全票通過史上最嚴晶片法案、川普表態願簽→現已確定拒簽不否決、1/2 自動生效；駭客入侵網銀→資安私房清單；近 14 天無新危機詞）</p>
+<hr />
+<h2 id="p0-sec12">一綺聊股　2026/12/30</h2>
+<p><strong>名稱</strong>：公開其中一個帳戶的損益！2026 年最成功與最失敗的投資？（年末抽獎）</p>
+<p><strong>內容</strong>：今年台股最高 49,968（差 31 點摸 5 萬）、一路修到 34,000 多、高低差 1.5 萬點 ⏱01:08｜年度風雲前三：景碩（ABF）、旺宏（去年底 &lt;40、6 月 192）、燿華（低軌衛星，3 月 30 多元）⏱02:18–04:11｜公開一個帳戶：總價金 2,700 多萬、實現獲利約 70 萬、全現股零融資、今年零套牢（7/10/11 月即時停損）⏱05:09–06:16｜報酬率高於 0050 今年漲幅（+39.48%）⏱06:16｜最好一筆（ASR「小花」，82.5 高點、76 與 64 分批賣）⏱08:28｜最差群創：35 元突破後噴 60 多、因信仰不足沒追回 ⏱10:19｜最大失誤輝達：黃仁勳事件第一時間沒賣、之後短時間跌很兇（仍翻倍獲利）⏱12:24｜比特幣買 6 萬多、9 月最高 8.7 萬（+40% 以上）、12 月最低 4 萬、現約 4.9 萬（-18%），高點占資產 5%，承認貪心沒設停利 ⏱14:05｜11 月底曼谷區塊鏈活動、KOL 名牌；「沒價值的資產不會因上鏈變有價值」⏱16:33–18:00｜24 小時交易與資產代幣化（黃金代幣、政策代幣）持續配置 ⏱18:32–19:39｜2027 目標：減少情緒單、認真看待 1~2% ⏱20:44–22:24</p>
+<p><strong>評論</strong>：0050 今年至今 +39.48%、12/30 收 91.50（已發生）；旺宏 6/22–23 高點 192 元、10/22 收 99.5（-46.8%）、12 月中 61.4（已發生）｜「總價金 2,700 萬」是累計買賣金額、不是本金，不可直接算 2.6% 報酬（她的定義，反推本金約 150~180 萬）｜比特幣價位、群創波段、燿華股名待回看畫面｜ASR(tiny) 無字幕，股名（景碩／燿華／合晶／輝達）已交叉校正</p>
+<p><strong>最近貼文</strong>：無</p>
+<hr />
+<h2 id="p0-sec13">財女珍妮　2026/12/31</h2>
+<p><strong>名稱</strong>：2026/12/31(四) 2027 年續升息，還能買股嗎？</p>
+<p><strong>內容</strong>：12/30 美股連 3 跌：道瓊 -1%（跌破 5 萬）、S&amp;P -0.8%（7,331）、納指 -0.8%、費半 -1.5%、羅素 2000 -1.5%；輝達 -2.5%、Alphabet -1.2%、美光連跌 7~8 天 ⏱05:16｜標普出現死亡交叉，她引統計：6 個月內下跌機率 40%、12 個月最差低 8.5%，但年底低量難確認，「實現機率不到 50%」⏱05:57｜資安股「漲太多、現在追高風險高」，等回檔再買 ⏱03:37｜12 月 Fed 紀要在預期內：18 位官員 9 人看 2 碼、8 人看 3 碼、2 人曾考慮升 2 碼 ⏱12:28｜<strong>她估 2027 最多升 1 碼、甚至不到 2 碼</strong>（油價回落、AI 支出放慢、升息傷消費信心）⏱25:45｜2027 上半年偏盤整「死魚」、下半年才重啟，現在是收割好公司的時間 ⏱27:24｜科技巨頭不貴、大盤要漲得靠巨頭，明年 QQQ 強過半導體 ⏱29:03｜SpaceX 偷用 Anthropic 模型訓練 Grok（NYT）：Grok 訓練 130 兆 token；她選 SpaceX 不選 Anthropic ⏱17:38／23:32</p>
+<p><strong>評論</strong>：12/30 美股數字與 AP、CNBC 一致（已發生）；Fed 紀要與 Reuters／CNBC／Fed 原文一致（已發生）；NYT 12/30 報導 SpaceX 以蒸餾用 Anthropic 模型訓練 Grok 超過一年、Musk 稱因 tainted data 切斷又恢復、Grok 約 130 兆 token，Reuters 轉述（已發生）｜「2027 最多 1 碼」與市場定價 60bp（2~3 碼）、點陣圖至少 2 碼相反，是她的觀點不是數據（未證實）｜「Anthropic 每月付 SpaceX 30 億美元算力費」、「原要買 100 萬顆輝達晶片做到 10 萬顆就停」、「有人放空 SpaceX」查無原始（未證實）｜死亡交叉統計與宏爺同日說法相反（宏爺說前 20 次一年後 17 次收紅），兩人都沒附出處｜ASR(tiny) 無字幕，SpaceX→SBIX、Anthropic→N Farbeard 已校正｜版主在留言區回「明年半導體可能會稍差」比她影片更保守</p>
+<p><strong>最近貼文</strong>：無</p>
+<hr />
+<h2 id="p0-sec14">宏爺講股　2026/12/31</h2>
+<p><strong>名稱</strong>：股市即將攤牌？年線洩露 2027 劇本？美股驚現死亡交叉！外資空單飆 10 萬口</p>
+<p><strong>內容</strong>：Fed 12 月會議紀錄：幾乎全數官員挺 2027 續升、2 人想一次升 2 碼、官員直指 AI 投資推高物價 ⏱00:18｜道瓊昨跌 493 點回測月線、那斯達克再破年線、費半破月線 ⏱02:31–03:45｜10 年期美債 5.06%、實質 2.89%、美元指數站回 106 想攻 107 ⏱04:26／14:42｜台股封關日開低回踩月線留小下影線，電子成交比重退到 7 成 2，資金轉進通信網路、電機、資訊服務 ⏱06:19–07:42｜大盤年 K 收長上影線，3/6/12/24 年線多頭排列、年 MACD 放大但年 KD 收斂＝「激情快牛轉穩健慢牛」⏱07:53｜外資賣超 164 億、期貨空單 10.4 萬口、選擇權多單 8.1 億 ⏱10:08–11:06｜標普與道瓊死亡交叉：前 20 次一年後 17 次收紅，但離高點不到 10% 時半年後勝率只剩 45% ⏱12:12｜標普 Q4 實質成長 3.7%→0.8%；明年五大科技巨頭 capex 1.2 兆美元 ⏱13:06–13:51｜6 家雲端現金缺口 739 億→1,770 億；台廠 8+4 家自由現金流 -1,607 億→-9,869 億、銀行對 AI 製造業放款 +53.5% ⏱17:02–17:50｜台積電明年先進製程漲價 5~10%、2 奈米月需求 6 萬→16 萬片、capex 800~850 億、毛利率上看 67% ⏱17:56–18:13｜美光 2027 HBM 賣光、載板設備交期 30 個月、材料兩成缺口 ⏱18:15｜美光本益比 6.29 倍、Anthropic 58 倍 ⏱19:09／19:53｜OpenAI 明年春季 1.25 兆美元估值上市、Nscale 前 9 月虧 16.9 億叫停 450 億機房 ⏱21:22–21:45｜11 月外銷訂單 1,309.8 億（+79.4%、連 22 紅）、前 11 月破 1 兆美元 ⏱22:31｜明年半導體產值 +44.1% 破 2.5 兆、記憶體破 1.5 兆 ⏱23:06｜今年 GDP 13.62%、明年 7.16%</p>
+<p><strong>評論</strong>：Fed 紀要（幾乎全數續升、a couple 願意外升 &gt;25bp、核心 PCE 3.4%）、Micron HBM 2027 售罄與價量敲定、11 月外銷訂單 1,309.8 億 +79.4% 連 22 紅、台積電 2027 capex 800~850 億、先進製程漲價 5~10%、央行 12/17 升半碼 2.125%（18 年新高）——全部與原始資料吻合（已發生）｜今日台股實際 -240.64 收 38,835.27、成交 5,356.59 億（<strong>比昨天 4,584 億放大，他說「量能急縮」與事實不符</strong>）、外資 -214.71 億（他講的 164 億是 12/30）；道瓊／標普死亡交叉 12/29 首次（2025/4 以來）（已發生）｜「6 家雲端缺口 739 億→1,770 億」「台廠自由現金流 -9,869 億」「10 月放款 +53.5%」查無原始（未證實）｜「黃仁勳 2026 年 12 月底復職並轉型前沿 AI 模型公司」查無此事（未證實）｜死亡交叉統計與財女相反（她說 6 個月下跌機率 40%）｜美光本益比昨天 6.42 今天 6.29（口徑未說明）</p>
+<p><strong>最近貼文</strong>：無</p>
+<hr />
+<h2 id="p0-sec15">晨星 DayStar Brilliant　2026/12/31</h2>
+<p><strong>名稱</strong>：台股封關跌 240 點，上漲的股票卻比較多？台積電被賣，錢跑去哪裡｜1/4 開盤先看這兩個訊號</p>
+<p><strong>內容</strong>：封關日 -240.64 收 38,835.27，上市 <strong>567 檔上漲、425 檔下跌</strong>、53 檔漲停；台積電一檔拖累約 196 點（收 2,150、-25）⏱00:36｜外資連 2 賣 214 億、投信賣 18.7 億、自營買 19 億；<strong>期貨空單反減 2,642 口</strong>、剩 10.2 萬多口＝降部位不是轉多 ⏱01:24｜成交量 5,356.59 億（比昨天多 700 多億），但約三成是金融股換手（外資買、投信賣同一批）⏱01:45｜智邦誤列華運別名解除、漲停收 1,875 元、成交 107 億 ⏱03:24｜網通智易、中磊漲逾 6% ⏱04:06｜資安族群開始分歧：爆量收黑、東洋科漲停外資賣 1,600 張、中華資安處置到 1/6 ⏱04:26｜機器人 CES 1/6~1/9 展前題材（和大、全球傳動、直得漲停）⏱05:06｜環球晶 +5.7%、明年產能快賣完、價格上調，00929 換股到 1/8 ⏱05:45｜弱勢：塑膠 -5.28%（南亞 -6.44%、台塑 -5.49%）、記憶體南亞科 -3.8%、華邦 -3.45% ⏱06:32｜廣達連 4 跌（00929 刪廣達、鴻海、緯創）⏱07:05｜欣興 670→627，外資賣 3 千多張、投信買 1,500 多張，「要先站回月線 637 再談轉強」⏱07:27｜融資一天增 37.5 億（前日 9.5 億）=4 倍，版主深夜補充 12/31 再增 19 億、連 3 天增 ⏱08:10｜月線還在往下彎（38,4xx），轉樂觀要「外資連續買超＋成交量回到 7,000 億」⏱08:40／12:19｜1/4 開盤先看台積電守不守 2,150 與外資空單 ⏱12:28｜跌破 38,000 反彈結束、持股先降 ⏱12:22</p>
+<p><strong>評論</strong>：指數 -240.64 收 38,835.27、成交 5,356.59 億、外資 -214.71 億、台積電收 2,150（-25）、智邦漲停 1,875、全年 +9,871 點（+34.08%）——與證交所、中央社、經濟日報完全一致（已發生）｜「外資期貨空單減 2,642 口」「融資 +37.5 億、12/31 +19 億」與說明欄、版主留言一致，對外未逐日核｜「韓國 12 月前 20 天晶片出口 +237%」1/1 才公布（待驗證）｜ASR(tiny) 無字幕，股名大量錯字（台積電→台肌鮮、小綾→小鈴、欣興→新星）已校正｜她本集沒講任何財報</p>
+<p><strong>最近貼文</strong>：無</p>
+<hr />
+<h2 id="p0-sec16">鈔錢部署–華視優選　2026/12/31</h2>
+<p><strong>名稱</strong>：台光電套牢怎解？買在 5000 還能抱？台股盤整恐再半年（盧燕俐 ft. 林正峰、許博傑）</p>
+<p><strong>內容</strong>（12/28 錄影）：台光電股本 35 億、高密度互連材料 70% 第一、高速 CCL 38% 第一 ⏱02:36–02:57｜11 月營收 +226%、月增續增、毛利率在歷史高點、2026 EPS 估 133、2027 FactSet 281 元（+111%）⏱04:09–04:55｜林正峰三情境：150 元×20 倍＝3,000；200 元×25 倍＝5,000；281 元×30 倍＝8,400 ⏱06:01–07:26｜2027 三風險：AI capex 下降、估值修正、地緣政治（產能在中國），明年 1、2 月見第一槍 ⏱07:47–09:11｜主升段結束、末升段前有 6 個月盤整，區間 35,000~42,000、41,000 多賣 42,000 有效突破再想 ⏱12:24–14:09｜他自己 11 月起買主動式 ETF（00981A、00410A 各 100 多張）與正 2，00981A 波動比正 2 大 ⏱12:14／15:15｜國安基金 5,000 億→1 兆；F5＝台積電、鴻海、台達電、聯發科、大立光 ⏱16:15–16:57｜許博傑首選聯發科（2027 EPS 150 vs 今年 70、23 倍本益比）、大立光（與台積電合作 FAU、買 80 億土地）⏱18:18–19:35｜CoreWeave 5 年期 CDS 1,314bp、雷曼破產前 1,450bp、甲骨文 356bp，費半要穩得看 CDS 落下來 ⏱21:34–24:12｜00994B（永豐）1/18~1/22 募集、發行價 10 元、票面 8.76%、年化 8.18%、存續期 2.21 年、月月配，排除 CCC、剔除信用利差前 2% ⏱27:55–31:29｜00888 40%＋00919 40%＋00994B 20%，78 萬可月領 1 萬 ⏱32:33–33:02</p>
+<p><strong>評論</strong>：台光電 11 月營收 265.12 億（+226.14%）、前 11 月 1,922.12 億（+124.71%）、Q3 毛利率 37.70%、前三季 EPS 82.92、FactSet 2027 EPS 281.56 元均與原始公告一致（已發生）；聯發科 2027 EPS 法人中位數 152.42、00994B 募集資訊與永豐投信公告一致（已發生）；國安基金 12/23 財委會初審通過（已發生，三讀待確認）｜CoreWeave CDS 實際 11 月底已破 1,400bp、甲骨文已破 420bp，他講的 1,314／356 偏舊（已發生但數字低估）｜「8 檔主動式 ETF 全輸 0050」「00953 規模 450 億」「大立光 FAU 合作與 80 億購地」查無原始（未證實）｜<strong>對持股 2383 的結論偏不利</strong>：低標情境 3,000 元、現價（12/31 收 3,370）只比低標高 12%</p>
+<p><strong>最近貼文</strong>：無</p>
+<hr />
+<h2 id="p0-sec17">📺 一綺聊股最近一期（2026年12月30日）</h2>
+<p><span style="background:#d32f2f;color:#fff;padding:2px 6px;border-radius:3px">2026年12月30日　公開其中一個帳戶的損益！2026 年最成功與最失敗的投資（一綺聊股）</span></p>
+<p>🔗 筆記：<code>財經頻道/一綺聊股/2026-12-30_公開其中一個帳戶的損益/筆記.md</code></p>
+<h3>🟢 可以留意／建倉的標的</h3>
+<ul>
+<li><span style="background:#2e7d32;color:#fff;padding:2px 4px;border-radius:3px">停損紀律</span>　「這個帳戶基本上今年沒有一個套牢的股票」——7 月、10 月、11 月都執行停損且很即時，是她今年最滿意的一件事</li>
+<li><span style="background:#2e7d32;color:#fff;padding:2px 4px;border-radius:3px">績效</span>　總價金 2,700 多萬（累計買賣金額，不是本金）、實現獲利約 70 萬；「這個獲利的百分點是有超過 0050 今年以來的漲幅」——0050 今年 +39.48%</li>
+<li><span style="background:#2e7d32;color:#fff;padding:2px 4px;border-radius:3px">配置方向</span>　2027 年仍以股票為主倉；比特幣與「代幣化資產」（黃金代幣、政策代幣）持續配置，比特幣維持約 5% 比重，若明年續跌則拉長布局、分批買</li>
+<li><span style="background:#2e7d32;color:#fff;padding:2px 4px;border-radius:3px">投資本質</span>　引用她參加見面會聽到的觀點：「一個原本沒有價值的產品不會因為上鏈就變成有價值」——回到資產本身的價值</li>
+</ul>
+<h3>🔵 中長期展望（產業趨勢）</h3>
+<ul>
+<li>長期：她看好 24 小時交易與資產代幣化成為未來方向——這是她今年唯一明顯新增的長期配置主題。</li>
+</ul>
+<h3>🔴 危機／要避開</h3>
+<ul>
+<li><span style="background:#b45309;color:#fff;padding:2px 4px;border-radius:3px">最大檢討</span>　「今年出現了太多的情緒單」——買進賣出更多是在交易市場情緒，而不是思考股票本身的價值；「牛市時這樣也許會賺更多，但下半年回檔真的很兇」</li>
+<li><span style="background:#b45309;color:#fff;padding:2px 4px;border-radius:3px">比特幣</span>　買在 6 萬多美元，9 月最高 8.7 萬多（一度 +40% 以上），Q4 因 AI 破解／量子等技術疑慮崩跌，12 月最低到 4 萬美元、目前約 4.9 萬，報酬約 -18%；「漲到 45% 的時候我心裡竟然沒有一個停…</li>
+<li><span style="background:#b45309;color:#fff;padding:2px 4px;border-radius:3px">輝達（最大一筆失誤）</span>　「我投資了非常多年，連我都在第一時間誤判」——黃仁勳事件（政治操作）發生時沒意識到投資假設已變、第一時間沒賣，後來短時間內下跌得非常兇（現在仍是翻倍獲利）</li>
+<li><span style="background:#b45309;color:#fff;padding:2px 4px;border-radius:3px">群創（最差一筆）</span>　2~3 月曾分享買進，35 元突破後噴到 60 多元，她因「信仰不足」在跌破短期均線賣出、之後沒追回——「陪他走一段路，最後最美那段沒跟到」</li>
+<li><span style="background:#b45309;color:#fff;padding:2px 4px;border-radius:3px">今年大盤</span>　今年台股最高 49,968 點、差 31 點就摸到 5 萬點，之後一路修正到 3 萬 4 千多點，高低差 1.5 萬點；「很多人以為一定會摸到 5 萬點」→「夢的翅膀受了傷」</li>
+</ul>
+<h3>🚫 不要做的事（避坑）</h3>
+<ul>
+<li>不要把 70 萬 ÷ 2,700 萬算成報酬率（總價金是累計買賣金額，不是本金）。</li>
+<li>不要在漲到 +45% 時不設停利點（這是她自己的學費）。</li>
+<li>不要「信仰不足就賣掉、噴上去又不敢追」——她的群創案例（但反過來說，停損紀律不能因此鬆動）。</li>
+<li>不要以為上鏈就一定升值（她引用：「沒有價值的資產不會因為上鏈變成有價值」）。</li>
+</ul>
+<h3>📌 本集結論</h3>
+<ul>
+<li>她的成績單不是「賺多少」，而是「有沒有套牢」：今年這個帳戶零套牢股票、7/10/11 月都執行停損，報酬率超過 0050 今年 +39.48%。這正是 <code>交易紀律.md</code> 第三節的價值證明。</li>
+<li>「情緒單太多」是她今年最大檢討，而這剛好也是我的紀律第四條（不聽明牌、不追漲停）想防的事——她的檢討與我的紀律在同一點上交會。</li>
+<li>比特幣的 -18% 是「沒設停利」的代價：+45% 的時候沒有停利點，這與紀律第三節「達到 +15% 先賣一半」形成對照——她自己也說「漲到 45% 竟然沒設停利點」。</li>
+</ul>
+<h2 id="p0-sec18">⑤ 我的持股動態（資料截至 2026-12-31 封關收盤）</h2>
+<blockquote>
+<p>來源 <code>~/.hermes/state/holdings.json</code>（updated 2026-12-08），券商截圖資料共 <strong>14 檔</strong>（含 2330、2383、3037），不是舊版 11 檔清單。以下為本地持倉紀錄，非券商即時庫存；大樹（6469）成本為負值＝已回本，損益％不計。<strong>12/31 加權 -0.62%，持股 14 檔裡 7 檔收紅、5 檔收黑、2 檔平盤</strong>——漲的是軍工（漢翔、雷虎、中光電投控）與大樹，跌的是權值（台積電、台光電、欣興）與中鋼、訊聯基因。</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>名稱（代號）</th>
+<th style="text-align:right">股數</th>
+<th style="text-align:right">成本</th>
+<th style="text-align:right">現價</th>
+<th style="text-align:right">損益</th>
+<th style="text-align:right">損益%</th>
+<th style="text-align:right">12/31</th>
+<th style="text-align:right">權重</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>元大台灣50（0050）</td>
+<td style="text-align:right">60</td>
+<td style="text-align:right">93.88</td>
+<td style="text-align:right">90.90</td>
+<td style="text-align:right">-179</td>
+<td style="text-align:right">-3.2%</td>
+<td style="text-align:right">-0.66%</td>
+<td style="text-align:right">2.9%</td>
+</tr>
+<tr>
+<td>元大台灣高息低波（00713）</td>
+<td style="text-align:right">200</td>
+<td style="text-align:right">46.58</td>
+<td style="text-align:right">58.35</td>
+<td style="text-align:right">+2,354</td>
+<td style="text-align:right">+25.3%</td>
+<td style="text-align:right">+0.09%</td>
+<td style="text-align:right">6.2%</td>
+</tr>
+<tr>
+<td>大魯閣（1432）</td>
+<td style="text-align:right">20</td>
+<td style="text-align:right">15.25</td>
+<td style="text-align:right">14.30</td>
+<td style="text-align:right">-19</td>
+<td style="text-align:right">-6.2%</td>
+<td style="text-align:right">0.00%</td>
+<td style="text-align:right">0.2%</td>
+</tr>
+<tr>
+<td>中鋼（2002）</td>
+<td style="text-align:right">50</td>
+<td style="text-align:right">29.28</td>
+<td style="text-align:right">17.20</td>
+<td style="text-align:right">-604</td>
+<td style="text-align:right">-41.3%</td>
+<td style="text-align:right">-1.15%</td>
+<td style="text-align:right">0.5%</td>
+</tr>
+<tr>
+<td>台積電（2330）</td>
+<td style="text-align:right">15</td>
+<td style="text-align:right">2,298.27</td>
+<td style="text-align:right">2,150.00</td>
+<td style="text-align:right">-2,224</td>
+<td style="text-align:right">-6.5%</td>
+<td style="text-align:right">-1.15%</td>
+<td style="text-align:right">17.1%</td>
+</tr>
+<tr>
+<td>台光電（2383）</td>
+<td style="text-align:right">10</td>
+<td style="text-align:right">4,751.70</td>
+<td style="text-align:right">3,370.00</td>
+<td style="text-align:right">-13,817</td>
+<td style="text-align:right">-29.1%</td>
+<td style="text-align:right">-1.32%</td>
+<td style="text-align:right">17.8%</td>
+</tr>
+<tr>
+<td>聯發科（2454）</td>
+<td style="text-align:right">14</td>
+<td style="text-align:right">3,925.79</td>
+<td style="text-align:right">3,740.00</td>
+<td style="text-align:right">-2,601</td>
+<td style="text-align:right">-4.7%</td>
+<td style="text-align:right">+0.54%</td>
+<td style="text-align:right"><strong>27.7%</strong></td>
+</tr>
+<tr>
+<td>漢翔（2634）</td>
+<td style="text-align:right">20</td>
+<td style="text-align:right">67.95</td>
+<td style="text-align:right">60.90</td>
+<td style="text-align:right">-141</td>
+<td style="text-align:right">-10.4%</td>
+<td style="text-align:right"><strong>+8.56%</strong></td>
+<td style="text-align:right">0.6%</td>
+</tr>
+<tr>
+<td>兆豐金（2886）</td>
+<td style="text-align:right">311</td>
+<td style="text-align:right">25.50</td>
+<td style="text-align:right">43.15</td>
+<td style="text-align:right">+5,489</td>
+<td style="text-align:right">+69.2%</td>
+<td style="text-align:right">0.00%</td>
+<td style="text-align:right">7.1%</td>
+</tr>
+<tr>
+<td>欣興（3037）</td>
+<td style="text-align:right">50</td>
+<td style="text-align:right">834.18</td>
+<td style="text-align:right">627.00</td>
+<td style="text-align:right">-10,359</td>
+<td style="text-align:right">-24.8%</td>
+<td style="text-align:right">-0.63%</td>
+<td style="text-align:right">16.6%</td>
+</tr>
+<tr>
+<td>中光電投控（3718）</td>
+<td style="text-align:right">40</td>
+<td style="text-align:right">103.12</td>
+<td style="text-align:right">47.85</td>
+<td style="text-align:right">-2,211</td>
+<td style="text-align:right">-53.6%</td>
+<td style="text-align:right">+3.35%</td>
+<td style="text-align:right">1.0%</td>
+</tr>
+<tr>
+<td>訊聯基因（4160）</td>
+<td style="text-align:right">27</td>
+<td style="text-align:right">114.07</td>
+<td style="text-align:right">40.20</td>
+<td style="text-align:right">-1,994</td>
+<td style="text-align:right">-64.8%</td>
+<td style="text-align:right">-6.07%</td>
+<td style="text-align:right">0.6%</td>
+</tr>
+<tr>
+<td>大樹（6469）</td>
+<td style="text-align:right">11</td>
+<td style="text-align:right">-6.18</td>
+<td style="text-align:right">55.40</td>
+<td style="text-align:right">—</td>
+<td style="text-align:right">成本未定／不計</td>
+<td style="text-align:right">+4.33%</td>
+<td style="text-align:right">0.3%</td>
+</tr>
+<tr>
+<td>雷虎（8033）</td>
+<td style="text-align:right">20</td>
+<td style="text-align:right">202.25</td>
+<td style="text-align:right">137.50</td>
+<td style="text-align:right">-1,295</td>
+<td style="text-align:right">-32.0%</td>
+<td style="text-align:right">+3.77%</td>
+<td style="text-align:right">1.5%</td>
+</tr>
+</tbody>
+</table>
+<p><strong>總現值 188,926 元｜總損益 -26,924 元｜報酬率 -12.5%｜扣掉兆豐金後報酬率 -15.6%</strong>（扣除兆豐金成本 7,930.50 元、市值 13,419.65 元後，剩 175,507 元現值／成本 207,920 元）。12/30 時總現值是 189,494（-26,424），封關日小減 568 元。</p>
+<p><strong>12/31 單日重點</strong>：<strong>漢翔 +8.56%</strong>（國防部 395.8 億大單、外資買 6,557 張、連 3 紅，仍是 -10.4%）、<strong>大樹 +4.33%</strong>、<strong>雷虎 +3.77%</strong>、<strong>中光電投控 +3.35%</strong>——三檔軍工同一天漲，是總統府 1/1 國防產業特展與 1/15 無人機開標的「展前行情」；<strong>訊聯基因 -6.07%</strong>（前一天 +9.88% 的漲停被打回）、<strong>台光電 -1.32%</strong>（鈔錢部署整集在算它的三情境估值）、<strong>台積電 -1.15%</strong>、<strong>中鋼 -1.15%</strong>、<strong>聯發科 +0.54%</strong>、<strong>兆豐金 0.00%</strong>（外資買 37,931 張、投信賣 66,549 張，對作 10 萬張）。<strong>7 檔低於 -7% 停損線：中鋼 -41.3%、訊聯基因 -64.8%、中光電投控 -53.6%、雷虎 -32.0%、台光電 -29.1%、欣興 -24.8%、漢翔 -10.4%</strong>。</p>
+<h2 id="p0-sec19">🎒 比價追蹤：JNA 包款（目標 1,500）</h2>
+<blockquote>
+<p>更新 01-01 07:07｜資料 BigGo／飛比。JNA-202 PRO 官方是「單肩包」。</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>品項</th>
+<th>全新最低</th>
+<th>福利品</th>
+<th>二手</th>
+<th>距目標</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>JNA-202 PRO 快取單肩包</td>
+<td>2,800</td>
+<td>2,940</td>
+<td>—</td>
+<td>還差 1,300</td>
+</tr>
+</tbody>
+</table>
+<p><strong>未達標</strong>：目前最低仍高於 1,500 元，繼續追。</p>
+<h2 id="p0-sec20">⑥ 觀察清單與法人動向</h2>
+<h2 id="p0-sec21">台股觀察清單（13 檔）</h2>
+<table>
+<thead>
+<tr>
+<th>代碼</th>
+<th>名稱</th>
+<th>現價</th>
+<th>漲跌</th>
+<th>成交量</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2330</td>
+<td>台積電</td>
+<td>2,150.0</td>
+<td>-1.15%</td>
+<td>17,038 張</td>
+</tr>
+<tr>
+<td>2308</td>
+<td>台達電</td>
+<td>1,115.0</td>
+<td>+2.29%</td>
+<td>6,590 張</td>
+</tr>
+<tr>
+<td>2454</td>
+<td>聯發科</td>
+<td>3,740.0</td>
+<td>+0.54%</td>
+<td>3,594 張</td>
+</tr>
+<tr>
+<td>3443</td>
+<td>創意</td>
+<td>6,810.0</td>
+<td>-0.66%</td>
+<td>1,102 張</td>
+</tr>
+<tr>
+<td>2383</td>
+<td>台光電</td>
+<td>3,370.0</td>
+<td>-1.32%</td>
+<td>1,883 張</td>
+</tr>
+<tr>
+<td>2408</td>
+<td>南亞科</td>
+<td>272.5</td>
+<td>-3.88%</td>
+<td>23,743 張</td>
+</tr>
+<tr>
+<td>3037</td>
+<td>欣興</td>
+<td>627.0</td>
+<td>-0.63%</td>
+<td>30,790 張</td>
+</tr>
+<tr>
+<td>1802</td>
+<td>台玻</td>
+<td>51.6</td>
+<td>-0.58%</td>
+<td>74,472 張</td>
+</tr>
+<tr>
+<td>1303</td>
+<td>南亞</td>
+<td>181.5</td>
+<td>-6.44%</td>
+<td>86,951 張</td>
+</tr>
+<tr>
+<td>2327</td>
+<td>國巨*</td>
+<td>334.0</td>
+<td>-1.33%</td>
+<td>8,685 張</td>
+</tr>
+<tr>
+<td>2368</td>
+<td>金像電</td>
+<td>619.0</td>
+<td>-0.48%</td>
+<td>8,835 張</td>
+</tr>
+<tr>
+<td>2344</td>
+<td>華邦電</td>
+<td>98.0</td>
+<td>-3.45%</td>
+<td>39,956 張</td>
+</tr>
+<tr>
+<td>3661</td>
+<td>世芯-KY</td>
+<td>3,965.0</td>
+<td>+1.15%</td>
+<td>1,725 張</td>
+</tr>
+</tbody>
+</table>
+<h2 id="p0-sec22">外資動向（買賣超，單位：張）</h2>
+<table>
+<thead>
+<tr>
+<th>代碼</th>
+<th>名稱</th>
+<th>今日</th>
+<th>連續</th>
+<th>近 5 日累計</th>
+<th>近 10 日累計</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1802</td>
+<td>台玻</td>
+<td>+2,529</td>
+<td>買超 4 天</td>
+<td>+7,963</td>
+<td>-32,306</td>
+</tr>
+<tr>
+<td>2368</td>
+<td>金像電</td>
+<td>+1,844</td>
+<td>買超 1 天</td>
+<td>+2,547</td>
+<td>+4,755</td>
+</tr>
+<tr>
+<td>1303</td>
+<td>南亞</td>
+<td>-11,266</td>
+<td>賣超 1 天</td>
+<td>+18,656</td>
+<td>+114,292</td>
+</tr>
+<tr>
+<td>2344</td>
+<td>華邦電</td>
+<td>-6,045</td>
+<td>賣超 1 天</td>
+<td>+9,684</td>
+<td>-16,435</td>
+</tr>
+<tr>
+<td>2408</td>
+<td>南亞科</td>
+<td>-4,390</td>
+<td>賣超 2 天</td>
+<td>-8,356</td>
+<td>-55,918</td>
+</tr>
+<tr>
+<td>2327</td>
+<td>國巨*</td>
+<td>-835</td>
+<td>賣超 2 天</td>
+<td>+6,525</td>
+<td>+10,912</td>
+</tr>
+<tr>
+<td>3037</td>
+<td>欣興</td>
+<td>-3,342</td>
+<td>賣超 2 天</td>
+<td>-2,433</td>
+<td>-8,032</td>
+</tr>
+<tr>
+<td>2330</td>
+<td>台積電</td>
+<td>-3,617</td>
+<td>賣超 1 天</td>
+<td>-1,935</td>
+<td>+116</td>
+</tr>
+<tr>
+<td>2308</td>
+<td>台達電</td>
+<td>-1,109</td>
+<td>賣超 2 天</td>
+<td>-1,473</td>
+<td>-914</td>
+</tr>
+<tr>
+<td>2454</td>
+<td>聯發科</td>
+<td>-308</td>
+<td>賣超 1 天</td>
+<td>+1,398</td>
+<td>+7,398</td>
+</tr>
+<tr>
+<td>3661</td>
+<td>世芯-KY</td>
+<td>-162</td>
+<td>賣超 3 天</td>
+<td>+113</td>
+<td>+715</td>
+</tr>
+<tr>
+<td>2383</td>
+<td>台光電</td>
+<td>-133</td>
+<td>賣超 3 天</td>
+<td>+97</td>
+<td>+793</td>
+</tr>
+<tr>
+<td>3443</td>
+<td>創意</td>
+<td>-85</td>
+<td>賣超 2 天</td>
+<td>-47</td>
+<td>+244</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p>法人資料截止：2026-12-31（TWSE T86）｜報價時間 13:30:00</p>
+</blockquote>
+<h2 id="p0-sec23">🧮 ETF 共識持股（AI／記憶體・5 大發行商）</h2>
+<blockquote>
+<p>追蹤 5 檔 AI／半導體 ETF（5 家不同發行商）的前 25 大持股；<strong>≥4 檔同時持有</strong>才列入。
+ETF：SMH、SOXX、XLK、QQQ、VGT　｜　查詢：2027-01-01 07:07</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>股票</th>
+<th>名稱</th>
+<th>持有 ETF 檔數</th>
+<th>哪幾檔</th>
+<th>合計權重</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>NVDA</strong></td>
+<td>NVIDIA Corporation</td>
+<td>5</td>
+<td>QQQ、SMH、SOXX、VGT、XLK</td>
+<td>50.9%</td>
+</tr>
+<tr>
+<td><strong>AVGO</strong></td>
+<td>Broadcom Inc.</td>
+<td>5</td>
+<td>QQQ、SMH、SOXX、VGT、XLK</td>
+<td>32.3%</td>
+</tr>
+<tr>
+<td><strong>AMD</strong></td>
+<td>Advanced Micro Devices, In</td>
+<td>5</td>
+<td>QQQ、SMH、SOXX、VGT、XLK</td>
+<td>25.4%</td>
+</tr>
+<tr>
+<td><strong>MU</strong></td>
+<td>Micron Technology, Inc.</td>
+<td>5</td>
+<td>QQQ、SMH、SOXX、VGT、XLK</td>
+<td>23.6%</td>
+</tr>
+<tr>
+<td><strong>INTC</strong></td>
+<td>Intel Corporation</td>
+<td>5</td>
+<td>QQQ、SMH、SOXX、VGT、XLK</td>
+<td>16.5%</td>
+</tr>
+<tr>
+<td><strong>TXN</strong></td>
+<td>Texas Instruments Incorpor</td>
+<td>5</td>
+<td>QQQ、SMH、SOXX、VGT、XLK</td>
+<td>12.6%</td>
+</tr>
+<tr>
+<td><strong>AMAT</strong></td>
+<td>Applied Materials, Inc.</td>
+<td>5</td>
+<td>QQQ、SMH、SOXX、VGT、XLK</td>
+<td>11.3%</td>
+</tr>
+<tr>
+<td><strong>ADI</strong></td>
+<td>Analog Devices, Inc.</td>
+<td>4</td>
+<td>SMH、SOXX、VGT、XLK</td>
+<td>10.5%</td>
+</tr>
+<tr>
+<td><strong>LRCX</strong></td>
+<td>Lam Research Corporation</td>
+<td>4</td>
+<td>SMH、SOXX、VGT、XLK</td>
+<td>10.3%</td>
+</tr>
+<tr>
+<td><strong>QCOM</strong></td>
+<td>QUALCOMM Incorporated</td>
+<td>4</td>
+<td>SMH、SOXX、VGT、XLK</td>
+<td>10.2%</td>
+</tr>
+<tr>
+<td><strong>KLAC</strong></td>
+<td>KLA Corporation</td>
+<td>4</td>
+<td>SMH、SOXX、VGT、XLK</td>
+<td>10.1%</td>
+</tr>
+<tr>
+<td><strong>MRVL</strong></td>
+<td>Marvell Technology, Inc.</td>
+<td>4</td>
+<td>SMH、SOXX、VGT、XLK</td>
+<td>9.8%</td>
+</tr>
+</tbody>
+</table>
+<p><span style="background:#d32f2f;color:#fff;padding:2px 6px;border-radius:3px">12 檔符合 ≥4 檔 ETF 共識</span></p>
+<h3>🔄 本期換股（與上次相比）</h3>
+<p>（與上次相比，這 5 檔 ETF 的前 25 大持股沒有變動）</p>
+<blockquote>
+<p>⚠️ 這是「被動資金需求」的參考，不是買進建議。ETF 納入常發生在股價已漲之後，刪除則常在跌完之後。</p>
+</blockquote>
+<h2 id="p0-sec24">⑦ SWOT</h2>
+<table>
+<thead>
+<tr>
+<th>優勢</th>
+<th>劣勢</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>台股 12/31 上市 567 檔上漲／425 檔下跌、漲停 53 檔、櫃買 +0.75%，資金沒有離開台股；資訊服務 +6.17%、軍工（漢翔 +8.56%）與機器人（和大、直得、全球傳動漲停）三條線有族群性；黃金 +1.56% 與股市反向（避險沒失靈，E8 緩解）；VIX 17.69 仍低。</td>
+<td>加權 -240.64 收 38,835.27 失守 39,000，<strong>台積電一檔拖累 196 點</strong>；外資現貨 <strong>-214.7 億（連 2 賣）</strong>、期貨淨空單仍 <strong>10.2 萬口</strong>；<strong>融資連 3 天增到 4,219 億</strong>、量能約三成是金融換手；溫度計 38 分、乖離 -7.6%、距季線仍遠；聯發科 27.7% 超上限。</td>
+</tr>
+<tr>
+<td>台積電 2027 先進製程漲價 5~10%、2 奈米需求 6 萬→16 萬片、capex 800~850 億（宏爺引，預估）＋ ECMA 明文排除「純代工」；漢翔 395.8 億國防大單、1/15 無人機開標。</td>
+<td>美股三大指數<strong>連 4 跌</strong>、標普 9～12 月連 4 個月收黑（2011 年以來最長）、全年漲幅 2022 年以來最小；<strong>Brent +7.13% 收 90.33</strong>、<strong>美 10 年 5.20%（+15bp）</strong>、美元 107.45；<strong>美光連 9 跌</strong>、CoreWeave -4.18%、CDS 1,314bp；持股 7 檔低於 -7%。</td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>機會</th>
+<th>威脅</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>若 1/4 開盤沒有跳空破 38,000、台積電守住 2,150，量能回到 6,000 億以上，軍工（1/15 開標）與 CES（1/6~1/9）題材還有第二段；1/8 台積電 12 月營收、1/14 法說＋1/13 CPI 是「已排定」的檢驗點。</td>
+<td><strong>1/4 台股要一次補反應</strong>「油價 +7%、10 年殖利率 5.20%、三大指數連 4 跌」＋台指期夜盤 -509 點；<strong>ECMA 美東 1/2 凌晨生效</strong> → 商務部 60 天內公布算力門檻，東南亞 AI 伺服器／網通／散熱訂單可能遞延（E12）；伊朗軍事行動若成真，Brent 站 100 會把 1 月 FOMC 推向更鷹（E4／E10）。</td>
+</tr>
+</tbody>
+</table>
+<h2 id="p0-sec25">⑧ 財經行事曆</h2>
+<p>今日執行 <code>month_calendar.py</code> 完成，1 月行事曆已產出（<code>行事曆_2027-01.md</code>），<strong>今天（1/1）的事件還沒過期，沒有需要移除的項目</strong>（12 月的過期事件昨天已清）：</p>
+<table>
+<thead>
+<tr>
+<th>日期</th>
+<th>市場／事件</th>
+<th>說明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1/1（四）</td>
+<td><strong>台股／美股元旦休市</strong></td>
+<td>台股連假 3 天、1/4 才是 2027 第一個交易日；美股 1/1 休市、1/4 恢復</td>
+</tr>
+<tr>
+<td>1/2（美東 00:00）</td>
+<td>晶片法案 ECMA 自動生效</td>
+<td>總統不簽不否決，法案照樣成法律（中央社／UDN）</td>
+</tr>
+<tr>
+<td>1/4（一）</td>
+<td>台股新年開盤日</td>
+<td>要一次補反應三個休市日的消息</td>
+</tr>
+<tr>
+<td>1/8（五）</td>
+<td>台積電 12 月營收（13:30）＋美 12 月非農（21:30）</td>
+<td>1/14 法說前第一個真實數字</td>
+</tr>
+<tr>
+<td>1/13（三）</td>
+<td>美 12 月 CPI</td>
+<td>1/27 FOMC 前最重要通膨數字</td>
+</tr>
+<tr>
+<td>1/14（四）</td>
+<td><strong>台積電法說</strong>（14:00）＋美 12 月 PPI＋美銀行財報起跑</td>
+<td>AI 需求與資本支出說法會帶動 2330、2383、3037、2454</td>
+</tr>
+<tr>
+<td>1/20（三）</td>
+<td>台指期結算</td>
+<td>第三個週三，前後波動常放大</td>
+</tr>
+<tr>
+<td>1/27（三）</td>
+<td>FOMC 利率決議（台灣 1/28 凌晨 03:00）＋科技巨頭財報</td>
+<td>依慣例 MSFT／META／TSLA（未公告）</td>
+</tr>
+</tbody>
+</table>
+<p>個人行程（<code>calendar_2027-01.json</code>）：<strong>今天 1/1 09:00–12:00「新年不加班」、19:00–20:00「萬用 SKILL」</strong>；1/2 09:30–11:30「AI 遊戲化設計」；1/16 09:00–12:00「用玩救導師」。</p>
+<h2 id="p0-sec26">⑨ 紀律提醒</h2>
+<p>對照 <code>~/vault/交易紀律.md</code>：單一個股 20% 上限、進場前先訂停損 -7%、不攤平、不追漲停、現金至少 20%、大盤跌破季線且外資連 3 日大賣要降部位。</p>
+<ul>
+<li><strong>與昨晚紅綠清單衝突之處</strong>：① 晨星 12/31「上漲 567 檔、53 檔漲停、櫃買 +0.75%，錢沒離開台股」vs 她自己說的「外資連 2 賣 214 億、融資連 3 天增、期貨空單 10.2 萬口、月線還在往下彎」→ 她的結論是「<strong>1/4 先看台積電守不守 2,150</strong>」，不是「可以進場」。② 宏爺 12/31「台積電先進製程漲價 5~10%、毛利率上看 67%」是<strong>明年預估</strong>（他引「報導指出」），不能當現在加碼 2330 的理由；他還說「道瓊標普死亡交叉」——同一支影片的兩個訊號要一起看。③ 財女珍妮「2027 最多升 1 碼」vs 市場定價上半年再升 3 次（優分析）——<strong>相差 2 碼以上，這是觀點不是數據</strong>。④ 鈔錢部署林正峰「主升段結束、區間 35,000~42,000、41,000 多賣」vs 許博傑「聯發科委屈」——同一集裡過去式與未來式並存，許博傑自己也說「沒有買氣沒有人會救你」。⑤ 資安 12/31 晨星說「開始分歧、爆量收黑」、財女珍妮說「漲多了別追」——昨天最熱的題材今天被兩台同時降溫，<strong>《交易紀律.md》第四節「不追漲停、不聽明牌第一天就重壓」正好擋在門口</strong>。</li>
+<li><strong>今天（1/1）真正該做的一件事</strong>：休市不能交易，<strong>把 7 檔 -7% 以下持股逐檔寫「賣／不賣＋理由」</strong>（中鋼、訊聯基因、中光電投控、雷虎、台光電、欣興、漢翔），1/4 開盤才不會被跳空牽著走。漢翔反彈到 60.9、雷虎 137.5 是這個題材給的處理價位，不是回本。</li>
+<li>聯發科 27.7% 超上限：連四天 27.7%，12/31 還是收紅（3,740）——部位超標是「要不要減」的問題，不是「等它漲回來」的問題；鈔錢部署許博傑說它便宜，便宜不能取代部位規則。</li>
+<li>台光電被鈔錢部署用三情境算出低標 3,000 元，現價 3,370 只比低標高 12%——<strong>這是「已經被討論到估值」的股票</strong>，你的成本 4,751.7。加碼的第一槍是他說的「雲端大廠砍 capex」（估 1、2 月），還沒發生。</li>
+<li>現金至少 20%：休市日 ＋ 油價 +7% ＋ 10 年 5.20% ＋ 1/2 ECMA 生效＝「消息不停、價格跳空」的組合。</li>
+<li>警報在跑：<code>危機警報 盤中每5分</code>（1/1 休市不會觸發，1/4 09:00 起正常）與 22:20 影片檢查都 active；回「已處理／不處理」我會 ack 並寫進當天交易日誌。</li>
+</ul>
+<h2 id="p0-sec27">⑩ 資料來源與限制</h2>
+<ul>
+<li>台股收盤：8787 看板 API（休市，回 12/31 收盤）、TWSE FMTQIK／<code>tw_watchlist.py</code>／<code>market_temp.py</code>、UDN 12/31 14:22〈台股收跌 240 點封關 全年漲 9,871 點〉（成交 5,356.59 億、加權 38,835.27）；櫃買 302.22（+0.75%）、上漲 567／下跌 425、漲停 53 檔取自晨星 12/31 與 market_temp（554／412 為另一口徑）。</li>
+<li>三大法人與融資融券：<code>three_giants.py</code>（TWSE BFI82U／T86／MI_MARGN），資料日 2026-12-31（外資 -214.7 億、投信 -3.9 億、自營 +19.3 億、合計 -199.4 億）；UDN 報三大法人 -214.15 億、FTNN 報 -199.35 億為不同口徑，已並列。外資期貨淨空單「約 10.2 萬口、減 2,642 口」取自晨星 12/31 ⏱01:24，本檔未直接查期交所。</li>
+<li>持股：<code>~/.hermes/state/holdings.json</code>（updated 2026-12-08，14 檔）＋ 看板 API 12/31 收盤；2330／2383／3037 不在看板持股清單，改用 <code>tw_watchlist.py</code> 收盤。券商即時庫存未連線。</li>
+<li>美股收盤：Yahoo Finance chart（5d 日線，倒數兩根收盤算漲跌）逐檔抓取，與優分析 1/1 05:03、美聯社 12/31、鏡週刊「盤前／油價飆美股連 4 黑」交叉核對（道瓊 -0.88~0.90%、標普 -0.90%、那指 -0.96%、費半 -1.60%、NVDA -1.33%、MU -2.61%、Brent 90.33、10 年 5.20~5.21% 皆相符）。原油採 Yahoo 近月期貨 90.26（+7.04%），媒體結算價 90.33（+7.13%），已標示。全年漲幅（標普 +5.8~6.1%、那指 +5.4%、道瓊 +3%）取自美聯社與優分析。</li>
+<li>事件：美聯社 12/31〈Wall Street closes out turbulent 2026〉、優分析 1/1 05:03〈美股收盤／道瓊跌 447 點〉、鏡週刊／SETN〈盤前／油價飆美股連 4 黑〉（伊朗軍事選項、《紐時》報導、標普 9-12 月連 4 黑）、風傳媒 12/31（輝達自 10 月高點累跌約 28%）、中央社 12/28／UDN 12/29（ECMA 1/2 生效）、經濟日報 12/31（國防產業特展、321.9 億無人機 1/15 開標、漢翔 395.8 億大單）。</li>
+<li>盤前預警：06:40 腳本未產生 <code>2027-01-01_盤前預警.md</code>（level NONE：費半 -1.60% 未達 -2.0%、VIX 17.69 未站上 30），因此沒有「🌙 盤前跨市場預警」段落（正常靜默）。</li>
+<li>頻道：<code>宏爺講股/2026-12-31_股市即將攤牌年線洩露2027劇本</code>、<code>晨星 2026-12-31_台股封關跌240點上漲的股票卻比較多</code>、<code>財女珍妮 2026-12-31_2027年續升息還能買股嗎</code>、<code>鈔錢部署 2026-12-31_台光電套牢怎解買在5000還能抱</code> 四集 <code>筆記.md</code> 與逐字稿（一綺沿用 12-30）、<code>頻道摘要.md</code>（01/01 07:00 版）；情緒溫度計為逐字稿文字實算，不含語氣判斷。</li>
+<li>Emmy 貼文：<code>Emmy追劇貼文2027-01-01_原始.md</code>（05:30 抓取，近 14 天無新貼文、無新風險詞），已另寫整理版；追蹤檔 12 項（E1–E5、E7–E13）全部更新最後確認至 2027-01-01（E1／E2／E3／E4／E5／E9／E10／E13 惡化、E8 緩解、E7／E11／E12 未變，無解除）。</li>
+<li>消息面頁籤：粉專抓取今日未產生 <code>fb_2027-01-01.json</code>（最新仍為 12/11），已據實寫成「資料未取得」，不宣稱無貼文。</li>
+<li>限制：ATR／台指期盤中籌碼未含；櫃買漲跌家數未獨立核對；今日休市，1/4 盤中資料不在本檔範圍；JNA 比價為購物資訊，與投資紀律無關。<strong>伊朗軍事行動目前仍屬《紐時》報導的消息面，未經官方宣布。</strong></li>
+</ul>
+<blockquote>
+<p>本日為<strong>休市日</strong>（台股 1/1 元旦休市、美股 1/1 休市）；上一交易日為 2026-12-31（台股封關日）；下一個交易日為 2027-01-04（一）。
+產生時間：2027-01-01 07:00（台北）</p>
+</blockquote>
+<div class="nav"><a href="index.html">← 回舊文列表</a>　｜　<a href="../home.html">首頁</a>　｜　<a href="../home.html#about">關於我</a></div></section><section class="pane" id="pane1"><p><a href="#p1-c1"><strong>紀律</strong></a>　｜　<a href="#p1-c2"><strong>走勢</strong></a>　｜　<a href="#p1-c3"><strong>重點</strong></a>　｜　<a href="#p1-c4"><strong>美股</strong></a>　｜　<a href="#p1-c5"><strong>台股</strong></a></p>
+<div id="p1-c1"></div>
+## 紀律
+<ul>
+<li>市場溫度 <strong>38／100（偏冷）</strong>：量能 0.78 倍均量、指數距 60 日線 -7.6%，<strong>12/31 的 -240 點有 196 點是台積電一檔貢獻的</strong>。</li>
+<li>聯發科（2454）佔持倉 <strong>27.7%</strong>，仍超過單一個股 20% 上限；台光電 17.8%、台積電 17.1%、欣興 16.6%。</li>
+<li><strong>1/1 台股、美股都休市</strong>、美東 1/2 晶片法案（ECMA）自動生效、油價一天 +7%：<strong>1/4 開盤前不追高、不追漲停、現金至少 20%</strong>。</li>
+<li>外資現貨 12/31 <strong>-214.7 億（連 2 賣）</strong>、三大法人 -199.4 億、期貨淨空單約 10.2 萬口、融資連 3 天增到 4,219 億——外資在退、散戶在借錢買。</li>
+<li>持股 7 檔低於成本 -7% 停損線（中鋼、台光電、漢翔、欣興、中光電投控、訊聯基因、雷虎）：<strong>今天休市剛好把賣／不賣寫下來</strong>，1/4 不要被跳空牽著走。</li>
+</ul>
+<div id="p1-c2"></div>
+## 走勢
+<h3>市場溫度（警示燈）</h3>
+<p><img src="img/temp-2026-12-31.png" alt="台股溫度計" /></p>
+<p><img src="img/tw5d-2027-01-01.png" alt="台股加權指數近 5 日走勢" /></p>
+<p><img src="img/twstk-2026-12-31.png" alt="台股個股漲跌（2026-12-31 收盤）" /></p>
+<h3>漲停（26 檔）</h3>
+<p>貝爾威勒 7861、閎暉 3311、智易 3596、智邦 2345、和大 1536、第一銅 2009、資拓宏宇 6614、資通 2471、亞航 2630、伊雲谷 6689、泰碩 3338、中華資安 7765、寶一 8222、威強電 3022、敦陽科 2480、全球傳動 4540、富威電力 6994、GOGOLOOK 6902、皇昌 2543、邁達特 6112、奧義賽博-KY創 7823、美時 1795、直得 1597、東訊 2321、友勁 6142、愛爾達-創 8487</p>
+<h3>跌停（0 檔）</h3>
+<p>今日無跌停。</p>
+<blockquote>
+<p>判定：收盤＝當日最高／最低且漲跌幅約 ±10%，TWSE 收盤資料 2026-12-31。漲停集中在機器人（和大、直得、全球傳動）、軍工（亞航、寶一、智邦屬網通）與資安／數位雲端（中華資安、資拓宏宇、敦陽科、邁達特、伊雲谷）</p>
+</blockquote>
+<div id="p1-c3"></div>
+## 重點
+<h3>美股</h3>
+<ul>
+<li>道瓊 <strong>-0.88%</strong>、標普 <strong>-0.90%</strong>（<strong>連 4 跌、連 4 個月收黑</strong>）、那指 -0.96%、<strong>費半 -1.60%</strong>、羅素 2000 -0.90%；VIX <strong>17.69（+5.17%）</strong>。</li>
+<li><strong>輝達 -1.33%（134.85，連 5 跌、自 10 月高點約 -28%）</strong>、美光 <strong>-2.61%（連 9 跌）</strong>、CoreWeave <strong>-4.18%</strong>、CIEN -2.57%、VRT -2.46%、ARM -2.19%；只有 <strong>SpaceX +0.89%、特斯拉 +0.63%</strong> 收紅。</li>
+<li><strong>導火線是油價</strong>：《紐時》報導川普政府考慮對伊朗大規模軍事打擊 → Brent <strong>90.33（+7.13%）</strong>、WTI 80.87（+5.90%）。</li>
+<li><strong>美 10 年殖利率 5.20%（+約 15bp，1999 年來最高年終收盤）</strong>、2 年 4.99%、美元指數 107.45、黃金 <strong>3,588.90（+1.56%）</strong>（與股市反向）。</li>
+<li>全年：標普 +5.8~6.1%、那指 +5.4%、道瓊 +3%，三大指數全年漲幅都是 2022 年以來最小。</li>
+</ul>
+<h3>台股</h3>
+<ul>
+<li>加權 <strong>38,835.27（-240.64、-0.62%）</strong>，失守 39,000（盤中最低 38,490.02）；成交 <strong>5,356.59 億</strong>；櫃買 <strong>+0.75%</strong>、上市 567 漲／425 跌。</li>
+<li><strong>台積電 -25 元收 2,150，單檔拖累約 196 點</strong>（晨星 12/31）；強的是軍工（漢翔 +8.56%、雷虎 +3.77%、中光電 +3.35%）、機器人（和大、直得、全球傳動漲停）與資安（資訊服務指數 +6.17%）。</li>
+<li>三大法人合計 <strong>-199.4 億</strong>（外資 <strong>-214.7 億</strong>連 2 賣、投信 -3.9、自營 +19.3）；融資 4,219 億（+16、連 3 增）、融券 211,291 張。</li>
+<li>全年 <strong>+9,871.67 點（+34.08%）＝史上最大年度漲點</strong>，但 12 月 -2,284.28 點、月線連 3 黑。</li>
+<li>台幣 33.114、貶 0.33%；外資台指期淨空單約 10.2 萬口（-2,642 口）。</li>
+</ul>
+<div id="p1-c4"></div>
+## 美股
+<p><img src="img/usstk-2026-12-31.png" alt="美股個股漲跌（2026-12-31 收盤）" /></p>
+<p>上漲：SpaceX +0.89%、特斯拉 +0.63%</p>
+<p>下跌：CoreWeave -4.18%、美光 -2.61%、Ciena -2.57%、Vertiv -2.46%、Lumentum -2.41%、ARM -2.19%（其餘 12 檔全黑：COHR -2.07%、SNDK -2.08%、INTC -1.86%、AVGO -1.74%、AMAT -1.68%、MRVL -1.53%、AMD -1.41%、NVDA -1.33%、QCOM -1.31%、MSFT -1.05%、AAPL -0.78%、TSM -0.67%、AMZN -0.67%、UMC -0.57%、ASX -0.33%、META -0.29%、GOOGL -0.28%）</p>
+<p><img src="img/trend-us-2027-01-01.png" alt="費半／那斯達克／VIX 月季走勢" /></p>
+<p><img src="img/trend-vix-2027-01-01.png" alt="VIX 年度走勢與警戒區" /></p>
+<div id="p1-c5"></div>
+## 台股
+<p><img src="img/trend-tw-2027-01-01.png" alt="台股指數月／季／年走勢" /></p>
+<div class="nav"><a href="index.html">← 回舊文列表</a>　｜　<a href="../home.html">首頁</a>　｜　<a href="../home.html#about">關於我</a></div></section><section class="pane" id="pane2"><h2 id="p2-sec1">⓿ AI 鏈健康分數（季等級，看財報不看新聞）</h2>
+<p>（AI 鏈健康分數產出失敗：TypeError）</p>
+<hr />
+<h2 id="p2-sec2">台股警示燈號（日等級）</h2>
+<p><img src="img/lights-2026-12-31.png" alt="台股警示燈號" />
+<img src="img/lights-explain-2026-12-31.png" alt="名詞解說" /></p>
+<blockquote>
+<p>每兩週更新一次，下次更新：2027-01-15。期間每日晨報都沿用本頁。</p>
+</blockquote>
+<h2 id="p2-sec3">一眼看完</h2>
+<ul>
+<li><strong>市場溫度 36／100（偏冷）</strong></li>
+<li><strong>注意以上 4 項、危險 0 項 → 黃燈　警戒</strong></li>
+<li><strong>動作：停止加碼、減碼到 5 成以下</strong></li>
+</ul>
+<h2 id="p2-sec4">① 市場溫度（每個成分各自五燈）</h2>
+<ul>
+<li><strong>量能</strong>　0.64 倍均量　→ 14 分　<strong>很安全</strong>　｜　成交量是最近 20 天平均的幾倍，錢多就熱</li>
+<li><strong>乖離</strong>　-7.3%（距 60 日線）　→ 13 分　<strong>很安全</strong>　｜　指數離 60 天平均線多遠，漲太遠就是過熱</li>
+<li><strong>融資</strong>　4,203 億（20 日 -3.2%）　→ 37 分　<strong>安全</strong>　｜　散戶借錢買股的餘額，增加＝追高、減少＝籌碼變乾淨</li>
+<li><strong>廣度</strong>　上漲 521 / 下跌 441　→ 57 分　<strong>正常</strong>　｜　今天上漲家數對下跌家數，多數股票漲才是健康</li>
+<li><strong>VIX</strong>　16.82　→ 64 分　<strong>注意</strong>　｜　美國恐慌指數，越高越危險（反向計分）</li>
+<li><strong>外資</strong>　+434 億（5 日）　→ 64 分　<strong>注意</strong>　｜　外資近 5 天買賣超，一直買＝偏熱、一直賣＝偏冷</li>
+</ul>
+<h2 id="p2-sec5">② 退場訊號（每項獨立五燈）</h2>
+<p>藍＝很安全、綠＝安全、黃＝正常、橙＝注意、紅＝危險。</p>
+<table>
+<thead>
+<tr>
+<th>指標</th>
+<th>什麼情況叫危險</th>
+<th>現在</th>
+<th>燈號</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>溫度計</td>
+<td>80 分以上＝過熱</td>
+<td>36 分</td>
+<td><strong>安全</strong></td>
+</tr>
+<tr>
+<td>融資水位</td>
+<td>5,000 億以上＝危險</td>
+<td>4,203 億</td>
+<td><strong>正常</strong></td>
+</tr>
+<tr>
+<td>融資變化</td>
+<td>20 日 +15% 以上＝危險</td>
+<td>-3.2%</td>
+<td><strong>安全</strong></td>
+</tr>
+<tr>
+<td>外資現貨</td>
+<td>5 日賣超 1,000 億以上＝危險</td>
+<td>5 日 +434 億</td>
+<td><strong>安全</strong></td>
+</tr>
+<tr>
+<td>外資期貨</td>
+<td>淨空單 10 萬口以上＝危險</td>
+<td>99,573 口</td>
+<td><strong>注意</strong></td>
+</tr>
+<tr>
+<td>台幣匯率</td>
+<td>一週貶逾 1 元＝危險</td>
+<td>33.04（5 日 +0.03）</td>
+<td><strong>正常</strong></td>
+</tr>
+<tr>
+<td>美 10 年殖利率</td>
+<td>5% 以上＝危險</td>
+<td>5.06%（5 日 +5bp）</td>
+<td><strong>注意</strong></td>
+</tr>
+<tr>
+<td>量價結構</td>
+<td>上漲量縮／下跌量增＝危險</td>
+<td>上漲＋量縮（沒人接棒）</td>
+<td><strong>注意</strong></td>
+</tr>
+<tr>
+<td>乖離</td>
+<td>距 60 日線 +10% 以上＝危險</td>
+<td>-7.3%（距 60 日線）</td>
+<td><strong>很安全</strong></td>
+</tr>
+<tr>
+<td>景氣燈號</td>
+<td>由紅燈轉黃紅燈以下＝危險</td>
+<td>紅燈（41 分）</td>
+<td><strong>注意</strong></td>
+</tr>
+<tr>
+<td>出口</td>
+<td>年增率轉負＝危險</td>
+<td>+61%（2026-09）</td>
+<td><strong>很安全</strong></td>
+</tr>
+</tbody>
+</table>
+<h2 id="p2-sec6">③ 基本面燈</h2>
+<ul>
+<li><strong>出口</strong>：2026-10 出口 967.6 億美元（連 36 紅）。出口是<strong>領先指標</strong>，訂單旺→電子股營收後面會好。</li>
+<li><strong>景氣燈號</strong>：2026-09 41 分、紅燈（連 10 紅）。這是<strong>同時指標</strong>，確認現在很熱。</li>
+</ul>
+<blockquote>
+<p><strong>基本面是地板，不是天花板。</strong> 基本面最熱的時候，通常是股價最危險的時候。</p>
+</blockquote>
+<h2 id="p2-sec7">④ 名詞解說（文字版）</h2>
+<h3>市場溫度的六個成分</h3>
+<ul>
+<li><strong>市場溫度</strong>：六項指標各打 0～100 分再加權平均　→　越高＝市場越熱，追高危險；越低＝越冷，但可能是機會</li>
+<li><strong>量能</strong>：今天成交金額 / 最近 20 天平均　→　高（1.5 倍以上）＝資金瘋狂、易過熱；低（0.7 倍以下）＝人氣退潮</li>
+<li><strong>乖離</strong>：指數離 60 天平均線還有多遠（%）　→　高（+10% 以上）＝漲太遠易回檔；低（-10% 以下）＝跌太深易反彈</li>
+<li><strong>融資</strong>：散戶借錢買股票的餘額（億元）　→　高＝槓桿多、一跌就斷頭；低＝籌碼乾淨、但也代表散戶跑光</li>
+<li><strong>廣度</strong>：上漲家數 /（上漲＋下跌）家數　→　高（80% 以上）＝全面上漲、偏過熱；低（20% 以下）＝全面恐慌</li>
+<li><strong>VIX</strong>：美股恐慌指數（波動率）　→　低（15 以下）＝平靜；高（30 以上）＝恐慌，通常在崩盤中</li>
+<li><strong>外資</strong>：外資近 5 個交易日買賣超金額　→　高（買超 1,500 億以上）＝熱錢湧入；低（賣超）＝資金外逃</li>
+</ul>
+<h3>退場訊號的 11 項</h3>
+<ul>
+<li><strong>溫度計</strong>：市場溫度分數　→　80 分以上＝過熱，追高風險大</li>
+<li><strong>融資水位</strong>：全體融資餘額　→　5,000 億以上＝槓桿太高，一跌就斷頭</li>
+<li><strong>融資變化</strong>：融資餘額 20 日變化　→　20 日 +15% 以上＝散戶集體追高</li>
+<li><strong>外資現貨</strong>：外資在集中市場的買賣超　→　5 日賣超 1,000 億以上＝大錢在跑</li>
+<li><strong>外資期貨</strong>：外資台指期未平倉淨空單　→　10 萬口以上＝外資放空避險，看跌</li>
+<li><strong>台幣匯率</strong>：新台幣兌美元　→　一週貶逾 1 元＝資金外流（股匯雙殺）</li>
+<li><strong>美 10 年殖利率</strong>：美國 10 年期公債殖利率　→　5% 以上＝資金變貴，成長股受傷</li>
+<li><strong>量價結構</strong>：指數漲跌 與 成交量增減 的搭配　→　上漲量縮／下跌量增＝沒人接棒或有人在出貨</li>
+<li><strong>乖離</strong>：指數距離 60 日均線　→　距 60 日線 +10% 以上＝短線漲太急</li>
+<li><strong>景氣燈號</strong>：國發會景氣對策信號（9 項指標）　→　紅燈＝景氣最熱，通常是股價高點區（落後訊號）</li>
+<li><strong>出口</strong>：海關出口金額年增率　→　由正轉負＝訂單真的轉弱（領先訊號）</li>
+</ul>
+<h2 id="p2-sec8">更新規則</h2>
+<ul>
+<li>每兩週一次：<strong>每月 15 日與月底</strong>自動重算</li>
+<li>出口（每月 8～9 日公布）與景氣燈號（每月底公布）手動更新到 <code>~/.hermes/state/macro.json</code></li>
+<li>期間本頁固定不變，即時變化請看「走勢圖」頁籤</li>
+</ul>
+<div class="nav"><a href="index.html">← 回舊文列表</a>　｜　<a href="../home.html">首頁</a>　｜　<a href="../home.html#about">關於我</a></div></section><section class="pane" id="pane3"><div style="overflow-x:auto;-webkit-overflow-scrolling:touch;margin:10px 0 6px"><img src="img/cal-2027-01.png" alt="2027 年 1 月 財報與事件行事曆" style="width:1236px;max-width:none;border:1px solid #e6e2da;border-radius:10px"></div><div style="font-size:18px;color:#8a857c;margin:0 0 20px">↑ 圖可左右滑動看完整月份（手機用手指滑）</div>
+<h2 id="p3-sec1">個人行程（4 項）</h2>
+<div class="caltabwrap"><table class="caltab" style="width:100%;table-layout:fixed;border-collapse:collapse"><colgroup><col style="width:86px"><col style="width:100px"><col style="width:178px"><col></colgroup><thead><tr><th>日期</th><th>類型</th><th>事件</th><th>為什麼重要</th></tr></thead><tbody><tr><td>01/01</td><td>活動</td><td><strong>新年不加班</strong></td><td>09:00–12:00 主題：新年不加班，快樂到退休！Google Workspace Studio × Vibe Coding；講師：葉中如老師。</td></tr><tr><td>01/01</td><td>活動</td><td><strong>萬用SKILL</strong></td><td>19:00–20:00【WGC 加碼場】主題：2027 新年禮物之複製貼上就會的萬用 SKILL；講師：李偉綾 Shirley Li 老師。</td></tr><tr><td>01/02</td><td>活動</td><td><strong>AI遊戲化設計</strong></td><td>09:30–11:30【安可場】主題：從二維到高維的最適直線——AI 輔助課程遊戲化設計；講師：陳光鴻老師。</td></tr><tr><td>01/16</td><td>活動</td><td><strong>用玩救導師</strong></td><td>09:00–12:00【安可場】主題：就是這麼簡單！用玩解救苦哈哈的導師；講師：陳佳慧老師。</td></tr></tbody></table></div>
+<h2 id="p3-sec2">台股（6 項）</h2>
+<div class="caltabwrap"><table class="caltab" style="width:100%;table-layout:fixed;border-collapse:collapse"><colgroup><col style="width:86px"><col style="width:100px"><col style="width:178px"><col></colgroup><thead><tr><th>日期</th><th>類型</th><th>事件</th><th>為什麼重要</th></tr></thead><tbody><tr><td>01/01</td><td>休市</td><td><strong>元旦休市</strong></td><td>證交所公告 1/1 元旦休市、1/4 才是 2027 第一個交易日；連假 3 天不交易，持股風險這段期間只能用減碼控制，不能靠盤中應變。</td></tr><tr><td>01/04</td><td>觀察</td><td><strong>新年開盤日</strong></td><td>連假後第一個交易日，開盤跳空方向與成交量是重點；放假前外資已縮手，量少時的漲跌不要當成趨勢。</td></tr><tr><td>01/08</td><td>觀察</td><td><strong>台積電月營收</strong></td><td>台積電 IR 行事曆公告 1/8 13:30 公布 2026 年 12 月營收；這是 1/14 法說前第一個數字，對 2330 與 0050 影響最大。</td></tr><tr><td>01/11</td><td>觀察</td><td><strong>12月營收公布</strong></td><td>上市櫃 12 月營收須於 10 日前公告，1/10 是週日順延至 1/11；檢查 2454、2383、3037 單月營收有沒有轉弱。</td></tr><tr><td>01/14</td><td>財報</td><td><strong>台積電法說</strong></td><td>1/14 14:00 公布 2026Q4 財報與 2027Q1 展望（1/4–1/13 緘默期）；AI 需求與資本支出說法會帶動 2330、2383、3037、2454。</td></tr><tr><td>01/20</td><td>結算</td><td><strong>台指期結算</strong></td><td>1 月台指期、小台與月選擇權最後交易日（第三個週三），結算價取 13:00–13:30 均價；結算前後波動常放大，不追價。</td></tr></tbody></table></div>
+<h2 id="p3-sec3">美股（10 項）</h2>
+<div class="caltabwrap"><table class="caltab" style="width:100%;table-layout:fixed;border-collapse:collapse"><colgroup><col style="width:86px"><col style="width:100px"><col style="width:178px"><col></colgroup><thead><tr><th>日期</th><th>類型</th><th>事件</th><th>為什麼重要</th></tr></thead><tbody><tr><td>01/01</td><td>休市</td><td><strong>美股元旦休市</strong></td><td>NYSE 公告 1/1 休市、1/4 恢復交易；台股 1/4 開盤時沒有前一晚美股可參考，只能看 12/31 收盤與台積電 ADR。</td></tr><tr><td>01/08</td><td>總經</td><td><strong>美12月非農</strong></td><td>台灣時間 1/8 21:30 公布；就業太強會讓降息預期往後退、美債殖利率上來，隔週電子股評價（2330、2454）先受壓。</td></tr><tr><td>01/13</td><td>總經</td><td><strong>美12月CPI</strong></td><td>台灣時間 1/13 21:30 公布，是 1/27 FOMC 前最重要的通膨數字；CPI 高於預期通常直接壓抑費半與隔天台股電子。</td></tr><tr><td>01/14</td><td>總經</td><td><strong>美12月PPI</strong></td><td>台灣時間 1/14 21:30 公布；與前一天 CPI 一起看，生產端價格回升代表降息空間縮小，對高評價持股不利。</td></tr><tr><td>01/14</td><td>財報</td><td><strong>銀行財報起跑</strong></td><td>JPM、C、MS、WFC 依公司公告 1/14 盤前公布 Q4，BAC 1/15；銀行財報是 Q4 財報季起點，看消費與放款有沒有轉弱。</td></tr><tr><td>01/18</td><td>休市</td><td><strong>美股MLK休市</strong></td><td>馬丁路德金恩紀念日，美股 1/18 休市一天；該週 Netflix 財報順延到 1/21，台股那幾天少一份隔夜美股參考。</td></tr><tr><td>01/21</td><td>財報</td><td><strong>Netflix財報</strong></td><td>1/21 盤後公布 Q4 2026（公司已公告）；是成長股資金溫度計，影響那斯達克氣氛，隔天 1/22 台股電子也看它。</td></tr><tr><td>01/27</td><td>總經</td><td><strong>FOMC利率決議</strong></td><td>1/26–27 開會，決議台灣時間 1/28 凌晨 03:00 公布；會後聲明影響美元與美債，1/28 台股開盤前先看美股反應。</td></tr><tr><td>01/27</td><td>觀察</td><td><strong>科技巨頭財報</strong></td><td>依過去三年慣例預估 1/27 盤後 MSFT、META、TSLA（公司尚未公告）；AI 資本支出說法對 2330、2383、3037 最相關。</td></tr><tr><td>01/28</td><td>觀察</td><td><strong>蘋果財報預估</strong></td><td>依慣例預估 1/28 盤後公布 FY27Q1，公司尚未公告；iPhone 出貨與記憶體價格對供應鏈（2330、0050）有參考。</td></tr></tbody></table></div>
+<h2 id="p3-sec4">每月固定要記的日子</h2>
+<ul>
+<li>每月 10 日前：上市櫃公布上月營收（遇假日順延）；台積電慣例 10 日 13:30 公布，本月公告提前至 1/8。</li>
+<li>每月第三個週三：台指期、小台與月選擇權最後結算日（本月 1/20），結算價取 13:00–13:30 均價，前後三天不追價。</li>
+<li>非農為每月第一個週五台灣時間 21:30（本月 1/8）；CPI 多在 10–15 日、PPI 在其後，本月 CPI 1/13、PPI 1/14，美東 08:30＝台灣 21:30。</li>
+<li>台股財報法定截止：Q1 5/15、Q2 8/14、Q3 11/14、年報 3/31；1 月沒有財報截止，只有月營收與 1/14 台積電法說。</li>
+<li>MSCI 季度調整只在 2、5、8、11 月底生效；1 月波動來源是 1/27 FOMC 與月底科技巨頭財報，多在台灣時間凌晨公布。</li>
+</ul>
+<blockquote>
+<p>本頁每月月初更新一次，更新後沿用一整個月；資料核對於 2027-01-01。</p>
+</blockquote>
+<div class="nav"><a href="index.html">← 回舊文列表</a>　｜　<a href="../home.html">首頁</a>　｜　<a href="../home.html#about">關於我</a></div></section><section class="pane" id="pane4"><p>這一頁是消息面，不是事實；粉專觀點正確性不保證，只當「別人在想什麼」的溫度計。</p>
+<h2 id="p4-sec1">🟢 樂觀的一方怎麼說</h2>
+<p>今日沒有可用的粉專資料：<code>財經頻道/消息面/</code> 最新檔案仍為 <code>fb_2026-12-11.json</code>，06:20 抓取未產生 <code>fb_2027-01-01.json</code>（自 12/12 起就沒有新檔）。因此不列粉專樂觀論點，也不把缺資料寫成「無貼文」。</p>
+<h2 id="p4-sec2">🔴 危險的一方怎麼說</h2>
+<p>今日同樣沒有粉專資料；不補寫未讀到的內容，也不把媒體說法冒充粉專觀點。今天真正的新風險來自新聞與市場，不是粉專：油價單日 +7%（Brent 90.33）與美 10 年期殖利率跳升 15bp 至 5.20%，兩者都已在日報 ② 與追蹤檔 E4／E8 呈現。</p>
+<h2 id="p4-sec3">❓ 我們可能還沒算到的（第二層）</h2>
+<ul>
+<li><strong>油價這件事是「政治事件」不是「景氣事件」</strong>：《紐時》報導川普政府 12/30 在佛州開會討論對伊朗大規模軍事打擊（起因是荷姆茲海峽船隻遭襲）。傳導路徑：油價 → 通膨預期 → 美債殖利率 → 高評價電子股。若真的動手，Brent 站上 100 的路徑會讓 1 月 FOMC 的鷹派聲音更大，你的 2330／2454／2383／3037 都是被折現率修理的族群。</li>
+<li><strong>台股 12/31 的「上漲家數多」是換手不是進場</strong>：上市 567 檔上漲、425 檔下跌，但約三成成交量是金融股換手（外資買、投信賣同一批，00929 換股到 1/8）；外資現貨連 2 賣 214 億、期貨淨空單仍 10.2 萬口、融資連 3 天增加。外資在退、散戶在借錢買的組合，連假後最怕跳空。</li>
+<li><strong>1/2 美東凌晨 ECMA 生效後的第二層時鐘</strong>：商務部 60 天內公布海外租算力門檻 → 東南亞資料中心（馬來西亞、新加坡）若終端客戶是中國企業可能拿不到許可，AI 伺服器／網通／散熱訂單遞延；設備管制 90 天審查、150 天公布 → 應用材料、艾司摩爾中國營收漸進折價；「純代工、未參與設計」被排除在晶片安全機制外 → 台積電合規衝擊較小。</li>
+<li><strong>軍工與機器人是今年最後一週的資金去處，但時間點很集中</strong>：總統府 1/1 國防產業特展（漢翔、雷虎、中光電投控都在展示名單）、321.9 億無人機採購 1/15 開標；CES 1/6~1/9 機器人主場。展覽與開標是「日期已知」的題材，利多實現後常見的回吐要留意（你的 2634 一週 +8.56%、3718 +3.35%、8033 +3.77% 都是這個題材）。</li>
+<li><strong>CoreWeave CDS 1,314bp 是 AI 基建的照妖鏡</strong>（鈔錢部署 12/31 許博傑引述）：雷曼破產前最高約 1,450bp、甲骨文 356bp、大型 CSP 100bp 上下。若 CDS 再往上，neocloud 的融資成本會直接回頭壓費半，這是 E13 最即時的觀察點。</li>
+</ul>
+<h2 id="p4-sec4">📌 本週三個必盯</h2>
+<ol>
+<li><strong>1/4（一）台股新年開盤日</strong>：要一次反應「油價 +7%、美 10 年 5.20%、三大指數連 4 跌」（台指期夜盤 -509 點）；先看台積電能否守 2,150 與外資期貨空單是否續減（晨星 12/31）。</li>
+<li><strong>美東 1/2 00:00 晶片法案（ECMA）自動生效</strong>：川普拒簽不否決，法案照樣成法律；商務部 60 天內公布算力門檻細則。</li>
+<li><strong>1/8 台積電 12 月營收（13:30）＋美 12 月非農（台灣時間 21:30）</strong>：兩者在同一日，是 1/14 台積電法說前的第一個真實數字。</li>
+</ol>
+<h2 id="p4-sec5">來源</h2>
+<ul>
+<li>粉專來源：今日無可用檔案（最新為 12/11），無連結可引用。</li>
+<li>限制：未登入 Facebook 只取各粉專最新一則；本日抓取未完成，不能宣稱「粉專無股市貼文」。</li>
+</ul>
+<div class="nav"><a href="index.html">← 回舊文列表</a>　｜　<a href="../home.html">首頁</a>　｜　<a href="../home.html#about">關於我</a></div></section>
+<footer>由 Hermes Agent 自動產生</footer>
+</div><div id="fab"><button id="fabTop" aria-label="回頂端">↑</button></div><div id="fabPanel"></div><script>
+var TOCS = [[{"id": "p0-sec1", "t": "重點提醒｜Emmy（持續中）"}, {"id": "p0-sec2", "t": "🚨 警報狀態"}, {"id": "p0-sec3", "t": "⓿ 先回答三個問題：消息面 vs 已發生"}, {"id": "p0-sec4", "t": "★ 紀律提醒（先看這個）"}, {"id": "p0-sec5", "t": "① 一句話結論"}, {"id": "p0-sec6", "t": "② 國際與美股"}, {"id": "p0-sec7", "t": "③ 台股覆盤"}, {"id": "p0-sec8", "t": "💰 三大法人與籌碼（2026-12-31）"}, {"id": "p0-sec9", "t": "④ 頻道影片重點"}, {"id": "p0-sec10", "t": "📇 頻道摘要（六台最新一期）"}, {"id": "p0-sec11", "t": "Emmy追劇時間　EP.184（發布日期未取得）"}, {"id": "p0-sec12", "t": "一綺聊股　2026/12/30"}, {"id": "p0-sec13", "t": "財女珍妮　2026/12/31"}, {"id": "p0-sec14", "t": "宏爺講股　2026/12/31"}, {"id": "p0-sec15", "t": "晨星 DayStar Brilliant　2026/12/31"}, {"id": "p0-sec16", "t": "鈔錢部署–華視優選　2026/12/31"}, {"id": "p0-sec17", "t": "📺 一綺聊股最近一期（2026年12月30日）"}, {"id": "p0-sec18", "t": "⑤ 我的持股動態（資料截至 2026-12-31 封關收盤）"}, {"id": "p0-sec19", "t": "🎒 比價追蹤：JNA 包款（目標 1,500）"}, {"id": "p0-sec20", "t": "⑥ 觀察清單與法人動向"}, {"id": "p0-sec21", "t": "台股觀察清單（13 檔）"}, {"id": "p0-sec22", "t": "外資動向（買賣超，單位：張）"}, {"id": "p0-sec23", "t": "🧮 ETF 共識持股（AI／記憶體・5 大發行商）"}, {"id": "p0-sec24", "t": "⑦ SWOT"}, {"id": "p0-sec25", "t": "⑧ 財經行事曆"}, {"id": "p0-sec26", "t": "⑨ 紀律提醒"}, {"id": "p0-sec27", "t": "⑩ 資料來源與限制"}], [], [{"id": "p2-sec1", "t": "⓿ AI 鏈健康分數（季等級，看財報不看新聞）"}, {"id": "p2-sec2", "t": "台股警示燈號（日等級）"}, {"id": "p2-sec3", "t": "一眼看完"}, {"id": "p2-sec4", "t": "① 市場溫度（每個成分各自五燈）"}, {"id": "p2-sec5", "t": "② 退場訊號（每項獨立五燈）"}, {"id": "p2-sec6", "t": "③ 基本面燈"}, {"id": "p2-sec7", "t": "④ 名詞解說（文字版）"}, {"id": "p2-sec8", "t": "更新規則"}], [{"id": "p3-sec1", "t": "個人行程（4 項）"}, {"id": "p3-sec2", "t": "台股（6 項）"}, {"id": "p3-sec3", "t": "美股（10 項）"}, {"id": "p3-sec4", "t": "每月固定要記的日子"}], [{"id": "p4-sec1", "t": "🟢 樂觀的一方怎麼說"}, {"id": "p4-sec2", "t": "🔴 危險的一方怎麼說"}, {"id": "p4-sec3", "t": "❓ 我們可能還沒算到的（第二層）"}, {"id": "p4-sec4", "t": "📌 本週三個必盯"}, {"id": "p4-sec5", "t": "來源"}]];
+var active = 0;
+function renderPanel(){
+  var el = document.getElementById('fabPanel');
+  if(!el) return;
+  el.innerHTML = TOCS[active].map(function(x){return '<a href="#'+x.id+'">'+x.t+'</a>';}).join('');
+  el.classList.remove('open');
+}
+document.querySelectorAll('.tabbar button[data-i]').forEach(function(b){
+  b.addEventListener('click', function(){
+    active = parseInt(b.dataset.i,10);
+    document.querySelectorAll('.tabbar button[data-i]').forEach(function(x){x.classList.toggle('active', x===b);});
+    document.querySelectorAll('.pane').forEach(function(x,i){x.classList.toggle('active', i===active);});
+    renderPanel();
+    window.scrollTo({top:0,behavior:'instant'});
+  });
+});
+renderPanel();
+var fm=document.getElementById('fabMenu'); if(fm){fm.addEventListener('click',function(){document.getElementById('fabPanel').classList.toggle('open');});}
+var ft=document.getElementById('fabTop'); if(ft){ft.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});}
+document.addEventListener('click',function(e){
+  var p=document.getElementById('fabPanel');
+  if(!p.contains(e.target) && e.target.id!=='fabMenu') p.classList.remove('open');
+});
+</script>
+<div class="theme-bar" id="themeBar">
+  <button class="theme-toggle" onclick="toggleThemeBar()" aria-label="theme" title="theme">🎨</button>
+  <button class="dot" data-th="sunny" onclick="setTheme('sunny')" aria-label="sunny" title="sunny"
+          style="background:transparent;border:2px solid #FFB020"></button>
+  <button class="dot" data-th="wire" onclick="setTheme('wire')" aria-label="wire" title="wire"
+          style="background:#000;border:2px solid #8CFFC0"></button>
+  <button class="dot" data-th="dark" onclick="setTheme('dark')" aria-label="dark" title="dark"
+          style="background:#141A1F;border:2px solid #FFB020"></button>
+  <button class="dot" data-th="mono" onclick="setTheme('mono')" aria-label="mono" title="mono"
+          style="background:transparent;border:2px solid #000"></button>
+</div>
+<script>
+function toggleThemeBar(){document.getElementById('themeBar').classList.toggle('open');}
+function setTheme(t){
+  document.documentElement.setAttribute('data-theme',t);
+  try{localStorage.setItem('xiaohe_theme',t);}catch(e){}
+  document.querySelectorAll('.theme-bar .dot').forEach(function(b){
+    b.classList.toggle('on', b.dataset.th===t);
+  });
+  document.getElementById('themeBar').classList.remove('open');
+  if(window.fixInlineContrast) fixInlineContrast();
+}
+(function(){
+  var t='sunny';
+  try{ t=localStorage.getItem('xiaohe_theme')||'sunny'; }catch(e){}
+  document.documentElement.setAttribute('data-theme',t);
+  document.addEventListener('DOMContentLoaded',function(){
+    document.querySelectorAll('.theme-bar .dot').forEach(function(b){
+      b.classList.toggle('on', b.dataset.th===t);
+    });
+    if(window.fixInlineContrast) fixInlineContrast();
+  });
+})();
+</script>
+</body></html>
